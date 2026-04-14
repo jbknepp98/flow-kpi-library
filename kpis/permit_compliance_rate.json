@@ -1,0 +1,30 @@
+{
+  "kpi_id": "permit_compliance_rate",
+  "kpi_name": "Permit Compliance Rate",
+  "measures": "Share of permits executed in compliance with requirements",
+  "definition": "Permit compliance rate is compliant permits divided by total required permits for the same interval.",
+  "indicates": "Whether permit-driven work is being executed compliantly.",
+  "problem_domains_associated": [
+    "safety_risk_and_compliance"
+  ],
+  "problem_subdomains_associated": [
+    "high_incident_rate",
+    "low_compliance_rate"
+  ],
+  "required_inputs": [
+    {
+      "name": "compliant_permits",
+      "type": "cumulative_quantity"
+    },
+    {
+      "name": "required_permits",
+      "type": "cumulative_quantity"
+    }
+  ],
+  "transformations": [
+    "delta"
+  ],
+  "expression": {
+    "human_readable": "permit_compliance_rate = delta(compliant_permits)/delta(required_permits)"
+  }
+}

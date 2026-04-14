@@ -1,0 +1,30 @@
+{
+  "kpi_id": "overtime_ratio",
+  "kpi_name": "Overtime Ratio",
+  "measures": "Share of labor time worked as overtime",
+  "definition": "Overtime ratio is overtime labor time divided by total labor time for the same interval.",
+  "indicates": "Whether overtime is being relied on too heavily.",
+  "problem_domains_associated": [
+    "labor_and_work_execution"
+  ],
+  "problem_subdomains_associated": [
+    "labor_hours_per_unit_too_high",
+    "excessive_overtime"
+  ],
+  "required_inputs": [
+    {
+      "name": "overtime_labor_time",
+      "type": "duration"
+    },
+    {
+      "name": "total_labor_time",
+      "type": "duration"
+    }
+  ],
+  "transformations": [
+    "delta"
+  ],
+  "expression": {
+    "human_readable": "overtime_ratio = delta(overtime_labor_time)/delta(total_labor_time)"
+  }
+}

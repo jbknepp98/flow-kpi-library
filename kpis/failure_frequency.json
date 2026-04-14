@@ -1,0 +1,29 @@
+{
+  "kpi_id": "failure_frequency",
+  "kpi_name": "Failure Frequency",
+  "measures": "Frequency of failure events over time",
+  "definition": "Failure frequency is the number of failures divided by elapsed time.",
+  "indicates": "Whether failure events are recurring too often.",
+  "problem_domains_associated": [
+    "maintenance_and_asset_health"
+  ],
+  "problem_subdomains_associated": [
+    "equipment_is_unreliable"
+  ],
+  "required_inputs": [
+    {
+      "name": "failure_count",
+      "type": "event_count"
+    },
+    {
+      "name": "elapsed_time",
+      "type": "duration"
+    }
+  ],
+  "transformations": [
+    "delta"
+  ],
+  "expression": {
+    "human_readable": "failure_frequency = delta(failure_count)/elapsed_time"
+  }
+}

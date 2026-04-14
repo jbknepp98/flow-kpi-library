@@ -1,0 +1,53 @@
+{
+"$schema": "https://json-schema.org/draft/2020-12/schema",
+"title": "Flow KPI Schema",
+"type": "object",
+"required": ["kpi_id","kpi_name","measures","definition","indicates","problem_domains_associated","problem_subdomains_associated","required_inputs","transformations","expression"],
+"properties": {
+"kpi_id": { "type": "string" },
+"kpi_name": { "type": "string" },
+"aliases": { "type": "array", "items": { "type": "string" } },
+"measures": { "type": "string" },
+"definition": { "type": "string" },
+"indicates": { "type": "string" },
+"problem_domains_associated": { "type": "array", "items": { "type": "string" } },
+"problem_subdomains_associated": { "type": "array", "items": { "type": "string" } },
+"required_inputs": {
+"type": "array",
+"items": {
+"type": "object",
+"required": ["name","type"],
+"properties": {
+"name": { "type": "string" },
+"type": {
+"type": "string",
+"enum": [
+"cumulative_quantity",
+"state_quantity",
+"instantaneous_quantity",
+"duration",
+"event_count",
+"timestamp"
+]
+},
+"role": { "type": "string" },
+"aliases": { "type": "array", "items": { "type": "string" } }
+}
+}
+},
+"transformations": {
+"type": "array",
+"items": {
+"type": "string",
+"enum": ["delta","rate","rolling_avg","sum","avg","min","max"]
+}
+},
+"expression": {
+"type": "object",
+"required": ["human_readable"],
+"properties": {
+"human_readable": { "type": "string" }
+}
+}
+}
+}

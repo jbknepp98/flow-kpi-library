@@ -1,0 +1,29 @@
+{
+  "kpi_id": "idle_energy_consumption",
+  "kpi_name": "Idle Energy Consumption",
+  "measures": "Energy consumed while the process is idle in the interval",
+  "definition": "Idle energy consumption is the energy consumed while the process remains idle in the interval.",
+  "indicates": "Whether idle conditions are still consuming too much energy.",
+  "problem_domains_associated": [
+    "resource_efficiency_and_utilities",
+    "availability_and_downtime"
+  ],
+  "problem_subdomains_associated": [
+    "excessive_energy_consumption",
+    "high_energy_per_unit",
+    "too_much_downtime",
+    "high_idle_energy_consumption"
+  ],
+  "required_inputs": [
+    {
+      "name": "idle_energy_used",
+      "type": "cumulative_quantity"
+    }
+  ],
+  "transformations": [
+    "delta"
+  ],
+  "expression": {
+    "human_readable": "idle_energy_consumption = delta(idle_energy_used)"
+  }
+}

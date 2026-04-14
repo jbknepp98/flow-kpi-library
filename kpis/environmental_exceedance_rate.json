@@ -1,0 +1,31 @@
+{
+  "kpi_id": "environmental_exceedance_rate",
+  "kpi_name": "Environmental Exceedance Rate",
+  "measures": "Rate of environmental limit exceedances over time",
+  "definition": "Environmental exceedance rate is the number of environmental exceedances divided by elapsed time.",
+  "indicates": "Whether environmental performance is breaching limits too often.",
+  "problem_domains_associated": [
+    "safety_risk_and_compliance"
+  ],
+  "problem_subdomains_associated": [
+    "high_incident_rate",
+    "low_compliance_rate",
+    "environmental_exceedances"
+  ],
+  "required_inputs": [
+    {
+      "name": "environmental_exceedance_count",
+      "type": "event_count"
+    },
+    {
+      "name": "elapsed_time",
+      "type": "duration"
+    }
+  ],
+  "transformations": [
+    "delta"
+  ],
+  "expression": {
+    "human_readable": "environmental_exceedance_rate = delta(environmental_exceedance_count)/elapsed_time"
+  }
+}

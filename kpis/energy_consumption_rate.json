@@ -1,0 +1,30 @@
+{
+  "kpi_id": "energy_consumption_rate",
+  "kpi_name": "Energy Consumption Rate",
+  "measures": "Rate of energy use over time",
+  "definition": "Energy consumption rate is energy consumed divided by elapsed time.",
+  "indicates": "Whether energy is being consumed too quickly.",
+  "problem_domains_associated": [
+    "resource_efficiency_and_utilities"
+  ],
+  "problem_subdomains_associated": [
+    "excessive_energy_consumption",
+    "high_energy_per_unit"
+  ],
+  "required_inputs": [
+    {
+      "name": "energy_consumed",
+      "type": "cumulative_quantity"
+    },
+    {
+      "name": "elapsed_time",
+      "type": "duration"
+    }
+  ],
+  "transformations": [
+    "delta"
+  ],
+  "expression": {
+    "human_readable": "energy_consumption_rate = delta(energy_consumed)/elapsed_time"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "kpi_id": "material_loss_rate",
+  "kpi_name": "Material Loss Rate",
+  "measures": "Rate of material loss over time",
+  "definition": "Material loss rate is lost material quantity divided by elapsed time.",
+  "indicates": "Whether material losses are accumulating too quickly.",
+  "problem_domains_associated": [
+    "resource_efficiency_and_utilities"
+  ],
+  "problem_subdomains_associated": [
+    "excessive_energy_consumption",
+    "high_energy_per_unit",
+    "high_material_loss"
+  ],
+  "required_inputs": [
+    {
+      "name": "lost_material_quantity",
+      "type": "cumulative_quantity"
+    },
+    {
+      "name": "elapsed_time",
+      "type": "duration"
+    }
+  ],
+  "transformations": [
+    "delta"
+  ],
+  "expression": {
+    "human_readable": "material_loss_rate = delta(lost_material_quantity)/elapsed_time"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "kpi_id": "bottleneck_identification_index",
+  "kpi_name": "Bottleneck Identification Index",
+  "measures": "Confidence that the current constraint has been correctly identified",
+  "definition": "Bottleneck identification index is the measured confidence that the current system constraint has been correctly identified.",
+  "indicates": "Whether constraint management is focused on the correct limiting step.",
+  "problem_domains_associated": [
+    "constraint_and_system_dynamics"
+  ],
+  "problem_subdomains_associated": [
+    "lost_throughput_due_to_constraint",
+    "low_constraint_utilization",
+    "constraint_not_identified"
+  ],
+  "required_inputs": [
+    {
+      "name": "bottleneck_identification_index_value",
+      "type": "state_quantity"
+    }
+  ],
+  "transformations": [],
+  "expression": {
+    "human_readable": "bottleneck_identification_index = bottleneck_identification_index_value"
+  }
+}

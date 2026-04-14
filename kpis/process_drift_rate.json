@@ -1,0 +1,33 @@
+{
+  "kpi_id": "process_drift_rate",
+  "kpi_name": "Process Drift Rate",
+  "measures": "Rate at which a process drifts away from its baseline over time",
+  "definition": "Process drift rate is process drift divided by elapsed time.",
+  "indicates": "Whether the process is moving away from its expected state too quickly.",
+  "problem_domains_associated": [
+    "stability_variation_and_decision_confidence",
+    "degradation_and_predictive_indicators"
+  ],
+  "problem_subdomains_associated": [
+    "low_data_availability",
+    "inconsistent_kpis",
+    "performance_degrading_over_time",
+    "process_drift_present"
+  ],
+  "required_inputs": [
+    {
+      "name": "process_drift_amount",
+      "type": "cumulative_quantity"
+    },
+    {
+      "name": "elapsed_time",
+      "type": "duration"
+    }
+  ],
+  "transformations": [
+    "delta"
+  ],
+  "expression": {
+    "human_readable": "process_drift_rate = delta(process_drift_amount)/elapsed_time"
+  }
+}

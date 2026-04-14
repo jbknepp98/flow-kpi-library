@@ -1,0 +1,30 @@
+{
+  "kpi_id": "margin_per_unit",
+  "kpi_name": "Margin per Unit",
+  "measures": "Contribution margin earned per unit of output",
+  "definition": "Margin per unit is contribution margin divided by total output for the same interval.",
+  "indicates": "Whether each unit of output is generating enough margin.",
+  "problem_domains_associated": [
+    "cost_and_profitability"
+  ],
+  "problem_subdomains_associated": [
+    "cost_per_unit_too_high",
+    "low_margin_per_unit"
+  ],
+  "required_inputs": [
+    {
+      "name": "contribution_margin_amount",
+      "type": "cumulative_quantity"
+    },
+    {
+      "name": "total_output",
+      "type": "cumulative_quantity"
+    }
+  ],
+  "transformations": [
+    "delta"
+  ],
+  "expression": {
+    "human_readable": "margin_per_unit = delta(contribution_margin_amount)/delta(total_output)"
+  }
+}

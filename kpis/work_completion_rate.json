@@ -1,0 +1,30 @@
+{
+  "kpi_id": "work_completion_rate",
+  "kpi_name": "Work Completion Rate",
+  "measures": "Share of assigned work completed in the interval",
+  "definition": "Work completion rate is completed work divided by assigned work for the same interval.",
+  "indicates": "Whether planned work is being finished reliably.",
+  "problem_domains_associated": [
+    "labor_and_work_execution"
+  ],
+  "problem_subdomains_associated": [
+    "labor_hours_per_unit_too_high",
+    "low_work_completion_rate"
+  ],
+  "required_inputs": [
+    {
+      "name": "completed_work",
+      "type": "cumulative_quantity"
+    },
+    {
+      "name": "assigned_work",
+      "type": "cumulative_quantity"
+    }
+  ],
+  "transformations": [
+    "delta"
+  ],
+  "expression": {
+    "human_readable": "work_completion_rate = delta(completed_work)/delta(assigned_work)"
+  }
+}

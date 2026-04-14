@@ -1,0 +1,29 @@
+{
+  "kpi_id": "cycle_time_loss",
+  "kpi_name": "Cycle Time Loss",
+  "measures": "Difference between actual and ideal cycle time",
+  "definition": "Cycle time loss is actual cycle time minus ideal cycle time.",
+  "indicates": "Whether cycle execution is slower than intended.",
+  "problem_domains_associated": [
+    "performance_and_speed_loss"
+  ],
+  "problem_subdomains_associated": [
+    "actual_rate_below_expected",
+    "cycle_time_longer_than_expected",
+    "excessive_speed_loss"
+  ],
+  "required_inputs": [
+    {
+      "name": "actual_cycle_duration",
+      "type": "duration"
+    },
+    {
+      "name": "ideal_cycle_duration",
+      "type": "duration"
+    }
+  ],
+  "transformations": [],
+  "expression": {
+    "human_readable": "cycle_time_loss = actual_cycle_duration - ideal_cycle_duration"
+  }
+}

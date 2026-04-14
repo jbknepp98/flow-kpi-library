@@ -1,0 +1,29 @@
+{
+  "kpi_id": "lost_throughput_from_constraint",
+  "kpi_name": "Lost Throughput from Constraint",
+  "measures": "Output lost because of constraint-related disruption in the interval",
+  "definition": "Lost throughput from constraint is the output lost because of constraint-related disruption in the interval.",
+  "indicates": "Whether the system constraint is limiting output more than expected.",
+  "problem_domains_associated": [
+    "constraint_and_system_dynamics",
+    "output_and_throughput"
+  ],
+  "problem_subdomains_associated": [
+    "lost_throughput_due_to_constraint",
+    "low_constraint_utilization",
+    "output_below_target",
+    "constraint_limiting_output"
+  ],
+  "required_inputs": [
+    {
+      "name": "lost_constraint_throughput",
+      "type": "cumulative_quantity"
+    }
+  ],
+  "transformations": [
+    "delta"
+  ],
+  "expression": {
+    "human_readable": "lost_throughput_from_constraint = delta(lost_constraint_throughput)"
+  }
+}

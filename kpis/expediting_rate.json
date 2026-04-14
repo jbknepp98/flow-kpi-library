@@ -1,0 +1,30 @@
+{
+  "kpi_id": "expediting_rate",
+  "kpi_name": "Expediting Rate",
+  "measures": "Share of orders or jobs requiring expediting",
+  "definition": "Expediting rate is expedited orders or jobs divided by total orders or jobs for the same interval.",
+  "indicates": "Whether the plan is requiring too much last-minute intervention.",
+  "problem_domains_associated": [
+    "planning_and_schedule_attainment"
+  ],
+  "problem_subdomains_associated": [
+    "poor_schedule_adherence",
+    "high_schedule_volatility"
+  ],
+  "required_inputs": [
+    {
+      "name": "expedited_orders_or_jobs",
+      "type": "cumulative_quantity"
+    },
+    {
+      "name": "total_orders_or_jobs",
+      "type": "cumulative_quantity"
+    }
+  ],
+  "transformations": [
+    "delta"
+  ],
+  "expression": {
+    "human_readable": "expediting_rate = delta(expedited_orders_or_jobs)/delta(total_orders_or_jobs)"
+  }
+}

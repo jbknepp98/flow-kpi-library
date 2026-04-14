@@ -1,0 +1,34 @@
+{
+  "kpi_id": "capacity_utilization",
+  "kpi_name": "Capacity Utilization",
+  "aliases": [
+    "utilization_rate"
+  ],
+  "measures": "Actual output relative to available capacity",
+  "definition": "Capacity utilization is actual output divided by available capacity for the same interval.",
+  "indicates": "Whether available capacity is being fully used.",
+  "problem_domains_associated": [
+    "output_and_throughput",
+    "performance_and_speed_loss"
+  ],
+  "problem_subdomains_associated": [
+    "capacity_not_fully_utilized",
+    "actual_rate_below_expected"
+  ],
+  "required_inputs": [
+    {
+      "name": "actual_output",
+      "type": "cumulative_quantity"
+    },
+    {
+      "name": "available_capacity",
+      "type": "cumulative_quantity"
+    }
+  ],
+  "transformations": [
+    "delta"
+  ],
+  "expression": {
+    "human_readable": "capacity_utilization = delta(actual_output)/delta(available_capacity)"
+  }
+}

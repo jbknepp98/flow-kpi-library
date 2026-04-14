@@ -1,0 +1,25 @@
+{
+  "kpi_id": "uptime",
+  "kpi_name": "Uptime",
+  "measures": "Elapsed time the asset is running or available",
+  "definition": "Uptime is the elapsed time the asset remains in the running or available state.",
+  "indicates": "Whether enough run time is being preserved.",
+  "problem_domains_associated": [
+    "availability_and_downtime"
+  ],
+  "problem_subdomains_associated": [
+    "too_much_downtime",
+    "equipment_not_available_when_needed",
+    "low_run_time_ratio"
+  ],
+  "required_inputs": [
+    {
+      "name": "uptime_duration",
+      "type": "duration"
+    }
+  ],
+  "transformations": [],
+  "expression": {
+    "human_readable": "uptime = uptime_duration"
+  }
+}

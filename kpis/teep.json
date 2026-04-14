@@ -1,0 +1,37 @@
+{
+  "kpi_id": "teep",
+  "kpi_name": "TEEP",
+  "aliases": ["total_effective_equipment_performance"],
+  "measures": "Total effective equipment performance relative to all available calendar time",
+  "definition": "TEEP is OEE multiplied by loading, where loading is the ratio of planned production time to total calendar time. It measures how effectively equipment uses all available time, not just scheduled time.",
+  "indicates": "Whether the asset is being utilized to its full calendar potential, including time lost to scheduling gaps.",
+  "problem_domains_associated": [
+    "output_and_throughput",
+    "availability_and_downtime",
+    "performance_and_speed_loss",
+    "quality_and_conformance",
+    "planning_and_schedule_attainment"
+  ],
+  "problem_subdomains_associated": [
+    "not_hitting_production_targets",
+    "capacity_not_fully_utilized",
+    "too_much_downtime",
+    "excessive_unplanned_downtime",
+    "excessive_idle_time",
+    "actual_rate_below_expected",
+    "defect_rates_too_high",
+    "poor_schedule_adherence"
+  ],
+  "required_inputs": [
+    { "name": "available_run_time", "type": "duration" },
+    { "name": "planned_production_time", "type": "duration" },
+    { "name": "total_calendar_time", "type": "duration" },
+    { "name": "ideal_cycle_time", "type": "duration" },
+    { "name": "total_output", "type": "cumulative_quantity" },
+    { "name": "good_output", "type": "cumulative_quantity" }
+  ],
+  "transformations": ["delta"],
+  "expression": {
+    "human_readable": "teep = (delta(planned_production_time) / total_calendar_time) × (delta(available_run_time) / delta(planned_production_time)) × (delta(total_output) × ideal_cycle_time / delta(available_run_time)) × (delta(good_output) / delta(total_output))"
+  }
+}

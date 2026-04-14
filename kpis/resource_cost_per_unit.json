@@ -1,0 +1,33 @@
+{
+  "kpi_id": "resource_cost_per_unit",
+  "kpi_name": "Resource Cost per Unit",
+  "measures": "Resource cost per unit of output",
+  "definition": "Resource cost per unit is total resource cost divided by total output for the same interval.",
+  "indicates": "Whether resource cost burden per unit is too high.",
+  "problem_domains_associated": [
+    "resource_efficiency_and_utilities",
+    "cost_and_profitability"
+  ],
+  "problem_subdomains_associated": [
+    "excessive_energy_consumption",
+    "high_energy_per_unit",
+    "cost_per_unit_too_high",
+    "high_resource_cost_per_unit"
+  ],
+  "required_inputs": [
+    {
+      "name": "total_resource_cost",
+      "type": "cumulative_quantity"
+    },
+    {
+      "name": "total_output",
+      "type": "cumulative_quantity"
+    }
+  ],
+  "transformations": [
+    "delta"
+  ],
+  "expression": {
+    "human_readable": "resource_cost_per_unit = delta(total_resource_cost)/delta(total_output)"
+  }
+}

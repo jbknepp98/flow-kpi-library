@@ -1,0 +1,33 @@
+{
+  "kpi_id": "forecast_error",
+  "kpi_name": "Forecast Error",
+  "measures": "Difference between forecast and actual result",
+  "definition": "Forecast error is actual result minus forecast result for the same interval.",
+  "indicates": "Whether forecasts are deviating materially from observed outcomes.",
+  "problem_domains_associated": [
+    "stability_variation_and_decision_confidence",
+    "planning_and_schedule_attainment"
+  ],
+  "problem_subdomains_associated": [
+    "low_data_availability",
+    "inconsistent_kpis",
+    "poor_schedule_adherence",
+    "inaccurate_forecasts"
+  ],
+  "required_inputs": [
+    {
+      "name": "actual_result",
+      "type": "cumulative_quantity"
+    },
+    {
+      "name": "forecast_result",
+      "type": "cumulative_quantity"
+    }
+  ],
+  "transformations": [
+    "delta"
+  ],
+  "expression": {
+    "human_readable": "forecast_error = delta(actual_result) - delta(forecast_result)"
+  }
+}

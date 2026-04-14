@@ -1,0 +1,25 @@
+{
+  "kpi_id": "remaining_useful_life_estimated",
+  "kpi_name": "Remaining Useful Life (estimated)",
+  "measures": "Estimated time remaining before end of useful life",
+  "definition": "Estimated remaining useful life is the estimated elapsed time before the asset reaches end of useful life.",
+  "indicates": "Whether the asset is nearing a point that requires intervention.",
+  "problem_domains_associated": [
+    "degradation_and_predictive_indicators"
+  ],
+  "problem_subdomains_associated": [
+    "performance_degrading_over_time",
+    "low_asset_health_index",
+    "remaining_useful_life_shortening"
+  ],
+  "required_inputs": [
+    {
+      "name": "estimated_remaining_useful_life",
+      "type": "duration"
+    }
+  ],
+  "transformations": [],
+  "expression": {
+    "human_readable": "remaining_useful_life_estimated = estimated_remaining_useful_life"
+  }
+}

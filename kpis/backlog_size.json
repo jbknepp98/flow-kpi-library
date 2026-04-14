@@ -1,0 +1,24 @@
+{
+  "kpi_id": "backlog_size",
+  "kpi_name": "Backlog Size",
+  "measures": "Current amount of outstanding maintenance work",
+  "definition": "Backlog size is the quantity of outstanding maintenance work awaiting completion.",
+  "indicates": "Whether too much work is accumulating unresolved.",
+  "problem_domains_associated": [
+    "maintenance_and_asset_health"
+  ],
+  "problem_subdomains_associated": [
+    "equipment_is_unreliable",
+    "maintenance_backlog_is_high"
+  ],
+  "required_inputs": [
+    {
+      "name": "backlog_work_quantity",
+      "type": "state_quantity"
+    }
+  ],
+  "transformations": [],
+  "expression": {
+    "human_readable": "backlog_size = backlog_work_quantity"
+  }
+}

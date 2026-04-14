@@ -1,0 +1,33 @@
+{
+  "kpi_id": "maintenance_cost_per_asset",
+  "kpi_name": "Maintenance Cost per Asset",
+  "measures": "Maintenance cost normalized by asset count",
+  "definition": "Maintenance cost per asset is total maintenance cost divided by asset count for the same interval.",
+  "indicates": "Whether maintenance cost burden per asset is too high.",
+  "problem_domains_associated": [
+    "maintenance_and_asset_health",
+    "cost_and_profitability"
+  ],
+  "problem_subdomains_associated": [
+    "equipment_is_unreliable",
+    "cost_per_unit_too_high",
+    "high_maintenance_cost",
+    "maintenance_cost_not_linked_to_output"
+  ],
+  "required_inputs": [
+    {
+      "name": "total_maintenance_cost",
+      "type": "cumulative_quantity"
+    },
+    {
+      "name": "asset_count",
+      "type": "cumulative_quantity"
+    }
+  ],
+  "transformations": [
+    "delta"
+  ],
+  "expression": {
+    "human_readable": "maintenance_cost_per_asset = delta(total_maintenance_cost)/delta(asset_count)"
+  }
+}

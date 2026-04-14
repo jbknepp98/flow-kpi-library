@@ -1,0 +1,35 @@
+{
+  "kpi_id": "bottleneck_throughput",
+  "kpi_name": "Bottleneck Throughput",
+  "aliases": [
+    "constraint_output_rate"
+  ],
+  "measures": "Rate of output at the system constraint",
+  "definition": "Bottleneck throughput is bottleneck output divided by elapsed time.",
+  "indicates": "Whether the system constraint is limiting overall output.",
+  "problem_domains_associated": [
+    "output_and_throughput",
+    "constraint_and_system_dynamics"
+  ],
+  "problem_subdomains_associated": [
+    "constraint_limiting_output",
+    "lost_throughput_due_to_constraint",
+    "low_constraint_utilization"
+  ],
+  "required_inputs": [
+    {
+      "name": "bottleneck_output",
+      "type": "cumulative_quantity"
+    },
+    {
+      "name": "elapsed_time",
+      "type": "duration"
+    }
+  ],
+  "transformations": [
+    "delta"
+  ],
+  "expression": {
+    "human_readable": "bottleneck_throughput = delta(bottleneck_output)/elapsed_time"
+  }
+}

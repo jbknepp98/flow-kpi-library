@@ -1,0 +1,30 @@
+{
+  "kpi_id": "reactive_maintenance_ratio",
+  "kpi_name": "Reactive Maintenance Ratio",
+  "measures": "Share of maintenance effort spent reactively",
+  "definition": "Reactive maintenance ratio is reactive maintenance work divided by total maintenance work for the same interval.",
+  "indicates": "Whether too much maintenance effort is being consumed by reactive work.",
+  "problem_domains_associated": [
+    "maintenance_and_asset_health"
+  ],
+  "problem_subdomains_associated": [
+    "equipment_is_unreliable",
+    "maintenance_is_reactive"
+  ],
+  "required_inputs": [
+    {
+      "name": "reactive_maintenance_work",
+      "type": "cumulative_quantity"
+    },
+    {
+      "name": "total_maintenance_work",
+      "type": "cumulative_quantity"
+    }
+  ],
+  "transformations": [
+    "delta"
+  ],
+  "expression": {
+    "human_readable": "reactive_maintenance_ratio = delta(reactive_maintenance_work)/delta(total_maintenance_work)"
+  }
+}

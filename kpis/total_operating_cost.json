@@ -1,0 +1,26 @@
+{
+  "kpi_id": "total_operating_cost",
+  "kpi_name": "Total Operating Cost",
+  "measures": "Total operating cost incurred in the interval",
+  "definition": "Total operating cost is the total operating cost incurred in the interval.",
+  "indicates": "Whether total operating spend is too high.",
+  "problem_domains_associated": [
+    "cost_and_profitability"
+  ],
+  "problem_subdomains_associated": [
+    "cost_per_unit_too_high",
+    "low_operating_margin"
+  ],
+  "required_inputs": [
+    {
+      "name": "total_operating_cost_amount",
+      "type": "cumulative_quantity"
+    }
+  ],
+  "transformations": [
+    "delta"
+  ],
+  "expression": {
+    "human_readable": "total_operating_cost = delta(total_operating_cost_amount)"
+  }
+}

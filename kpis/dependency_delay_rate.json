@@ -1,0 +1,30 @@
+{
+  "kpi_id": "dependency_delay_rate",
+  "kpi_name": "Dependency Delay Rate",
+  "measures": "Rate of dependency-driven delays over time",
+  "definition": "Dependency delay rate is the number of dependency-driven delays divided by elapsed time.",
+  "indicates": "Whether coordination failures are occurring too often.",
+  "problem_domains_associated": [
+    "coordination_and_dependency_losses"
+  ],
+  "problem_subdomains_associated": [
+    "handoff_delays_between_processes",
+    "high_dependency_delay_rate"
+  ],
+  "required_inputs": [
+    {
+      "name": "dependency_delay_count",
+      "type": "event_count"
+    },
+    {
+      "name": "elapsed_time",
+      "type": "duration"
+    }
+  ],
+  "transformations": [
+    "delta"
+  ],
+  "expression": {
+    "human_readable": "dependency_delay_rate = delta(dependency_delay_count)/elapsed_time"
+  }
+}

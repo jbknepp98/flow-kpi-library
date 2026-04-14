@@ -1,0 +1,30 @@
+{
+  "kpi_id": "average_downtime_duration",
+  "kpi_name": "Average Downtime Duration",
+  "measures": "Average duration of downtime events",
+  "definition": "Average downtime duration is total downtime divided by downtime event count for the same interval.",
+  "indicates": "Whether each stoppage takes too long to clear.",
+  "problem_domains_associated": [
+    "availability_and_downtime"
+  ],
+  "problem_subdomains_associated": [
+    "too_much_downtime",
+    "long_downtime_duration"
+  ],
+  "required_inputs": [
+    {
+      "name": "total_downtime",
+      "type": "duration"
+    },
+    {
+      "name": "downtime_event_count",
+      "type": "event_count"
+    }
+  ],
+  "transformations": [
+    "delta"
+  ],
+  "expression": {
+    "human_readable": "average_downtime_duration = delta(total_downtime)/delta(downtime_event_count)"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "kpi_id": "mttr",
+  "kpi_name": "Mean Time To Repair (MTTR)",
+  "measures": "Average repair time per repair event",
+  "definition": "MTTR is total repair time divided by repair count for the same interval.",
+  "indicates": "Whether repairs are taking too long to complete.",
+  "problem_domains_associated": [
+    "maintenance_and_asset_health"
+  ],
+  "problem_subdomains_associated": [
+    "equipment_is_unreliable",
+    "long_repair_times"
+  ],
+  "required_inputs": [
+    {
+      "name": "repair_time",
+      "type": "duration"
+    },
+    {
+      "name": "repair_count",
+      "type": "event_count"
+    }
+  ],
+  "transformations": [
+    "delta"
+  ],
+  "expression": {
+    "human_readable": "mttr = delta(repair_time)/delta(repair_count)"
+  }
+}

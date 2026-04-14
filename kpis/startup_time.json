@@ -1,0 +1,26 @@
+{
+  "kpi_id": "startup_time",
+  "kpi_name": "Startup Time",
+  "measures": "Elapsed time required to reach stable production after startup",
+  "definition": "Startup time is the elapsed time required to reach stable production after startup.",
+  "indicates": "Whether starts are taking too long.",
+  "problem_domains_associated": [
+    "availability_and_downtime",
+    "planning_and_schedule_attainment"
+  ],
+  "problem_subdomains_associated": [
+    "too_much_downtime",
+    "poor_schedule_adherence",
+    "excessive_startup_time"
+  ],
+  "required_inputs": [
+    {
+      "name": "startup_duration",
+      "type": "duration"
+    }
+  ],
+  "transformations": [],
+  "expression": {
+    "human_readable": "startup_time = startup_duration"
+  }
+}

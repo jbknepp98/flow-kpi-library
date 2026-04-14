@@ -1,0 +1,30 @@
+{
+  "kpi_id": "on_time_delivery",
+  "kpi_name": "On-Time Delivery",
+  "measures": "Share of deliveries arriving on or before the committed time",
+  "definition": "On-time delivery is on-time deliveries divided by total deliveries for the same interval.",
+  "indicates": "Whether customer commitments are being met reliably.",
+  "problem_domains_associated": [
+    "planning_and_schedule_attainment"
+  ],
+  "problem_subdomains_associated": [
+    "poor_schedule_adherence",
+    "poor_on_time_delivery"
+  ],
+  "required_inputs": [
+    {
+      "name": "on_time_deliveries",
+      "type": "event_count"
+    },
+    {
+      "name": "total_deliveries",
+      "type": "event_count"
+    }
+  ],
+  "transformations": [
+    "delta"
+  ],
+  "expression": {
+    "human_readable": "on_time_delivery = delta(on_time_deliveries)/delta(total_deliveries)"
+  }
+}

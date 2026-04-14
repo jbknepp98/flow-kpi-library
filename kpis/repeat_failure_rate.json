@@ -1,0 +1,30 @@
+{
+  "kpi_id": "repeat_failure_rate",
+  "kpi_name": "Repeat Failure Rate",
+  "measures": "Share of failures that recur after prior correction",
+  "definition": "Repeat failure rate is repeat failure count divided by total failure count for the same interval.",
+  "indicates": "Whether corrective actions are preventing recurrence effectively.",
+  "problem_domains_associated": [
+    "maintenance_and_asset_health"
+  ],
+  "problem_subdomains_associated": [
+    "equipment_is_unreliable",
+    "repeat_failures_occur"
+  ],
+  "required_inputs": [
+    {
+      "name": "repeat_failure_count",
+      "type": "cumulative_quantity"
+    },
+    {
+      "name": "failure_count",
+      "type": "event_count"
+    }
+  ],
+  "transformations": [
+    "delta"
+  ],
+  "expression": {
+    "human_readable": "repeat_failure_rate = delta(repeat_failure_count)/delta(failure_count)"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "kpi_id": "rework_rate",
+  "kpi_name": "Rework Rate",
+  "measures": "Share of output requiring rework",
+  "definition": "Rework rate is reworked output divided by total output for the same interval.",
+  "indicates": "Whether too much output requires rework before acceptance.",
+  "problem_domains_associated": [
+    "quality_and_conformance"
+  ],
+  "problem_subdomains_associated": [
+    "defect_rates_too_high",
+    "rework_is_excessive"
+  ],
+  "required_inputs": [
+    {
+      "name": "reworked_output",
+      "type": "cumulative_quantity"
+    },
+    {
+      "name": "total_output",
+      "type": "cumulative_quantity"
+    }
+  ],
+  "transformations": [
+    "delta"
+  ],
+  "expression": {
+    "human_readable": "rework_rate = delta(reworked_output)/delta(total_output)"
+  }
+}

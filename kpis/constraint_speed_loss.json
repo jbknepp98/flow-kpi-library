@@ -1,0 +1,31 @@
+{
+  "kpi_id": "constraint_speed_loss",
+  "kpi_name": "Constraint Speed Loss",
+  "measures": "Difference between ideal and actual rate at the constraint",
+  "definition": "Constraint speed loss is ideal constraint rate minus actual constraint rate.",
+  "indicates": "Whether the constraint is running below its expected rate.",
+  "problem_domains_associated": [
+    "constraint_and_system_dynamics",
+    "performance_and_speed_loss"
+  ],
+  "problem_subdomains_associated": [
+    "lost_throughput_due_to_constraint",
+    "low_constraint_utilization",
+    "actual_rate_below_expected",
+    "high_constraint_speed_loss"
+  ],
+  "required_inputs": [
+    {
+      "name": "ideal_constraint_rate",
+      "type": "instantaneous_quantity"
+    },
+    {
+      "name": "actual_constraint_rate",
+      "type": "instantaneous_quantity"
+    }
+  ],
+  "transformations": [],
+  "expression": {
+    "human_readable": "constraint_speed_loss = ideal_constraint_rate - actual_constraint_rate"
+  }
+}

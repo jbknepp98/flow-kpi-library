@@ -1,0 +1,32 @@
+{
+  "kpi_id": "data_availability",
+  "kpi_name": "Data Availability",
+  "measures": "Share of expected data that is available for use",
+  "definition": "Data availability is available records divided by expected records for the same interval.",
+  "indicates": "Whether there is enough data to support reliable monitoring and decisions.",
+  "problem_domains_associated": [
+    "stability_variation_and_decision_confidence",
+    "decision_and_response_effectiveness"
+  ],
+  "problem_subdomains_associated": [
+    "low_data_availability",
+    "inconsistent_kpis",
+    "slow_time_to_detect"
+  ],
+  "required_inputs": [
+    {
+      "name": "available_records",
+      "type": "cumulative_quantity"
+    },
+    {
+      "name": "expected_records",
+      "type": "cumulative_quantity"
+    }
+  ],
+  "transformations": [
+    "delta"
+  ],
+  "expression": {
+    "human_readable": "data_availability = delta(available_records)/delta(expected_records)"
+  }
+}

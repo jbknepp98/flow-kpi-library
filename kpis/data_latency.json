@@ -1,0 +1,27 @@
+{
+  "kpi_id": "data_latency",
+  "kpi_name": "Data Latency",
+  "measures": "Elapsed time between event occurrence and data availability",
+  "definition": "Data latency is the elapsed time between event occurrence and data availability.",
+  "indicates": "Whether information is arriving too slowly to support confident decisions.",
+  "problem_domains_associated": [
+    "stability_variation_and_decision_confidence",
+    "decision_and_response_effectiveness"
+  ],
+  "problem_subdomains_associated": [
+    "low_data_availability",
+    "inconsistent_kpis",
+    "slow_time_to_detect",
+    "high_data_latency"
+  ],
+  "required_inputs": [
+    {
+      "name": "data_latency_duration",
+      "type": "duration"
+    }
+  ],
+  "transformations": [],
+  "expression": {
+    "human_readable": "data_latency = data_latency_duration"
+  }
+}

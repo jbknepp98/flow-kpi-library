@@ -1,0 +1,30 @@
+{
+  "kpi_id": "quality_loss_rate",
+  "kpi_name": "Quality Loss Rate",
+  "measures": "Rate of quality loss accumulation over time",
+  "definition": "Quality loss rate is quality loss quantity divided by elapsed time.",
+  "indicates": "Whether quality losses are accumulating too quickly.",
+  "problem_domains_associated": [
+    "quality_and_conformance"
+  ],
+  "problem_subdomains_associated": [
+    "defect_rates_too_high",
+    "high_cost_of_poor_quality"
+  ],
+  "required_inputs": [
+    {
+      "name": "quality_loss_quantity",
+      "type": "cumulative_quantity"
+    },
+    {
+      "name": "elapsed_time",
+      "type": "duration"
+    }
+  ],
+  "transformations": [
+    "delta"
+  ],
+  "expression": {
+    "human_readable": "quality_loss_rate = delta(quality_loss_quantity)/elapsed_time"
+  }
+}

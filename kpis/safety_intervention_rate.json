@@ -1,0 +1,31 @@
+{
+  "kpi_id": "safety_intervention_rate",
+  "kpi_name": "Safety Intervention Rate",
+  "measures": "Rate of safety interventions over time",
+  "definition": "Safety intervention rate is the number of safety interventions divided by elapsed time.",
+  "indicates": "Whether interventions are being required too often.",
+  "problem_domains_associated": [
+    "safety_risk_and_compliance"
+  ],
+  "problem_subdomains_associated": [
+    "high_incident_rate",
+    "low_compliance_rate",
+    "unsafe_conditions_persist"
+  ],
+  "required_inputs": [
+    {
+      "name": "safety_intervention_count",
+      "type": "event_count"
+    },
+    {
+      "name": "elapsed_time",
+      "type": "duration"
+    }
+  ],
+  "transformations": [
+    "delta"
+  ],
+  "expression": {
+    "human_readable": "safety_intervention_rate = delta(safety_intervention_count)/elapsed_time"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "kpi_id": "inventory_turnover",
+  "kpi_name": "Inventory Turnover",
+  "measures": "Rate at which inventory is consumed or sold",
+  "definition": "Inventory turnover is consumed output divided by average inventory for the same interval.",
+  "indicates": "Whether inventory is turning too slowly.",
+  "problem_domains_associated": [
+    "flow_balance_and_inventory"
+  ],
+  "problem_subdomains_associated": [
+    "wip_exceeds_target",
+    "inventory_exceeds_demand"
+  ],
+  "required_inputs": [
+    {
+      "name": "consumed_output",
+      "type": "cumulative_quantity"
+    },
+    {
+      "name": "average_inventory",
+      "type": "state_quantity"
+    }
+  ],
+  "transformations": [
+    "delta"
+  ],
+  "expression": {
+    "human_readable": "inventory_turnover = delta(consumed_output)/delta(average_inventory)"
+  }
+}

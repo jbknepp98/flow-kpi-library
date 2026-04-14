@@ -1,0 +1,25 @@
+{
+  "kpi_id": "kpi_variability",
+  "kpi_name": "KPI Variability",
+  "measures": "Observed variation in a KPI over the interval",
+  "definition": "KPI variability is the measured variation in a KPI over the interval.",
+  "indicates": "Whether KPI performance is unstable enough to reduce confidence in current trends.",
+  "problem_domains_associated": [
+    "stability_variation_and_decision_confidence"
+  ],
+  "problem_subdomains_associated": [
+    "low_data_availability",
+    "inconsistent_kpis",
+    "high_variability_in_process"
+  ],
+  "required_inputs": [
+    {
+      "name": "kpi_variability_value",
+      "type": "state_quantity"
+    }
+  ],
+  "transformations": [],
+  "expression": {
+    "human_readable": "kpi_variability = kpi_variability_value"
+  }
+}

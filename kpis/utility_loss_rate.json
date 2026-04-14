@@ -1,0 +1,31 @@
+{
+  "kpi_id": "utility_loss_rate",
+  "kpi_name": "Utility Loss Rate",
+  "measures": "Rate of utility loss over time",
+  "definition": "Utility loss rate is utility loss quantity divided by elapsed time.",
+  "indicates": "Whether utilities are being lost too quickly.",
+  "problem_domains_associated": [
+    "resource_efficiency_and_utilities"
+  ],
+  "problem_subdomains_associated": [
+    "excessive_energy_consumption",
+    "high_energy_per_unit",
+    "utility_cost_unknown"
+  ],
+  "required_inputs": [
+    {
+      "name": "utility_loss_quantity",
+      "type": "cumulative_quantity"
+    },
+    {
+      "name": "elapsed_time",
+      "type": "duration"
+    }
+  ],
+  "transformations": [
+    "delta"
+  ],
+  "expression": {
+    "human_readable": "utility_loss_rate = delta(utility_loss_quantity)/elapsed_time"
+  }
+}

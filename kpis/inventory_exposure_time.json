@@ -1,0 +1,23 @@
+{
+  "kpi_id": "inventory_exposure_time",
+  "kpi_name": "Inventory Exposure Time",
+  "measures": "Time inventory remains exposed before use or movement",
+  "definition": "Inventory exposure time is the elapsed time inventory remains exposed before use or movement.",
+  "indicates": "Whether inventory is lingering too long in the system.",
+  "problem_domains_associated": [
+    "flow_balance_and_inventory"
+  ],
+  "problem_subdomains_associated": [
+    "wip_exceeds_target"
+  ],
+  "required_inputs": [
+    {
+      "name": "inventory_exposure_duration",
+      "type": "duration"
+    }
+  ],
+  "transformations": [],
+  "expression": {
+    "human_readable": "inventory_exposure_time = inventory_exposure_duration"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "kpi_id": "order_completion_rate",
+  "kpi_name": "Order Completion Rate",
+  "measures": "Share of planned orders completed in the interval",
+  "definition": "Order completion rate is completed orders divided by planned orders for the same interval.",
+  "indicates": "Whether orders are being finished reliably.",
+  "problem_domains_associated": [
+    "planning_and_schedule_attainment"
+  ],
+  "problem_subdomains_associated": [
+    "poor_schedule_adherence",
+    "low_order_completion_rate"
+  ],
+  "required_inputs": [
+    {
+      "name": "completed_orders",
+      "type": "event_count"
+    },
+    {
+      "name": "planned_orders",
+      "type": "event_count"
+    }
+  ],
+  "transformations": [
+    "delta"
+  ],
+  "expression": {
+    "human_readable": "order_completion_rate = delta(completed_orders)/delta(planned_orders)"
+  }
+}

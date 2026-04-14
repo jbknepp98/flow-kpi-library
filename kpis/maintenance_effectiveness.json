@@ -1,0 +1,29 @@
+{
+  "kpi_id": "maintenance_effectiveness",
+  "kpi_name": "Maintenance Effectiveness",
+  "measures": "Share of maintenance actions that restore intended performance",
+  "definition": "Maintenance effectiveness is successful maintenance actions divided by total maintenance actions for the same interval.",
+  "indicates": "Whether maintenance work is restoring asset performance reliably.",
+  "problem_domains_associated": [
+    "maintenance_and_asset_health"
+  ],
+  "problem_subdomains_associated": [
+    "equipment_is_unreliable"
+  ],
+  "required_inputs": [
+    {
+      "name": "successful_maintenance_actions",
+      "type": "event_count"
+    },
+    {
+      "name": "total_maintenance_actions",
+      "type": "event_count"
+    }
+  ],
+  "transformations": [
+    "delta"
+  ],
+  "expression": {
+    "human_readable": "maintenance_effectiveness = delta(successful_maintenance_actions)/delta(total_maintenance_actions)"
+  }
+}

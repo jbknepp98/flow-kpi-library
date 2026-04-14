@@ -1,0 +1,30 @@
+{
+  "kpi_id": "labor_efficiency",
+  "kpi_name": "Labor Efficiency",
+  "measures": "Standard labor time relative to actual labor time",
+  "definition": "Labor efficiency is standard labor time divided by actual labor time for the same interval.",
+  "indicates": "Whether labor is performing work within expected effort levels.",
+  "problem_domains_associated": [
+    "labor_and_work_execution"
+  ],
+  "problem_subdomains_associated": [
+    "labor_hours_per_unit_too_high",
+    "low_labor_productivity"
+  ],
+  "required_inputs": [
+    {
+      "name": "standard_labor_time",
+      "type": "duration"
+    },
+    {
+      "name": "actual_labor_time",
+      "type": "duration"
+    }
+  ],
+  "transformations": [
+    "delta"
+  ],
+  "expression": {
+    "human_readable": "labor_efficiency = delta(standard_labor_time)/delta(actual_labor_time)"
+  }
+}

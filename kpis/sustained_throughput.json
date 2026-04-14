@@ -1,0 +1,36 @@
+{
+  "kpi_id": "sustained_throughput",
+  "kpi_name": "Sustained Throughput",
+  "aliases": [
+    "steady_state_throughput"
+  ],
+  "measures": "Rolling average throughput over a sustained interval",
+  "definition": "Sustained throughput is the rolling average of throughput over a defined interval.",
+  "indicates": "Whether output can be maintained consistently over time.",
+  "problem_domains_associated": [
+    "output_and_throughput",
+    "stability_variation_and_decision_confidence"
+  ],
+  "problem_subdomains_associated": [
+    "throughput_not_sustained_over_time",
+    "low_data_availability",
+    "inconsistent_kpis"
+  ],
+  "required_inputs": [
+    {
+      "name": "usable_output",
+      "type": "cumulative_quantity"
+    },
+    {
+      "name": "elapsed_time",
+      "type": "duration"
+    }
+  ],
+  "transformations": [
+    "delta",
+    "rolling_avg"
+  ],
+  "expression": {
+    "human_readable": "sustained_throughput = rolling_avg(delta(usable_output)/elapsed_time)"
+  }
+}

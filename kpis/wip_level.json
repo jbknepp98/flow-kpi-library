@@ -1,0 +1,23 @@
+{
+  "kpi_id": "wip_level",
+  "kpi_name": "Work In Progress (WIP) Level",
+  "measures": "Current amount of material in process",
+  "definition": "WIP level is the quantity of material currently in process.",
+  "indicates": "Whether work in progress is accumulating too heavily.",
+  "problem_domains_associated": [
+    "flow_balance_and_inventory"
+  ],
+  "problem_subdomains_associated": [
+    "wip_exceeds_target"
+  ],
+  "required_inputs": [
+    {
+      "name": "wip_quantity",
+      "type": "state_quantity"
+    }
+  ],
+  "transformations": [],
+  "expression": {
+    "human_readable": "wip_level = wip_quantity"
+  }
+}

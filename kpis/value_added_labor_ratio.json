@@ -1,0 +1,30 @@
+{
+  "kpi_id": "value_added_labor_ratio",
+  "kpi_name": "Value-Added Labor Ratio",
+  "measures": "Share of labor time spent on value-adding work",
+  "definition": "Value-added labor ratio is value-added labor time divided by total labor time for the same interval.",
+  "indicates": "Whether too much labor time is being lost to non-value-adding activity.",
+  "problem_domains_associated": [
+    "labor_and_work_execution"
+  ],
+  "problem_subdomains_associated": [
+    "labor_hours_per_unit_too_high",
+    "low_labor_productivity"
+  ],
+  "required_inputs": [
+    {
+      "name": "value_added_labor_time",
+      "type": "duration"
+    },
+    {
+      "name": "total_labor_time",
+      "type": "duration"
+    }
+  ],
+  "transformations": [
+    "delta"
+  ],
+  "expression": {
+    "human_readable": "value_added_labor_ratio = delta(value_added_labor_time)/delta(total_labor_time)"
+  }
+}

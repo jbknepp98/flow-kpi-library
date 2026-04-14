@@ -1,0 +1,30 @@
+{
+  "kpi_id": "labor_utilization",
+  "kpi_name": "Labor Utilization",
+  "measures": "Share of available labor time spent productively",
+  "definition": "Labor utilization is productive labor time divided by available labor time for the same interval.",
+  "indicates": "Whether available labor time is being used productively enough.",
+  "problem_domains_associated": [
+    "labor_and_work_execution"
+  ],
+  "problem_subdomains_associated": [
+    "labor_hours_per_unit_too_high",
+    "low_labor_utilization"
+  ],
+  "required_inputs": [
+    {
+      "name": "productive_labor_time",
+      "type": "duration"
+    },
+    {
+      "name": "available_labor_time",
+      "type": "duration"
+    }
+  ],
+  "transformations": [
+    "delta"
+  ],
+  "expression": {
+    "human_readable": "labor_utilization = delta(productive_labor_time)/delta(available_labor_time)"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "kpi_id": "microstop_frequency",
+  "kpi_name": "Microstop Frequency",
+  "measures": "Frequency of short stoppages over time",
+  "definition": "Microstop frequency is the number of short stoppages divided by elapsed time.",
+  "indicates": "Whether small interruptions are recurring too often.",
+  "problem_domains_associated": [
+    "performance_and_speed_loss"
+  ],
+  "problem_subdomains_associated": [
+    "actual_rate_below_expected",
+    "frequent_microstops"
+  ],
+  "required_inputs": [
+    {
+      "name": "microstop_count",
+      "type": "event_count"
+    },
+    {
+      "name": "elapsed_time",
+      "type": "duration"
+    }
+  ],
+  "transformations": [
+    "delta"
+  ],
+  "expression": {
+    "human_readable": "microstop_frequency = delta(microstop_count)/elapsed_time"
+  }
+}

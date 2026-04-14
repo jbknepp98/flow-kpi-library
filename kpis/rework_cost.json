@@ -1,0 +1,28 @@
+{
+  "kpi_id": "rework_cost",
+  "kpi_name": "Rework Cost",
+  "measures": "Cost attributable to rework activity in the interval",
+  "definition": "Rework cost is the cost attributable to rework activity in the interval.",
+  "indicates": "Whether rework is creating unacceptable financial loss.",
+  "problem_domains_associated": [
+    "cost_and_profitability",
+    "quality_and_conformance"
+  ],
+  "problem_subdomains_associated": [
+    "cost_per_unit_too_high",
+    "defect_rates_too_high",
+    "rework_is_excessive"
+  ],
+  "required_inputs": [
+    {
+      "name": "rework_cost_amount",
+      "type": "cumulative_quantity"
+    }
+  ],
+  "transformations": [
+    "delta"
+  ],
+  "expression": {
+    "human_readable": "rework_cost = delta(rework_cost_amount)"
+  }
+}

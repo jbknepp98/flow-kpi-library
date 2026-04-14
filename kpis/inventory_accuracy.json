@@ -1,0 +1,30 @@
+{
+  "kpi_id": "inventory_accuracy",
+  "kpi_name": "Inventory Accuracy",
+  "measures": "Agreement between recorded and observed inventory",
+  "definition": "Inventory accuracy is verified inventory divided by recorded inventory for the same interval.",
+  "indicates": "Whether inventory records are reliable enough to support flow decisions.",
+  "problem_domains_associated": [
+    "flow_balance_and_inventory"
+  ],
+  "problem_subdomains_associated": [
+    "wip_exceeds_target",
+    "poor_inventory_accuracy"
+  ],
+  "required_inputs": [
+    {
+      "name": "verified_inventory",
+      "type": "state_quantity"
+    },
+    {
+      "name": "recorded_inventory",
+      "type": "state_quantity"
+    }
+  ],
+  "transformations": [
+    "delta"
+  ],
+  "expression": {
+    "human_readable": "inventory_accuracy = delta(verified_inventory)/delta(recorded_inventory)"
+  }
+}

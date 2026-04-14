@@ -1,0 +1,30 @@
+{
+  "kpi_id": "incident_rate",
+  "kpi_name": "Incident Rate",
+  "measures": "Rate of safety incidents over time",
+  "definition": "Incident rate is the number of safety incidents divided by elapsed time.",
+  "indicates": "Whether safety incidents are occurring too frequently.",
+  "problem_domains_associated": [
+    "safety_risk_and_compliance"
+  ],
+  "problem_subdomains_associated": [
+    "high_incident_rate",
+    "low_compliance_rate"
+  ],
+  "required_inputs": [
+    {
+      "name": "safety_incident_count",
+      "type": "event_count"
+    },
+    {
+      "name": "elapsed_time",
+      "type": "duration"
+    }
+  ],
+  "transformations": [
+    "delta"
+  ],
+  "expression": {
+    "human_readable": "incident_rate = delta(safety_incident_count)/elapsed_time"
+  }
+}

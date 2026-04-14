@@ -1,0 +1,33 @@
+{
+  "kpi_id": "forecast_accuracy",
+  "kpi_name": "Forecast Accuracy",
+  "measures": "Closeness of forecasted demand or output to actual results",
+  "definition": "Forecast accuracy is actual demand or output divided by forecast demand or output for the same interval.",
+  "indicates": "Whether planning inputs are reliable enough for scheduling decisions.",
+  "problem_domains_associated": [
+    "planning_and_schedule_attainment",
+    "stability_variation_and_decision_confidence"
+  ],
+  "problem_subdomains_associated": [
+    "poor_schedule_adherence",
+    "low_data_availability",
+    "inconsistent_kpis",
+    "inaccurate_forecasts"
+  ],
+  "required_inputs": [
+    {
+      "name": "actual_demand_or_output",
+      "type": "cumulative_quantity"
+    },
+    {
+      "name": "forecast_demand_or_output",
+      "type": "cumulative_quantity"
+    }
+  ],
+  "transformations": [
+    "delta"
+  ],
+  "expression": {
+    "human_readable": "forecast_accuracy = delta(actual_demand_or_output)/delta(forecast_demand_or_output)"
+  }
+}

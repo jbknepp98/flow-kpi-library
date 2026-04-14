@@ -1,0 +1,30 @@
+{
+  "kpi_id": "signal_to_noise_ratio",
+  "kpi_name": "Signal-to-Noise Ratio",
+  "measures": "Relative strength of signal compared with noise",
+  "definition": "Signal-to-noise ratio is signal level divided by noise level for the same interval.",
+  "indicates": "Whether observed movement is strong enough to separate from background variation.",
+  "problem_domains_associated": [
+    "stability_variation_and_decision_confidence"
+  ],
+  "problem_subdomains_associated": [
+    "low_data_availability",
+    "inconsistent_kpis"
+  ],
+  "required_inputs": [
+    {
+      "name": "signal_level",
+      "type": "instantaneous_quantity"
+    },
+    {
+      "name": "noise_level",
+      "type": "instantaneous_quantity"
+    }
+  ],
+  "transformations": [
+    "delta"
+  ],
+  "expression": {
+    "human_readable": "signal_to_noise_ratio = delta(signal_level)/delta(noise_level)"
+  }
+}

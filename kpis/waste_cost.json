@@ -1,0 +1,29 @@
+{
+  "kpi_id": "waste_cost",
+  "kpi_name": "Waste Cost",
+  "measures": "Cost attributable to waste generated in the interval",
+  "definition": "Waste cost is the cost attributable to waste generated in the interval.",
+  "indicates": "Whether waste is creating unacceptable financial loss.",
+  "problem_domains_associated": [
+    "cost_and_profitability",
+    "resource_efficiency_and_utilities"
+  ],
+  "problem_subdomains_associated": [
+    "cost_per_unit_too_high",
+    "excessive_energy_consumption",
+    "high_energy_per_unit",
+    "excessive_waste_cost"
+  ],
+  "required_inputs": [
+    {
+      "name": "waste_cost_amount",
+      "type": "cumulative_quantity"
+    }
+  ],
+  "transformations": [
+    "delta"
+  ],
+  "expression": {
+    "human_readable": "waste_cost = delta(waste_cost_amount)"
+  }
+}

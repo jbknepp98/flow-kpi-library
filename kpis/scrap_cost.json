@@ -1,0 +1,28 @@
+{
+  "kpi_id": "scrap_cost",
+  "kpi_name": "Scrap Cost",
+  "measures": "Cost of output lost as scrap in the interval",
+  "definition": "Scrap cost is the cost associated with scrapped output in the interval.",
+  "indicates": "Whether scrap is creating unacceptable financial loss.",
+  "problem_domains_associated": [
+    "quality_and_conformance",
+    "cost_and_profitability"
+  ],
+  "problem_subdomains_associated": [
+    "defect_rates_too_high",
+    "cost_per_unit_too_high",
+    "high_scrap_cost"
+  ],
+  "required_inputs": [
+    {
+      "name": "scrap_cost_amount",
+      "type": "cumulative_quantity"
+    }
+  ],
+  "transformations": [
+    "delta"
+  ],
+  "expression": {
+    "human_readable": "scrap_cost = delta(scrap_cost_amount)"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "kpi_id": "customer_reject_rate",
+  "kpi_name": "Customer Reject Rate",
+  "measures": "Share of delivered output rejected by the customer",
+  "definition": "Customer reject rate is customer-rejected deliveries divided by total deliveries for the same interval.",
+  "indicates": "Whether external quality failures are too high.",
+  "problem_domains_associated": [
+    "quality_and_conformance"
+  ],
+  "problem_subdomains_associated": [
+    "defect_rates_too_high",
+    "high_customer_reject_rate"
+  ],
+  "required_inputs": [
+    {
+      "name": "customer_rejected_deliveries",
+      "type": "event_count"
+    },
+    {
+      "name": "total_deliveries",
+      "type": "event_count"
+    }
+  ],
+  "transformations": [
+    "delta"
+  ],
+  "expression": {
+    "human_readable": "customer_reject_rate = delta(customer_rejected_deliveries)/delta(total_deliveries)"
+  }
+}

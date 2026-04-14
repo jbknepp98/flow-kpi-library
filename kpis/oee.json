@@ -1,0 +1,35 @@
+{
+  "kpi_id": "oee",
+  "kpi_name": "OEE",
+  "aliases": ["overall_equipment_effectiveness"],
+  "measures": "Overall equipment effectiveness combining availability, performance, and quality",
+  "definition": "OEE is the product of availability, performance rate, and quality rate for a given asset or line.",
+  "indicates": "Whether the asset is running when planned, at the expected speed, and producing good output.",
+  "problem_domains_associated": [
+    "output_and_throughput",
+    "availability_and_downtime",
+    "performance_and_speed_loss",
+    "quality_and_conformance"
+  ],
+  "problem_subdomains_associated": [
+    "not_hitting_production_targets",
+    "capacity_not_fully_utilized",
+    "too_much_downtime",
+    "excessive_unplanned_downtime",
+    "actual_rate_below_expected",
+    "excessive_speed_loss",
+    "defect_rates_too_high",
+    "low_first_pass_yield"
+  ],
+  "required_inputs": [
+    { "name": "available_run_time", "type": "duration" },
+    { "name": "planned_production_time", "type": "duration" },
+    { "name": "ideal_cycle_time", "type": "duration" },
+    { "name": "total_output", "type": "cumulative_quantity" },
+    { "name": "good_output", "type": "cumulative_quantity" }
+  ],
+  "transformations": ["delta"],
+  "expression": {
+    "human_readable": "oee = (delta(available_run_time) / delta(planned_production_time)) × (delta(total_output) × ideal_cycle_time / delta(available_run_time)) × (delta(good_output) / delta(total_output))"
+  }
+}

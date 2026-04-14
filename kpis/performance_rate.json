@@ -1,0 +1,30 @@
+{
+  "kpi_id": "performance_rate",
+  "kpi_name": "Performance Rate",
+  "measures": "Actual output relative to theoretical output",
+  "definition": "Performance rate is actual output divided by theoretical output for the same interval.",
+  "indicates": "Whether the process is running below expected speed.",
+  "problem_domains_associated": [
+    "performance_and_speed_loss"
+  ],
+  "problem_subdomains_associated": [
+    "actual_rate_below_expected",
+    "poor_rate_efficiency"
+  ],
+  "required_inputs": [
+    {
+      "name": "actual_output",
+      "type": "cumulative_quantity"
+    },
+    {
+      "name": "theoretical_output",
+      "type": "cumulative_quantity"
+    }
+  ],
+  "transformations": [
+    "delta"
+  ],
+  "expression": {
+    "human_readable": "performance_rate = delta(actual_output)/delta(theoretical_output)"
+  }
+}

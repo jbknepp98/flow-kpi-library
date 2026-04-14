@@ -1,0 +1,29 @@
+{
+  "kpi_id": "defect_rate",
+  "kpi_name": "Defect Rate",
+  "measures": "Share of output containing defects",
+  "definition": "Defect rate is defective output divided by total output for the same interval.",
+  "indicates": "Whether defect occurrence is too high.",
+  "problem_domains_associated": [
+    "quality_and_conformance"
+  ],
+  "problem_subdomains_associated": [
+    "defect_rates_too_high"
+  ],
+  "required_inputs": [
+    {
+      "name": "defective_output",
+      "type": "cumulative_quantity"
+    },
+    {
+      "name": "total_output",
+      "type": "cumulative_quantity"
+    }
+  ],
+  "transformations": [
+    "delta"
+  ],
+  "expression": {
+    "human_readable": "defect_rate = delta(defective_output)/delta(total_output)"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "kpi_id": "water_usage_per_unit",
+  "kpi_name": "Water Usage per Unit",
+  "measures": "Water consumed per unit of output",
+  "definition": "Water usage per unit is water consumed divided by total output for the same interval.",
+  "indicates": "Whether too much water is required per unit of output.",
+  "problem_domains_associated": [
+    "resource_efficiency_and_utilities"
+  ],
+  "problem_subdomains_associated": [
+    "excessive_energy_consumption",
+    "high_energy_per_unit",
+    "excessive_water_usage"
+  ],
+  "required_inputs": [
+    {
+      "name": "water_consumed",
+      "type": "cumulative_quantity"
+    },
+    {
+      "name": "total_output",
+      "type": "cumulative_quantity"
+    }
+  ],
+  "transformations": [
+    "delta"
+  ],
+  "expression": {
+    "human_readable": "water_usage_per_unit = delta(water_consumed)/delta(total_output)"
+  }
+}

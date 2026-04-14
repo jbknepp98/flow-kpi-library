@@ -1,0 +1,27 @@
+{
+  "kpi_id": "production_plan_stability",
+  "kpi_name": "Production Plan Stability",
+  "measures": "Observed stability of the released production plan",
+  "definition": "Production plan stability is the measured stability of the released production plan over the interval.",
+  "indicates": "Whether the production plan remains stable enough to execute efficiently.",
+  "problem_domains_associated": [
+    "planning_and_schedule_attainment",
+    "stability_variation_and_decision_confidence"
+  ],
+  "problem_subdomains_associated": [
+    "poor_schedule_adherence",
+    "low_data_availability",
+    "inconsistent_kpis",
+    "high_schedule_volatility"
+  ],
+  "required_inputs": [
+    {
+      "name": "production_plan_stability_value",
+      "type": "state_quantity"
+    }
+  ],
+  "transformations": [],
+  "expression": {
+    "human_readable": "production_plan_stability = production_plan_stability_value"
+  }
+}

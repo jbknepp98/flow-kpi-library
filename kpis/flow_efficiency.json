@@ -1,0 +1,30 @@
+{
+  "kpi_id": "flow_efficiency",
+  "kpi_name": "Flow Efficiency",
+  "measures": "Share of elapsed time spent in value-adding activity",
+  "definition": "Flow efficiency is value-added time divided by total elapsed time for the same flow.",
+  "indicates": "Whether too much total flow time is consumed by waiting or delay.",
+  "problem_domains_associated": [
+    "flow_balance_and_inventory"
+  ],
+  "problem_subdomains_associated": [
+    "wip_exceeds_target",
+    "poor_flow_efficiency"
+  ],
+  "required_inputs": [
+    {
+      "name": "value_added_time",
+      "type": "duration"
+    },
+    {
+      "name": "total_flow_time",
+      "type": "duration"
+    }
+  ],
+  "transformations": [
+    "delta"
+  ],
+  "expression": {
+    "human_readable": "flow_efficiency = delta(value_added_time)/delta(total_flow_time)"
+  }
+}

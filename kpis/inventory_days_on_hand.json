@@ -1,0 +1,30 @@
+{
+  "kpi_id": "inventory_days_on_hand",
+  "kpi_name": "Inventory Days on Hand",
+  "measures": "Inventory coverage expressed in days",
+  "definition": "Inventory days on hand is average inventory divided by average daily usage.",
+  "indicates": "Whether inventory is staying in the system longer than needed.",
+  "problem_domains_associated": [
+    "flow_balance_and_inventory"
+  ],
+  "problem_subdomains_associated": [
+    "wip_exceeds_target",
+    "inventory_exceeds_demand"
+  ],
+  "required_inputs": [
+    {
+      "name": "average_inventory",
+      "type": "cumulative_quantity"
+    },
+    {
+      "name": "daily_usage_rate",
+      "type": "state_quantity"
+    }
+  ],
+  "transformations": [
+    "delta"
+  ],
+  "expression": {
+    "human_readable": "inventory_days_on_hand = delta(average_inventory)/delta(daily_usage_rate)"
+  }
+}

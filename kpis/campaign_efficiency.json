@@ -1,0 +1,29 @@
+{
+  "kpi_id": "campaign_efficiency",
+  "kpi_name": "Campaign Efficiency",
+  "measures": "Share of campaign time spent producing intended output",
+  "definition": "Campaign efficiency is productive campaign time divided by total campaign time for the same interval.",
+  "indicates": "Whether campaign planning is producing enough productive run time.",
+  "problem_domains_associated": [
+    "planning_and_schedule_attainment"
+  ],
+  "problem_subdomains_associated": [
+    "poor_schedule_adherence"
+  ],
+  "required_inputs": [
+    {
+      "name": "productive_campaign_time",
+      "type": "duration"
+    },
+    {
+      "name": "total_campaign_time",
+      "type": "duration"
+    }
+  ],
+  "transformations": [
+    "delta"
+  ],
+  "expression": {
+    "human_readable": "campaign_efficiency = delta(productive_campaign_time)/delta(total_campaign_time)"
+  }
+}

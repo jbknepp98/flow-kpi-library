@@ -1,0 +1,30 @@
+{
+  "kpi_id": "rate_efficiency",
+  "kpi_name": "Rate Efficiency",
+  "measures": "Actual operating rate relative to ideal operating rate",
+  "definition": "Rate efficiency is actual operating rate divided by ideal operating rate for the same interval.",
+  "indicates": "Whether the process is converting available run time into output efficiently.",
+  "problem_domains_associated": [
+    "performance_and_speed_loss"
+  ],
+  "problem_subdomains_associated": [
+    "actual_rate_below_expected",
+    "poor_rate_efficiency"
+  ],
+  "required_inputs": [
+    {
+      "name": "actual_operating_rate",
+      "type": "instantaneous_quantity"
+    },
+    {
+      "name": "ideal_operating_rate",
+      "type": "instantaneous_quantity"
+    }
+  ],
+  "transformations": [
+    "delta"
+  ],
+  "expression": {
+    "human_readable": "rate_efficiency = delta(actual_operating_rate)/delta(ideal_operating_rate)"
+  }
+}

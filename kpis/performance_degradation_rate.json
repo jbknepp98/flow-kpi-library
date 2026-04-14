@@ -1,0 +1,30 @@
+{
+  "kpi_id": "performance_degradation_rate",
+  "kpi_name": "Performance Degradation Rate",
+  "measures": "Rate at which performance is worsening over time",
+  "definition": "Performance degradation rate is degradation amount divided by elapsed time.",
+  "indicates": "Whether asset or process performance is deteriorating too quickly.",
+  "problem_domains_associated": [
+    "degradation_and_predictive_indicators"
+  ],
+  "problem_subdomains_associated": [
+    "performance_degrading_over_time",
+    "low_asset_health_index"
+  ],
+  "required_inputs": [
+    {
+      "name": "performance_degradation_amount",
+      "type": "cumulative_quantity"
+    },
+    {
+      "name": "elapsed_time",
+      "type": "duration"
+    }
+  ],
+  "transformations": [
+    "delta"
+  ],
+  "expression": {
+    "human_readable": "performance_degradation_rate = delta(performance_degradation_amount)/elapsed_time"
+  }
+}

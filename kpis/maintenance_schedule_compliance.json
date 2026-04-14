@@ -1,0 +1,29 @@
+{
+  "kpi_id": "maintenance_schedule_compliance",
+  "kpi_name": "Maintenance Schedule Compliance",
+  "measures": "Share of scheduled maintenance completed as planned",
+  "definition": "Maintenance schedule compliance is completed scheduled maintenance divided by scheduled maintenance for the same interval.",
+  "indicates": "Whether planned maintenance is being executed reliably.",
+  "problem_domains_associated": [
+    "maintenance_and_asset_health"
+  ],
+  "problem_subdomains_associated": [
+    "equipment_is_unreliable"
+  ],
+  "required_inputs": [
+    {
+      "name": "completed_scheduled_maintenance",
+      "type": "cumulative_quantity"
+    },
+    {
+      "name": "scheduled_maintenance",
+      "type": "cumulative_quantity"
+    }
+  ],
+  "transformations": [
+    "delta"
+  ],
+  "expression": {
+    "human_readable": "maintenance_schedule_compliance = delta(completed_scheduled_maintenance)/delta(scheduled_maintenance)"
+  }
+}

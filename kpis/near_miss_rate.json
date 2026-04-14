@@ -1,0 +1,31 @@
+{
+  "kpi_id": "near_miss_rate",
+  "kpi_name": "Near Miss Rate",
+  "measures": "Rate of reported near misses over time",
+  "definition": "Near miss rate is the number of reported near misses divided by elapsed time.",
+  "indicates": "Whether hazardous conditions are occurring frequently enough to require intervention.",
+  "problem_domains_associated": [
+    "safety_risk_and_compliance"
+  ],
+  "problem_subdomains_associated": [
+    "high_incident_rate",
+    "low_compliance_rate",
+    "high_near_miss_rate"
+  ],
+  "required_inputs": [
+    {
+      "name": "near_miss_count",
+      "type": "event_count"
+    },
+    {
+      "name": "elapsed_time",
+      "type": "duration"
+    }
+  ],
+  "transformations": [
+    "delta"
+  ],
+  "expression": {
+    "human_readable": "near_miss_rate = delta(near_miss_count)/elapsed_time"
+  }
+}

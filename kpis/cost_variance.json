@@ -1,0 +1,30 @@
+{
+  "kpi_id": "cost_variance",
+  "kpi_name": "Cost Variance",
+  "measures": "Difference between actual and target cost",
+  "definition": "Cost variance is actual cost minus target cost for the same interval.",
+  "indicates": "Whether cost performance is deviating from target.",
+  "problem_domains_associated": [
+    "cost_and_profitability"
+  ],
+  "problem_subdomains_associated": [
+    "cost_per_unit_too_high",
+    "high_cost_variance"
+  ],
+  "required_inputs": [
+    {
+      "name": "actual_cost",
+      "type": "cumulative_quantity"
+    },
+    {
+      "name": "target_cost",
+      "type": "cumulative_quantity"
+    }
+  ],
+  "transformations": [
+    "delta"
+  ],
+  "expression": {
+    "human_readable": "cost_variance = delta(actual_cost) - delta(target_cost)"
+  }
+}

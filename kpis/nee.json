@@ -1,0 +1,33 @@
+{
+  "kpi_id": "nee",
+  "kpi_name": "NEE",
+  "aliases": ["net_equipment_effectiveness"],
+  "measures": "Net equipment effectiveness excluding planned downtime and focusing on unplanned losses only",
+  "definition": "NEE isolates unplanned losses by measuring performance only during the time the equipment was actually expected to run, excluding scheduled maintenance, changeovers, and other planned stops.",
+  "indicates": "Whether unplanned losses in availability, speed, and quality are under control when the equipment is supposed to be running.",
+  "problem_domains_associated": [
+    "availability_and_downtime",
+    "performance_and_speed_loss",
+    "quality_and_conformance",
+    "maintenance_and_asset_health"
+  ],
+  "problem_subdomains_associated": [
+    "excessive_unplanned_downtime",
+    "frequent_stops",
+    "equipment_is_unreliable",
+    "actual_rate_below_expected",
+    "excessive_speed_loss",
+    "defect_rates_too_high"
+  ],
+  "required_inputs": [
+    { "name": "net_operating_time", "type": "duration" },
+    { "name": "planned_run_time", "type": "duration" },
+    { "name": "ideal_cycle_time", "type": "duration" },
+    { "name": "total_output", "type": "cumulative_quantity" },
+    { "name": "good_output", "type": "cumulative_quantity" }
+  ],
+  "transformations": ["delta"],
+  "expression": {
+    "human_readable": "nee = (delta(net_operating_time) / delta(planned_run_time)) × (delta(total_output) × ideal_cycle_time / delta(net_operating_time)) × (delta(good_output) / delta(total_output))"
+  }
+}

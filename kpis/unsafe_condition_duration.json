@@ -1,0 +1,25 @@
+{
+  "kpi_id": "unsafe_condition_duration",
+  "kpi_name": "Unsafe Condition Duration",
+  "measures": "Elapsed time unsafe conditions remain present",
+  "definition": "Unsafe condition duration is the elapsed time unsafe conditions remain present.",
+  "indicates": "Whether hazardous conditions are persisting too long before correction.",
+  "problem_domains_associated": [
+    "safety_risk_and_compliance"
+  ],
+  "problem_subdomains_associated": [
+    "high_incident_rate",
+    "low_compliance_rate",
+    "unsafe_conditions_persist"
+  ],
+  "required_inputs": [
+    {
+      "name": "unsafe_condition_duration_value",
+      "type": "duration"
+    }
+  ],
+  "transformations": [],
+  "expression": {
+    "human_readable": "unsafe_condition_duration = unsafe_condition_duration_value"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "kpi_id": "downtime",
+  "kpi_name": "Downtime",
+  "measures": "Elapsed time the asset is unavailable for production",
+  "definition": "Downtime is the elapsed time the asset is unavailable for production.",
+  "indicates": "Whether lost time is too high.",
+  "problem_domains_associated": [
+    "availability_and_downtime"
+  ],
+  "problem_subdomains_associated": [
+    "too_much_downtime",
+    "equipment_not_available_when_needed"
+  ],
+  "required_inputs": [
+    {
+      "name": "downtime_duration",
+      "type": "duration"
+    }
+  ],
+  "transformations": [],
+  "expression": {
+    "human_readable": "downtime = downtime_duration"
+  }
+}

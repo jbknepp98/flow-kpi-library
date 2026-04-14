@@ -1,0 +1,27 @@
+{
+  "kpi_id": "system_throughput_sensitivity",
+  "kpi_name": "System Throughput Sensitivity",
+  "measures": "Measured responsiveness of system throughput to change at a leverage point",
+  "definition": "System throughput sensitivity is the measured responsiveness of system throughput to change at a leverage point.",
+  "indicates": "Whether small changes at a critical point materially affect total system output.",
+  "problem_domains_associated": [
+    "constraint_and_system_dynamics",
+    "output_and_throughput"
+  ],
+  "problem_subdomains_associated": [
+    "lost_throughput_due_to_constraint",
+    "low_constraint_utilization",
+    "output_below_target",
+    "system_sensitive_to_constraint_changes"
+  ],
+  "required_inputs": [
+    {
+      "name": "system_throughput_sensitivity_value",
+      "type": "state_quantity"
+    }
+  ],
+  "transformations": [],
+  "expression": {
+    "human_readable": "system_throughput_sensitivity = system_throughput_sensitivity_value"
+  }
+}

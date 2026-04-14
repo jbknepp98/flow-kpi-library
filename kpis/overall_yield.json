@@ -1,0 +1,33 @@
+{
+  "kpi_id": "overall_yield",
+  "kpi_name": "Overall Yield",
+  "measures": "Share of input converted into acceptable output",
+  "definition": "Overall yield is acceptable output divided by total input for the same interval.",
+  "indicates": "Whether losses across the full process are too high.",
+  "problem_domains_associated": [
+    "quality_and_conformance",
+    "output_and_throughput"
+  ],
+  "problem_subdomains_associated": [
+    "defect_rates_too_high",
+    "output_below_target",
+    "inconsistent_product_quality",
+    "insufficient_good_output"
+  ],
+  "required_inputs": [
+    {
+      "name": "acceptable_output",
+      "type": "cumulative_quantity"
+    },
+    {
+      "name": "total_input",
+      "type": "cumulative_quantity"
+    }
+  ],
+  "transformations": [
+    "delta"
+  ],
+  "expression": {
+    "human_readable": "overall_yield = delta(acceptable_output)/delta(total_input)"
+  }
+}

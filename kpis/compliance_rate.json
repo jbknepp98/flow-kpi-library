@@ -1,0 +1,30 @@
+{
+  "kpi_id": "compliance_rate",
+  "kpi_name": "Compliance Rate",
+  "measures": "Share of required checks or actions completed compliantly",
+  "definition": "Compliance rate is compliant checks or actions divided by total required checks or actions for the same interval.",
+  "indicates": "Whether compliance execution is meeting requirements reliably.",
+  "problem_domains_associated": [
+    "safety_risk_and_compliance"
+  ],
+  "problem_subdomains_associated": [
+    "high_incident_rate",
+    "low_compliance_rate"
+  ],
+  "required_inputs": [
+    {
+      "name": "compliant_checks_or_actions",
+      "type": "cumulative_quantity"
+    },
+    {
+      "name": "required_checks_or_actions",
+      "type": "cumulative_quantity"
+    }
+  ],
+  "transformations": [
+    "delta"
+  ],
+  "expression": {
+    "human_readable": "compliance_rate = delta(compliant_checks_or_actions)/delta(required_checks_or_actions)"
+  }
+}

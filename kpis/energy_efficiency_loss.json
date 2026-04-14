@@ -1,0 +1,24 @@
+{
+  "kpi_id": "energy_efficiency_loss",
+  "kpi_name": "Energy Efficiency Loss",
+  "measures": "Observed loss between expected and actual energy performance",
+  "definition": "Energy efficiency loss is the measured shortfall between expected and actual energy performance.",
+  "indicates": "Whether the process is using more energy than expected for the achieved output.",
+  "problem_domains_associated": [
+    "resource_efficiency_and_utilities"
+  ],
+  "problem_subdomains_associated": [
+    "excessive_energy_consumption",
+    "high_energy_per_unit"
+  ],
+  "required_inputs": [
+    {
+      "name": "energy_efficiency_loss_value",
+      "type": "state_quantity"
+    }
+  ],
+  "transformations": [],
+  "expression": {
+    "human_readable": "energy_efficiency_loss = energy_efficiency_loss_value"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "kpi_id": "speed_loss",
+  "kpi_name": "Speed Loss",
+  "measures": "Difference between ideal and actual operating rate",
+  "definition": "Speed loss is ideal operating rate minus actual operating rate.",
+  "indicates": "Whether the process is running below its expected rate.",
+  "problem_domains_associated": [
+    "performance_and_speed_loss"
+  ],
+  "problem_subdomains_associated": [
+    "actual_rate_below_expected",
+    "excessive_speed_loss"
+  ],
+  "required_inputs": [
+    {
+      "name": "ideal_operating_rate",
+      "type": "instantaneous_quantity"
+    },
+    {
+      "name": "actual_operating_rate",
+      "type": "instantaneous_quantity"
+    }
+  ],
+  "transformations": [],
+  "expression": {
+    "human_readable": "speed_loss = ideal_operating_rate - actual_operating_rate"
+  }
+}

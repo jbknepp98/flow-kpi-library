@@ -1,0 +1,30 @@
+{
+  "kpi_id": "energy_per_unit",
+  "kpi_name": "Energy per Unit",
+  "measures": "Energy consumed per unit of output",
+  "definition": "Energy per unit is energy consumed divided by total output for the same interval.",
+  "indicates": "Whether too much energy is required per unit of output.",
+  "problem_domains_associated": [
+    "resource_efficiency_and_utilities"
+  ],
+  "problem_subdomains_associated": [
+    "excessive_energy_consumption",
+    "high_energy_per_unit"
+  ],
+  "required_inputs": [
+    {
+      "name": "energy_consumed",
+      "type": "cumulative_quantity"
+    },
+    {
+      "name": "total_output",
+      "type": "cumulative_quantity"
+    }
+  ],
+  "transformations": [
+    "delta"
+  ],
+  "expression": {
+    "human_readable": "energy_per_unit = delta(energy_consumed)/delta(total_output)"
+  }
+}

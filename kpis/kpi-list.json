@@ -1,0 +1,919 @@
+{
+  "kpis": [
+    {
+      "kpi_id": "action_completion_time",
+      "kpi_name": "Action Completion Time",
+      "domain_id": "decision_and_response_effectiveness"
+    },
+    {
+      "kpi_id": "actual_cycle_time",
+      "kpi_name": "Actual Cycle Time",
+      "domain_id": "performance_and_speed_loss"
+    },
+    {
+      "kpi_id": "actual_vs_theoretical_output",
+      "kpi_name": "Actual vs Theoretical Output",
+      "domain_id": "performance_and_speed_loss"
+    },
+    {
+      "kpi_id": "alarm_rate",
+      "kpi_name": "Alarm Rate",
+      "domain_id": "safety_risk_and_compliance"
+    },
+    {
+      "kpi_id": "alarm_response_time",
+      "kpi_name": "Alarm Response Time",
+      "domain_id": "safety_risk_and_compliance"
+    },
+    {
+      "kpi_id": "alert_effectiveness",
+      "kpi_name": "Alert Effectiveness",
+      "domain_id": "decision_and_response_effectiveness"
+    },
+    {
+      "kpi_id": "asset_health_index",
+      "kpi_name": "Asset Health Index",
+      "domain_id": "degradation_and_predictive_indicators"
+    },
+    {
+      "kpi_id": "asset_utilization",
+      "kpi_name": "Asset Utilization",
+      "domain_id": "maintenance_and_asset_health"
+    },
+    {
+      "kpi_id": "availability",
+      "kpi_name": "Availability",
+      "domain_id": "availability_and_downtime"
+    },
+    {
+      "kpi_id": "average_downtime_duration",
+      "kpi_name": "Average Downtime Duration",
+      "domain_id": "availability_and_downtime"
+    },
+    {
+      "kpi_id": "backlog_size",
+      "kpi_name": "Backlog Size",
+      "domain_id": "maintenance_and_asset_health"
+    },
+    {
+      "kpi_id": "batch_acceptance_rate",
+      "kpi_name": "Batch Acceptance Rate",
+      "domain_id": "quality_and_conformance"
+    },
+    {
+      "kpi_id": "blockage_time",
+      "kpi_name": "Blockage Time",
+      "domain_id": "flow_balance_and_inventory"
+    },
+    {
+      "kpi_id": "bottleneck_identification_index",
+      "kpi_name": "Bottleneck Identification Index",
+      "domain_id": "constraint_and_system_dynamics"
+    },
+    {
+      "kpi_id": "bottleneck_throughput",
+      "kpi_name": "Bottleneck Throughput",
+      "domain_id": "output_and_throughput"
+    },
+    {
+      "kpi_id": "byproduct_rate",
+      "kpi_name": "Byproduct Rate",
+      "domain_id": "resource_efficiency_and_utilities"
+    },
+    {
+      "kpi_id": "campaign_efficiency",
+      "kpi_name": "Campaign Efficiency",
+      "domain_id": "planning_and_schedule_attainment"
+    },
+    {
+      "kpi_id": "capacity_utilization",
+      "kpi_name": "Capacity Utilization",
+      "domain_id": "output_and_throughput"
+    },
+    {
+      "kpi_id": "changeover_frequency",
+      "kpi_name": "Changeover Frequency",
+      "domain_id": "planning_and_schedule_attainment"
+    },
+    {
+      "kpi_id": "changeover_time",
+      "kpi_name": "Changeover Time",
+      "domain_id": "planning_and_schedule_attainment"
+    },
+    {
+      "kpi_id": "coefficient_of_variation",
+      "kpi_name": "Coefficient of Variation",
+      "domain_id": "stability_variation_and_decision_confidence"
+    },
+    {
+      "kpi_id": "compliance_rate",
+      "kpi_name": "Compliance Rate",
+      "domain_id": "safety_risk_and_compliance"
+    },
+    {
+      "kpi_id": "condition_deviation_score",
+      "kpi_name": "Condition Deviation Score",
+      "domain_id": "degradation_and_predictive_indicators"
+    },
+    {
+      "kpi_id": "constraint_downtime_impact",
+      "kpi_name": "Constraint Downtime Impact",
+      "domain_id": "constraint_and_system_dynamics"
+    },
+    {
+      "kpi_id": "constraint_speed_loss",
+      "kpi_name": "Constraint Speed Loss",
+      "domain_id": "constraint_and_system_dynamics"
+    },
+    {
+      "kpi_id": "constraint_throughput_contribution",
+      "kpi_name": "Constraint Throughput Contribution",
+      "domain_id": "output_and_throughput"
+    },
+    {
+      "kpi_id": "constraint_utilization",
+      "kpi_name": "Constraint Utilization",
+      "domain_id": "constraint_and_system_dynamics"
+    },
+    {
+      "kpi_id": "contribution_margin",
+      "kpi_name": "Contribution Margin",
+      "domain_id": "cost_and_profitability"
+    },
+    {
+      "kpi_id": "conversion_cost",
+      "kpi_name": "Conversion Cost",
+      "domain_id": "cost_and_profitability"
+    },
+    {
+      "kpi_id": "conversion_efficiency",
+      "kpi_name": "Conversion Efficiency",
+      "domain_id": "resource_efficiency_and_utilities"
+    },
+    {
+      "kpi_id": "cost_of_poor_quality",
+      "kpi_name": "Cost of Poor Quality",
+      "domain_id": "quality_and_conformance"
+    },
+    {
+      "kpi_id": "cost_per_unit",
+      "kpi_name": "Cost per Unit",
+      "domain_id": "cost_and_profitability"
+    },
+    {
+      "kpi_id": "cost_variance",
+      "kpi_name": "Cost Variance",
+      "domain_id": "cost_and_profitability"
+    },
+    {
+      "kpi_id": "crew_performance_variability",
+      "kpi_name": "Crew Performance Variability",
+      "domain_id": "labor_and_work_execution"
+    },
+    {
+      "kpi_id": "customer_reject_rate",
+      "kpi_name": "Customer Reject Rate",
+      "domain_id": "quality_and_conformance"
+    },
+    {
+      "kpi_id": "cycle_time_loss",
+      "kpi_name": "Cycle Time Loss",
+      "domain_id": "performance_and_speed_loss"
+    },
+    {
+      "kpi_id": "data_availability",
+      "kpi_name": "Data Availability",
+      "domain_id": "stability_variation_and_decision_confidence"
+    },
+    {
+      "kpi_id": "data_latency",
+      "kpi_name": "Data Latency",
+      "domain_id": "stability_variation_and_decision_confidence"
+    },
+    {
+      "kpi_id": "decision_latency",
+      "kpi_name": "Decision Latency",
+      "domain_id": "decision_and_response_effectiveness"
+    },
+    {
+      "kpi_id": "defect_rate",
+      "kpi_name": "Defect Rate",
+      "domain_id": "quality_and_conformance"
+    },
+    {
+      "kpi_id": "defects_per_unit",
+      "kpi_name": "Defects per Unit",
+      "domain_id": "quality_and_conformance"
+    },
+    {
+      "kpi_id": "dependency_delay_rate",
+      "kpi_name": "Dependency Delay Rate",
+      "domain_id": "coordination_and_dependency_losses"
+    },
+    {
+      "kpi_id": "deviation_frequency",
+      "kpi_name": "Deviation Frequency",
+      "domain_id": "quality_and_conformance"
+    },
+    {
+      "kpi_id": "direct_vs_indirect_labor_ratio",
+      "kpi_name": "Direct vs Indirect Labor Ratio",
+      "domain_id": "labor_and_work_execution"
+    },
+    {
+      "kpi_id": "downtime",
+      "kpi_name": "Downtime",
+      "domain_id": "availability_and_downtime"
+    },
+    {
+      "kpi_id": "downtime_frequency",
+      "kpi_name": "Downtime Frequency",
+      "domain_id": "availability_and_downtime"
+    },
+    {
+      "kpi_id": "energy_consumption_rate",
+      "kpi_name": "Energy Consumption Rate",
+      "domain_id": "resource_efficiency_and_utilities"
+    },
+    {
+      "kpi_id": "energy_cost_per_unit",
+      "kpi_name": "Energy Cost per Unit",
+      "domain_id": "cost_and_profitability"
+    },
+    {
+      "kpi_id": "energy_efficiency_loss",
+      "kpi_name": "Energy Efficiency Loss",
+      "domain_id": "resource_efficiency_and_utilities"
+    },
+    {
+      "kpi_id": "energy_per_unit",
+      "kpi_name": "Energy per Unit",
+      "domain_id": "resource_efficiency_and_utilities"
+    },
+    {
+      "kpi_id": "environmental_exceedance_rate",
+      "kpi_name": "Environmental Exceedance Rate",
+      "domain_id": "safety_risk_and_compliance"
+    },
+    {
+      "kpi_id": "expediting_rate",
+      "kpi_name": "Expediting Rate",
+      "domain_id": "planning_and_schedule_attainment"
+    },
+    {
+      "kpi_id": "exposure_time",
+      "kpi_name": "Exposure Time",
+      "domain_id": "safety_risk_and_compliance"
+    },
+    {
+      "kpi_id": "failure_frequency",
+      "kpi_name": "Failure Frequency",
+      "domain_id": "maintenance_and_asset_health"
+    },
+    {
+      "kpi_id": "failure_prediction_confidence",
+      "kpi_name": "Failure Prediction Confidence",
+      "domain_id": "degradation_and_predictive_indicators"
+    },
+    {
+      "kpi_id": "failure_rate",
+      "kpi_name": "Failure Rate",
+      "domain_id": "maintenance_and_asset_health"
+    },
+    {
+      "kpi_id": "first_pass_yield",
+      "kpi_name": "First Pass Yield",
+      "domain_id": "quality_and_conformance"
+    },
+    {
+      "kpi_id": "flow_efficiency",
+      "kpi_name": "Flow Efficiency",
+      "domain_id": "flow_balance_and_inventory"
+    },
+    {
+      "kpi_id": "flow_variability",
+      "kpi_name": "Flow Variability",
+      "domain_id": "flow_balance_and_inventory"
+    },
+    {
+      "kpi_id": "forecast_accuracy",
+      "kpi_name": "Forecast Accuracy",
+      "domain_id": "planning_and_schedule_attainment"
+    },
+    {
+      "kpi_id": "forecast_error",
+      "kpi_name": "Forecast Error",
+      "domain_id": "stability_variation_and_decision_confidence"
+    },
+    {
+      "kpi_id": "good_output_rate",
+      "kpi_name": "Good Output Rate",
+      "domain_id": "output_and_throughput"
+    },
+    {
+      "kpi_id": "handoff_delay_time",
+      "kpi_name": "Handoff Delay Time",
+      "domain_id": "coordination_and_dependency_losses"
+    },
+    {
+      "kpi_id": "ideal_cycle_time",
+      "kpi_name": "Ideal Cycle Time",
+      "domain_id": "performance_and_speed_loss"
+    },
+    {
+      "kpi_id": "idle_energy_consumption",
+      "kpi_name": "Idle Energy Consumption",
+      "domain_id": "resource_efficiency_and_utilities"
+    },
+    {
+      "kpi_id": "idle_time",
+      "kpi_name": "Idle Time",
+      "domain_id": "availability_and_downtime"
+    },
+    {
+      "kpi_id": "incident_rate",
+      "kpi_name": "Incident Rate",
+      "domain_id": "safety_risk_and_compliance"
+    },
+    {
+      "kpi_id": "inter_process_wait_time",
+      "kpi_name": "Inter-process Wait Time",
+      "domain_id": "coordination_and_dependency_losses"
+    },
+    {
+      "kpi_id": "inventory_accuracy",
+      "kpi_name": "Inventory Accuracy",
+      "domain_id": "flow_balance_and_inventory"
+    },
+    {
+      "kpi_id": "inventory_days_on_hand",
+      "kpi_name": "Inventory Days on Hand",
+      "domain_id": "flow_balance_and_inventory"
+    },
+    {
+      "kpi_id": "inventory_exposure_time",
+      "kpi_name": "Inventory Exposure Time",
+      "domain_id": "flow_balance_and_inventory"
+    },
+    {
+      "kpi_id": "inventory_turnover",
+      "kpi_name": "Inventory Turnover",
+      "domain_id": "flow_balance_and_inventory"
+    },
+    {
+      "kpi_id": "kpi_variability",
+      "kpi_name": "KPI Variability",
+      "domain_id": "stability_variation_and_decision_confidence"
+    },
+    {
+      "kpi_id": "labor_cost_per_unit",
+      "kpi_name": "Labor Cost per Unit",
+      "domain_id": "labor_and_work_execution"
+    },
+    {
+      "kpi_id": "labor_cost_ratio",
+      "kpi_name": "Labor Cost Ratio",
+      "domain_id": "cost_and_profitability"
+    },
+    {
+      "kpi_id": "labor_efficiency",
+      "kpi_name": "Labor Efficiency",
+      "domain_id": "labor_and_work_execution"
+    },
+    {
+      "kpi_id": "labor_hours_per_unit",
+      "kpi_name": "Labor Hours per Unit",
+      "domain_id": "labor_and_work_execution"
+    },
+    {
+      "kpi_id": "labor_productivity",
+      "kpi_name": "Labor Productivity",
+      "domain_id": "labor_and_work_execution"
+    },
+    {
+      "kpi_id": "labor_utilization",
+      "kpi_name": "Labor Utilization",
+      "domain_id": "labor_and_work_execution"
+    },
+    {
+      "kpi_id": "line_balance_index",
+      "kpi_name": "Line Balance Index",
+      "domain_id": "flow_balance_and_inventory"
+    },
+    {
+      "kpi_id": "lost_throughput_from_constraint",
+      "kpi_name": "Lost Throughput from Constraint",
+      "domain_id": "constraint_and_system_dynamics"
+    },
+    {
+      "kpi_id": "maintenance_backlog_age",
+      "kpi_name": "Maintenance Backlog Age",
+      "domain_id": "maintenance_and_asset_health"
+    },
+    {
+      "kpi_id": "maintenance_cost_per_asset",
+      "kpi_name": "Maintenance Cost per Asset",
+      "domain_id": "maintenance_and_asset_health"
+    },
+    {
+      "kpi_id": "maintenance_cost_per_output",
+      "kpi_name": "Maintenance Cost per Output",
+      "domain_id": "maintenance_and_asset_health"
+    },
+    {
+      "kpi_id": "maintenance_cost_ratio",
+      "kpi_name": "Maintenance Cost Ratio",
+      "domain_id": "cost_and_profitability"
+    },
+    {
+      "kpi_id": "maintenance_effectiveness",
+      "kpi_name": "Maintenance Effectiveness",
+      "domain_id": "maintenance_and_asset_health"
+    },
+    {
+      "kpi_id": "maintenance_schedule_compliance",
+      "kpi_name": "Maintenance Schedule Compliance",
+      "domain_id": "maintenance_and_asset_health"
+    },
+    {
+      "kpi_id": "margin_per_unit",
+      "kpi_name": "Margin per Unit",
+      "domain_id": "cost_and_profitability"
+    },
+    {
+      "kpi_id": "material_cost_per_unit",
+      "kpi_name": "Material Cost per Unit",
+      "domain_id": "cost_and_profitability"
+    },
+    {
+      "kpi_id": "material_delay_time",
+      "kpi_name": "Material Delay Time",
+      "domain_id": "flow_balance_and_inventory"
+    },
+    {
+      "kpi_id": "material_efficiency",
+      "kpi_name": "Material Efficiency",
+      "domain_id": "resource_efficiency_and_utilities"
+    },
+    {
+      "kpi_id": "material_loss_rate",
+      "kpi_name": "Material Loss Rate",
+      "domain_id": "resource_efficiency_and_utilities"
+    },
+    {
+      "kpi_id": "microstop_duration",
+      "kpi_name": "Microstop Duration",
+      "domain_id": "performance_and_speed_loss"
+    },
+    {
+      "kpi_id": "microstop_frequency",
+      "kpi_name": "Microstop Frequency",
+      "domain_id": "performance_and_speed_loss"
+    },
+    {
+      "kpi_id": "minimum_sustainable_throughput",
+      "kpi_name": "Minimum Sustainable Throughput",
+      "domain_id": "output_and_throughput"
+    },
+    {
+      "kpi_id": "mtbf",
+      "kpi_name": "Mean Time Between Failures (MTBF)",
+      "domain_id": "maintenance_and_asset_health"
+    },
+    {
+      "kpi_id": "mttr",
+      "kpi_name": "Mean Time To Repair (MTTR)",
+      "domain_id": "maintenance_and_asset_health"
+    },
+    {
+      "kpi_id": "near_miss_rate",
+      "kpi_name": "Near Miss Rate",
+      "domain_id": "safety_risk_and_compliance"
+    },
+    {
+      "kpi_id": "nee",
+      "kpi_name": "NEE",
+      "domain_id": "availability_and_downtime"
+    },
+    {
+      "kpi_id": "net_production",
+      "kpi_name": "Net Production",
+      "domain_id": "output_and_throughput"
+    },
+    {
+      "kpi_id": "oee",
+      "kpi_name": "OEE",
+      "domain_id": "output_and_throughput"
+    },
+    {
+      "kpi_id": "ole",
+      "kpi_name": "OLE",
+      "domain_id": "output_and_throughput"
+    },
+    {
+      "kpi_id": "on_time_delivery",
+      "kpi_name": "On-Time Delivery",
+      "domain_id": "planning_and_schedule_attainment"
+    },
+    {
+      "kpi_id": "ooe",
+      "kpi_name": "OOE",
+      "domain_id": "output_and_throughput"
+    },
+    {
+      "kpi_id": "operating_margin",
+      "kpi_name": "Operating Margin",
+      "domain_id": "cost_and_profitability"
+    },
+    {
+      "kpi_id": "order_completion_rate",
+      "kpi_name": "Order Completion Rate",
+      "domain_id": "planning_and_schedule_attainment"
+    },
+    {
+      "kpi_id": "order_lead_time",
+      "kpi_name": "Order Lead Time",
+      "domain_id": "planning_and_schedule_attainment"
+    },
+    {
+      "kpi_id": "out_of_spec_time",
+      "kpi_name": "Out-of-Spec Time",
+      "domain_id": "quality_and_conformance"
+    },
+    {
+      "kpi_id": "overall_yield",
+      "kpi_name": "Overall Yield",
+      "domain_id": "quality_and_conformance"
+    },
+    {
+      "kpi_id": "overtime_ratio",
+      "kpi_name": "Overtime Ratio",
+      "domain_id": "labor_and_work_execution"
+    },
+    {
+      "kpi_id": "peak_throughput",
+      "kpi_name": "Peak Throughput",
+      "domain_id": "output_and_throughput"
+    },
+    {
+      "kpi_id": "performance_degradation_rate",
+      "kpi_name": "Performance Degradation Rate",
+      "domain_id": "degradation_and_predictive_indicators"
+    },
+    {
+      "kpi_id": "performance_rate",
+      "kpi_name": "Performance Rate",
+      "domain_id": "performance_and_speed_loss"
+    },
+    {
+      "kpi_id": "permit_compliance_rate",
+      "kpi_name": "Permit Compliance Rate",
+      "domain_id": "safety_risk_and_compliance"
+    },
+    {
+      "kpi_id": "planned_downtime",
+      "kpi_name": "Planned Downtime",
+      "domain_id": "availability_and_downtime"
+    },
+    {
+      "kpi_id": "planned_vs_unplanned_maintenance_ratio",
+      "kpi_name": "Planned vs Unplanned Maintenance Ratio",
+      "domain_id": "maintenance_and_asset_health"
+    },
+    {
+      "kpi_id": "planning_accuracy",
+      "kpi_name": "Planning Accuracy",
+      "domain_id": "planning_and_schedule_attainment"
+    },
+    {
+      "kpi_id": "predictability_index",
+      "kpi_name": "Predictability Index",
+      "domain_id": "stability_variation_and_decision_confidence"
+    },
+    {
+      "kpi_id": "preventive_maintenance_completion_rate",
+      "kpi_name": "Preventive Maintenance Completion Rate",
+      "domain_id": "maintenance_and_asset_health"
+    },
+    {
+      "kpi_id": "process_capability_index",
+      "kpi_name": "Process Capability Index (Cp/Cpk)",
+      "domain_id": "stability_variation_and_decision_confidence"
+    },
+    {
+      "kpi_id": "process_drift_rate",
+      "kpi_name": "Process Drift Rate",
+      "domain_id": "stability_variation_and_decision_confidence"
+    },
+    {
+      "kpi_id": "production_attainment",
+      "kpi_name": "Production Attainment",
+      "domain_id": "output_and_throughput"
+    },
+    {
+      "kpi_id": "production_plan_stability",
+      "kpi_name": "Production Plan Stability",
+      "domain_id": "planning_and_schedule_attainment"
+    },
+    {
+      "kpi_id": "quality_loss_rate",
+      "kpi_name": "Quality Loss Rate",
+      "domain_id": "quality_and_conformance"
+    },
+    {
+      "kpi_id": "queue_time",
+      "kpi_name": "Queue Time",
+      "domain_id": "flow_balance_and_inventory"
+    },
+    {
+      "kpi_id": "rate_efficiency",
+      "kpi_name": "Rate Efficiency",
+      "domain_id": "performance_and_speed_loss"
+    },
+    {
+      "kpi_id": "rate_of_change",
+      "kpi_name": "Rate of Change",
+      "domain_id": "stability_variation_and_decision_confidence"
+    },
+    {
+      "kpi_id": "reactive_maintenance_ratio",
+      "kpi_name": "Reactive Maintenance Ratio",
+      "domain_id": "maintenance_and_asset_health"
+    },
+    {
+      "kpi_id": "recordable_injury_rate",
+      "kpi_name": "Recordable Injury Rate",
+      "domain_id": "safety_risk_and_compliance"
+    },
+    {
+      "kpi_id": "remaining_useful_life_estimated",
+      "kpi_name": "Remaining Useful Life (estimated)",
+      "domain_id": "degradation_and_predictive_indicators"
+    },
+    {
+      "kpi_id": "repeat_failure_rate",
+      "kpi_name": "Repeat Failure Rate",
+      "domain_id": "maintenance_and_asset_health"
+    },
+    {
+      "kpi_id": "residence_time",
+      "kpi_name": "Residence Time",
+      "domain_id": "flow_balance_and_inventory"
+    },
+    {
+      "kpi_id": "resource_cost_per_unit",
+      "kpi_name": "Resource Cost per Unit",
+      "domain_id": "resource_efficiency_and_utilities"
+    },
+    {
+      "kpi_id": "resource_intensity",
+      "kpi_name": "Resource Intensity",
+      "domain_id": "resource_efficiency_and_utilities"
+    },
+    {
+      "kpi_id": "rework_cost",
+      "kpi_name": "Rework Cost",
+      "domain_id": "cost_and_profitability"
+    },
+    {
+      "kpi_id": "rework_rate",
+      "kpi_name": "Rework Rate",
+      "domain_id": "quality_and_conformance"
+    },
+    {
+      "kpi_id": "rework_time",
+      "kpi_name": "Rework Time",
+      "domain_id": "quality_and_conformance"
+    },
+    {
+      "kpi_id": "run_time_ratio",
+      "kpi_name": "Run Time Ratio",
+      "domain_id": "availability_and_downtime"
+    },
+    {
+      "kpi_id": "safety_intervention_rate",
+      "kpi_name": "Safety Intervention Rate",
+      "domain_id": "safety_risk_and_compliance"
+    },
+    {
+      "kpi_id": "safety_system_availability",
+      "kpi_name": "Safety System Availability",
+      "domain_id": "safety_risk_and_compliance"
+    },
+    {
+      "kpi_id": "schedule_adherence",
+      "kpi_name": "Schedule Adherence",
+      "domain_id": "planning_and_schedule_attainment"
+    },
+    {
+      "kpi_id": "schedule_adherence_labor",
+      "kpi_name": "Schedule Adherence (Labor)",
+      "domain_id": "labor_and_work_execution"
+    },
+    {
+      "kpi_id": "schedule_attainment",
+      "kpi_name": "Schedule Attainment",
+      "domain_id": "planning_and_schedule_attainment"
+    },
+    {
+      "kpi_id": "schedule_volatility",
+      "kpi_name": "Schedule Volatility",
+      "domain_id": "planning_and_schedule_attainment"
+    },
+    {
+      "kpi_id": "scrap_cost",
+      "kpi_name": "Scrap Cost",
+      "domain_id": "quality_and_conformance"
+    },
+    {
+      "kpi_id": "scrap_cost_financial",
+      "kpi_name": "Scrap Cost",
+      "domain_id": "cost_and_profitability"
+    },
+    {
+      "kpi_id": "scrap_rate",
+      "kpi_name": "Scrap Rate",
+      "domain_id": "quality_and_conformance"
+    },
+    {
+      "kpi_id": "shutdown_time",
+      "kpi_name": "Shutdown Time",
+      "domain_id": "availability_and_downtime"
+    },
+    {
+      "kpi_id": "signal_to_noise_ratio",
+      "kpi_name": "Signal-to-Noise Ratio",
+      "domain_id": "stability_variation_and_decision_confidence"
+    },
+    {
+      "kpi_id": "speed_loss",
+      "kpi_name": "Speed Loss",
+      "domain_id": "performance_and_speed_loss"
+    },
+    {
+      "kpi_id": "speed_variability",
+      "kpi_name": "Speed Variability",
+      "domain_id": "performance_and_speed_loss"
+    },
+    {
+      "kpi_id": "standard_deviation",
+      "kpi_name": "Standard Deviation",
+      "domain_id": "stability_variation_and_decision_confidence"
+    },
+    {
+      "kpi_id": "startup_time",
+      "kpi_name": "Startup Time",
+      "domain_id": "availability_and_downtime"
+    },
+    {
+      "kpi_id": "starvation_time",
+      "kpi_name": "Starvation Time",
+      "domain_id": "flow_balance_and_inventory"
+    },
+    {
+      "kpi_id": "sustained_throughput",
+      "kpi_name": "Sustained Throughput",
+      "domain_id": "output_and_throughput"
+    },
+    {
+      "kpi_id": "synchronization_loss",
+      "kpi_name": "Synchronization Loss",
+      "domain_id": "coordination_and_dependency_losses"
+    },
+    {
+      "kpi_id": "system_throughput_sensitivity",
+      "kpi_name": "System Throughput Sensitivity",
+      "domain_id": "constraint_and_system_dynamics"
+    },
+    {
+      "kpi_id": "taed",
+      "kpi_name": "TAED",
+      "domain_id": "output_and_throughput"
+    },
+    {
+      "kpi_id": "teep",
+      "kpi_name": "TEEP",
+      "domain_id": "output_and_throughput"
+    },
+    {
+      "kpi_id": "theoretical_capacity",
+      "kpi_name": "Theoretical Capacity",
+      "domain_id": "performance_and_speed_loss"
+    },
+    {
+      "kpi_id": "throughput_rate",
+      "kpi_name": "Throughput Rate",
+      "domain_id": "output_and_throughput"
+    },
+    {
+      "kpi_id": "time_in_state",
+      "kpi_name": "Time in State",
+      "domain_id": "availability_and_downtime"
+    },
+    {
+      "kpi_id": "time_to_detect",
+      "kpi_name": "Time to Detect (TTD)",
+      "domain_id": "decision_and_response_effectiveness"
+    },
+    {
+      "kpi_id": "time_to_resolution",
+      "kpi_name": "Time to Resolution",
+      "domain_id": "decision_and_response_effectiveness"
+    },
+    {
+      "kpi_id": "time_to_respond",
+      "kpi_name": "Time to Respond (TTR)",
+      "domain_id": "decision_and_response_effectiveness"
+    },
+    {
+      "kpi_id": "total_operating_cost",
+      "kpi_name": "Total Operating Cost",
+      "domain_id": "cost_and_profitability"
+    },
+    {
+      "kpi_id": "total_output",
+      "kpi_name": "Total Output",
+      "domain_id": "output_and_throughput"
+    },
+    {
+      "kpi_id": "training_compliance_rate",
+      "kpi_name": "Training Compliance Rate",
+      "domain_id": "labor_and_work_execution"
+    },
+    {
+      "kpi_id": "transfer_efficiency",
+      "kpi_name": "Transfer Efficiency",
+      "domain_id": "coordination_and_dependency_losses"
+    },
+    {
+      "kpi_id": "unplanned_downtime",
+      "kpi_name": "Unplanned Downtime",
+      "domain_id": "availability_and_downtime"
+    },
+    {
+      "kpi_id": "unsafe_condition_duration",
+      "kpi_name": "Unsafe Condition Duration",
+      "domain_id": "safety_risk_and_compliance"
+    },
+    {
+      "kpi_id": "uptime",
+      "kpi_name": "Uptime",
+      "domain_id": "availability_and_downtime"
+    },
+    {
+      "kpi_id": "utility_consumption_rate",
+      "kpi_name": "Utility Consumption Rate",
+      "domain_id": "resource_efficiency_and_utilities"
+    },
+    {
+      "kpi_id": "utility_loss_rate",
+      "kpi_name": "Utility Loss Rate",
+      "domain_id": "resource_efficiency_and_utilities"
+    },
+    {
+      "kpi_id": "value_added_labor_ratio",
+      "kpi_name": "Value-Added Labor Ratio",
+      "domain_id": "labor_and_work_execution"
+    },
+    {
+      "kpi_id": "variance_to_target",
+      "kpi_name": "Variance to Target",
+      "domain_id": "stability_variation_and_decision_confidence"
+    },
+    {
+      "kpi_id": "waste_cost",
+      "kpi_name": "Waste Cost",
+      "domain_id": "cost_and_profitability"
+    },
+    {
+      "kpi_id": "waste_generation_rate",
+      "kpi_name": "Waste Generation Rate",
+      "domain_id": "resource_efficiency_and_utilities"
+    },
+    {
+      "kpi_id": "water_usage_per_unit",
+      "kpi_name": "Water Usage per Unit",
+      "domain_id": "resource_efficiency_and_utilities"
+    },
+    {
+      "kpi_id": "wip_level",
+      "kpi_name": "Work In Progress (WIP) Level",
+      "domain_id": "flow_balance_and_inventory"
+    },
+    {
+      "kpi_id": "wip_turnover_rate",
+      "kpi_name": "WIP Turnover Rate",
+      "domain_id": "flow_balance_and_inventory"
+    },
+    {
+      "kpi_id": "work_completion_rate",
+      "kpi_name": "Work Completion Rate",
+      "domain_id": "labor_and_work_execution"
+    },
+    {
+      "kpi_id": "work_order_completion_rate",
+      "kpi_name": "Work Order Completion Rate",
+      "domain_id": "maintenance_and_asset_health"
+    }
+  ]
+}

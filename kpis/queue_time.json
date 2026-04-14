@@ -1,0 +1,24 @@
+{
+  "kpi_id": "queue_time",
+  "kpi_name": "Queue Time",
+  "measures": "Time material spends waiting before processing",
+  "definition": "Queue time is the elapsed waiting time before processing begins.",
+  "indicates": "Whether waiting before processing is excessive.",
+  "problem_domains_associated": [
+    "flow_balance_and_inventory"
+  ],
+  "problem_subdomains_associated": [
+    "wip_exceeds_target",
+    "material_delay_between_steps"
+  ],
+  "required_inputs": [
+    {
+      "name": "queue_duration",
+      "type": "duration"
+    }
+  ],
+  "transformations": [],
+  "expression": {
+    "human_readable": "queue_time = queue_duration"
+  }
+}

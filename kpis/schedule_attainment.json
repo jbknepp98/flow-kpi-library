@@ -1,0 +1,29 @@
+{
+  "kpi_id": "schedule_attainment",
+  "kpi_name": "Schedule Attainment",
+  "measures": "Share of scheduled work completed as planned",
+  "definition": "Schedule attainment is work completed as scheduled divided by total scheduled work for the same interval.",
+  "indicates": "Whether the production schedule is being met.",
+  "problem_domains_associated": [
+    "planning_and_schedule_attainment"
+  ],
+  "problem_subdomains_associated": [
+    "poor_schedule_adherence"
+  ],
+  "required_inputs": [
+    {
+      "name": "work_completed_as_scheduled",
+      "type": "cumulative_quantity"
+    },
+    {
+      "name": "total_scheduled_work",
+      "type": "cumulative_quantity"
+    }
+  ],
+  "transformations": [
+    "delta"
+  ],
+  "expression": {
+    "human_readable": "schedule_attainment = delta(work_completed_as_scheduled)/delta(total_scheduled_work)"
+  }
+}

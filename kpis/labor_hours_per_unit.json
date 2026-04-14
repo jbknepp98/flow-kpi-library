@@ -1,0 +1,29 @@
+{
+  "kpi_id": "labor_hours_per_unit",
+  "kpi_name": "Labor Hours per Unit",
+  "measures": "Labor time required per unit of output",
+  "definition": "Labor hours per unit is total labor time divided by total output for the same interval.",
+  "indicates": "Whether too much labor time is required per unit of output.",
+  "problem_domains_associated": [
+    "labor_and_work_execution"
+  ],
+  "problem_subdomains_associated": [
+    "labor_hours_per_unit_too_high"
+  ],
+  "required_inputs": [
+    {
+      "name": "total_labor_time",
+      "type": "duration"
+    },
+    {
+      "name": "total_output",
+      "type": "cumulative_quantity"
+    }
+  ],
+  "transformations": [
+    "delta"
+  ],
+  "expression": {
+    "human_readable": "labor_hours_per_unit = delta(total_labor_time)/delta(total_output)"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "kpi_id": "planned_vs_unplanned_maintenance_ratio",
+  "kpi_name": "Planned vs Unplanned Maintenance Ratio",
+  "measures": "Relative amount of planned maintenance compared with unplanned maintenance",
+  "definition": "Planned versus unplanned maintenance ratio is planned maintenance work divided by unplanned maintenance work for the same interval.",
+  "indicates": "Whether planned maintenance is outweighing emergency work.",
+  "problem_domains_associated": [
+    "maintenance_and_asset_health"
+  ],
+  "problem_subdomains_associated": [
+    "equipment_is_unreliable",
+    "maintenance_is_reactive"
+  ],
+  "required_inputs": [
+    {
+      "name": "planned_maintenance_work",
+      "type": "cumulative_quantity"
+    },
+    {
+      "name": "unplanned_maintenance_work",
+      "type": "cumulative_quantity"
+    }
+  ],
+  "transformations": [
+    "delta"
+  ],
+  "expression": {
+    "human_readable": "planned_vs_unplanned_maintenance_ratio = delta(planned_maintenance_work)/delta(unplanned_maintenance_work)"
+  }
+}

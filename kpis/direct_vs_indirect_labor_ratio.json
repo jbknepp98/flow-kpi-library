@@ -1,0 +1,29 @@
+{
+  "kpi_id": "direct_vs_indirect_labor_ratio",
+  "kpi_name": "Direct vs Indirect Labor Ratio",
+  "measures": "Relative amount of direct labor compared with indirect labor",
+  "definition": "Direct versus indirect labor ratio is direct labor time divided by indirect labor time for the same interval.",
+  "indicates": "Whether the labor mix is shifting away from direct value-adding work.",
+  "problem_domains_associated": [
+    "labor_and_work_execution"
+  ],
+  "problem_subdomains_associated": [
+    "labor_hours_per_unit_too_high"
+  ],
+  "required_inputs": [
+    {
+      "name": "direct_labor_time",
+      "type": "duration"
+    },
+    {
+      "name": "indirect_labor_time",
+      "type": "duration"
+    }
+  ],
+  "transformations": [
+    "delta"
+  ],
+  "expression": {
+    "human_readable": "direct_vs_indirect_labor_ratio = delta(direct_labor_time)/delta(indirect_labor_time)"
+  }
+}

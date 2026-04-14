@@ -1,0 +1,25 @@
+{
+  "kpi_id": "ideal_cycle_time",
+  "kpi_name": "Ideal Cycle Time",
+  "measures": "Expected elapsed time per cycle at ideal conditions",
+  "definition": "Ideal cycle time is the expected elapsed time per cycle at ideal conditions.",
+  "indicates": "What cycle time should be achievable when speed loss is absent.",
+  "problem_domains_associated": [
+    "performance_and_speed_loss"
+  ],
+  "problem_subdomains_associated": [
+    "actual_rate_below_expected",
+    "cycle_time_longer_than_expected",
+    "excessive_speed_loss"
+  ],
+  "required_inputs": [
+    {
+      "name": "ideal_cycle_duration",
+      "type": "duration"
+    }
+  ],
+  "transformations": [],
+  "expression": {
+    "human_readable": "ideal_cycle_time = ideal_cycle_duration"
+  }
+}

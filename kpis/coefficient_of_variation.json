@@ -1,0 +1,31 @@
+{
+  "kpi_id": "coefficient_of_variation",
+  "kpi_name": "Coefficient of Variation",
+  "measures": "Relative variation normalized by the mean",
+  "definition": "Coefficient of variation is standard deviation divided by mean value for the same interval.",
+  "indicates": "Whether variation is large relative to the typical level of the signal.",
+  "problem_domains_associated": [
+    "stability_variation_and_decision_confidence"
+  ],
+  "problem_subdomains_associated": [
+    "low_data_availability",
+    "inconsistent_kpis",
+    "high_variability_in_process"
+  ],
+  "required_inputs": [
+    {
+      "name": "standard_deviation_value",
+      "type": "state_quantity"
+    },
+    {
+      "name": "mean_value",
+      "type": "state_quantity"
+    }
+  ],
+  "transformations": [
+    "delta"
+  ],
+  "expression": {
+    "human_readable": "coefficient_of_variation = delta(standard_deviation_value)/delta(mean_value)"
+  }
+}

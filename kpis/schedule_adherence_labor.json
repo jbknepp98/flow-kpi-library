@@ -1,0 +1,32 @@
+{
+  "kpi_id": "schedule_adherence_labor",
+  "kpi_name": "Schedule Adherence (Labor)",
+  "measures": "Share of labor activity executed according to schedule",
+  "definition": "Labor schedule adherence is labor activity completed according to schedule divided by total scheduled labor activity for the same interval.",
+  "indicates": "Whether labor execution is following the planned schedule.",
+  "problem_domains_associated": [
+    "labor_and_work_execution",
+    "planning_and_schedule_attainment"
+  ],
+  "problem_subdomains_associated": [
+    "labor_hours_per_unit_too_high",
+    "poor_schedule_adherence",
+    "poor_schedule_adherence_by_labor"
+  ],
+  "required_inputs": [
+    {
+      "name": "labor_activity_completed_to_schedule",
+      "type": "cumulative_quantity"
+    },
+    {
+      "name": "scheduled_labor_activity",
+      "type": "cumulative_quantity"
+    }
+  ],
+  "transformations": [
+    "delta"
+  ],
+  "expression": {
+    "human_readable": "schedule_adherence_labor = delta(labor_activity_completed_to_schedule)/delta(scheduled_labor_activity)"
+  }
+}

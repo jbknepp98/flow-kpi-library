@@ -1,0 +1,33 @@
+{
+  "kpi_id": "material_efficiency",
+  "kpi_name": "Material Efficiency",
+  "measures": "Share of input material converted into usable output",
+  "definition": "Material efficiency is usable material output divided by total material input for the same interval.",
+  "indicates": "Whether material is being converted into output efficiently.",
+  "problem_domains_associated": [
+    "resource_efficiency_and_utilities",
+    "output_and_throughput"
+  ],
+  "problem_subdomains_associated": [
+    "excessive_energy_consumption",
+    "high_energy_per_unit",
+    "output_below_target",
+    "high_material_loss"
+  ],
+  "required_inputs": [
+    {
+      "name": "usable_material_output",
+      "type": "cumulative_quantity"
+    },
+    {
+      "name": "total_material_input",
+      "type": "cumulative_quantity"
+    }
+  ],
+  "transformations": [
+    "delta"
+  ],
+  "expression": {
+    "human_readable": "material_efficiency = delta(usable_material_output)/delta(total_material_input)"
+  }
+}

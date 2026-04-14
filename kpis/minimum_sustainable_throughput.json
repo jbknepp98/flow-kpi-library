@@ -1,0 +1,37 @@
+{
+  "kpi_id": "minimum_sustainable_throughput",
+  "kpi_name": "Minimum Sustainable Throughput",
+  "aliases": [
+    "minimum_operating_throughput"
+  ],
+  "measures": "Lowest rolling average throughput that can be maintained",
+  "definition": "Minimum sustainable throughput is the minimum rolling average throughput over a defined interval.",
+  "indicates": "Whether the operation can maintain an acceptable minimum output level.",
+  "problem_domains_associated": [
+    "output_and_throughput",
+    "stability_variation_and_decision_confidence"
+  ],
+  "problem_subdomains_associated": [
+    "throughput_not_sustained_over_time",
+    "low_data_availability",
+    "inconsistent_kpis"
+  ],
+  "required_inputs": [
+    {
+      "name": "usable_output",
+      "type": "cumulative_quantity"
+    },
+    {
+      "name": "elapsed_time",
+      "type": "duration"
+    }
+  ],
+  "transformations": [
+    "delta",
+    "rolling_avg",
+    "min"
+  ],
+  "expression": {
+    "human_readable": "minimum_sustainable_throughput = min(rolling_avg(delta(usable_output)/elapsed_time))"
+  }
+}

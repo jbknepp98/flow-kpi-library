@@ -1,0 +1,25 @@
+{
+  "kpi_id": "synchronization_loss",
+  "kpi_name": "Synchronization Loss",
+  "measures": "Observed loss caused by poor timing alignment across dependent activities",
+  "definition": "Synchronization loss is the measured loss caused by poor timing alignment across dependent activities.",
+  "indicates": "Whether poor coordination across dependencies is creating flow loss.",
+  "problem_domains_associated": [
+    "coordination_and_dependency_losses"
+  ],
+  "problem_subdomains_associated": [
+    "handoff_delays_between_processes",
+    "high_dependency_delay_rate",
+    "synchronization_loss_between_steps"
+  ],
+  "required_inputs": [
+    {
+      "name": "synchronization_loss_value",
+      "type": "state_quantity"
+    }
+  ],
+  "transformations": [],
+  "expression": {
+    "human_readable": "synchronization_loss = synchronization_loss_value"
+  }
+}

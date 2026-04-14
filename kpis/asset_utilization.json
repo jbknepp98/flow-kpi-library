@@ -1,0 +1,32 @@
+{
+  "kpi_id": "asset_utilization",
+  "kpi_name": "Asset Utilization",
+  "measures": "Share of available asset time spent in productive use",
+  "definition": "Asset utilization is productive asset time divided by available asset time for the same interval.",
+  "indicates": "Whether assets are being used productively enough.",
+  "problem_domains_associated": [
+    "maintenance_and_asset_health",
+    "output_and_throughput"
+  ],
+  "problem_subdomains_associated": [
+    "equipment_is_unreliable",
+    "output_below_target",
+    "capacity_not_fully_utilized"
+  ],
+  "required_inputs": [
+    {
+      "name": "productive_asset_time",
+      "type": "duration"
+    },
+    {
+      "name": "available_asset_time",
+      "type": "duration"
+    }
+  ],
+  "transformations": [
+    "delta"
+  ],
+  "expression": {
+    "human_readable": "asset_utilization = delta(productive_asset_time)/delta(available_asset_time)"
+  }
+}

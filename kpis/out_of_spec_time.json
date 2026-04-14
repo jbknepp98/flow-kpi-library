@@ -1,0 +1,24 @@
+{
+  "kpi_id": "out_of_spec_time",
+  "kpi_name": "Out-of-Spec Time",
+  "measures": "Elapsed time spent outside specification limits",
+  "definition": "Out-of-spec time is the elapsed time process conditions remain outside specification limits.",
+  "indicates": "Whether process conditions are drifting outside acceptable bounds for too long.",
+  "problem_domains_associated": [
+    "quality_and_conformance"
+  ],
+  "problem_subdomains_associated": [
+    "defect_rates_too_high",
+    "frequent_process_deviations"
+  ],
+  "required_inputs": [
+    {
+      "name": "out_of_spec_duration",
+      "type": "duration"
+    }
+  ],
+  "transformations": [],
+  "expression": {
+    "human_readable": "out_of_spec_time = out_of_spec_duration"
+  }
+}

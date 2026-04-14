@@ -1,0 +1,30 @@
+{
+  "kpi_id": "contribution_margin",
+  "kpi_name": "Contribution Margin",
+  "measures": "Revenue remaining after variable cost",
+  "definition": "Contribution margin is revenue minus variable cost for the same interval.",
+  "indicates": "Whether the operation is generating enough margin to cover fixed cost and profit expectations.",
+  "problem_domains_associated": [
+    "cost_and_profitability"
+  ],
+  "problem_subdomains_associated": [
+    "cost_per_unit_too_high",
+    "low_margin_per_unit"
+  ],
+  "required_inputs": [
+    {
+      "name": "revenue",
+      "type": "cumulative_quantity"
+    },
+    {
+      "name": "variable_cost",
+      "type": "cumulative_quantity"
+    }
+  ],
+  "transformations": [
+    "delta"
+  ],
+  "expression": {
+    "human_readable": "contribution_margin = delta(revenue) - delta(variable_cost)"
+  }
+}

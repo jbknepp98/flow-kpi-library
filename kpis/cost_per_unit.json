@@ -1,0 +1,29 @@
+{
+  "kpi_id": "cost_per_unit",
+  "kpi_name": "Cost per Unit",
+  "measures": "Total cost required per unit of output",
+  "definition": "Cost per unit is total cost divided by total output for the same interval.",
+  "indicates": "Whether cost burden per unit is too high.",
+  "problem_domains_associated": [
+    "cost_and_profitability"
+  ],
+  "problem_subdomains_associated": [
+    "cost_per_unit_too_high"
+  ],
+  "required_inputs": [
+    {
+      "name": "total_cost",
+      "type": "cumulative_quantity"
+    },
+    {
+      "name": "total_output",
+      "type": "cumulative_quantity"
+    }
+  ],
+  "transformations": [
+    "delta"
+  ],
+  "expression": {
+    "human_readable": "cost_per_unit = delta(total_cost)/delta(total_output)"
+  }
+}

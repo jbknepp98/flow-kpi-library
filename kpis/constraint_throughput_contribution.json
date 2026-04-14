@@ -1,0 +1,36 @@
+{
+  "kpi_id": "constraint_throughput_contribution",
+  "kpi_name": "Constraint Throughput Contribution",
+  "aliases": [
+    "constraint_output_share"
+  ],
+  "measures": "Share of total output attributable to the constraint flow",
+  "definition": "Constraint throughput contribution is bottleneck output divided by total output for the same interval.",
+  "indicates": "How strongly the constraint drives total system output.",
+  "problem_domains_associated": [
+    "output_and_throughput",
+    "constraint_and_system_dynamics"
+  ],
+  "problem_subdomains_associated": [
+    "constraint_limiting_output",
+    "lost_throughput_due_to_constraint",
+    "low_constraint_utilization",
+    "output_below_target"
+  ],
+  "required_inputs": [
+    {
+      "name": "bottleneck_output",
+      "type": "cumulative_quantity"
+    },
+    {
+      "name": "total_output",
+      "type": "cumulative_quantity"
+    }
+  ],
+  "transformations": [
+    "delta"
+  ],
+  "expression": {
+    "human_readable": "constraint_throughput_contribution = delta(bottleneck_output)/delta(total_output)"
+  }
+}

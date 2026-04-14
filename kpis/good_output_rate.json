@@ -1,0 +1,34 @@
+{
+  "kpi_id": "good_output_rate",
+  "kpi_name": "Good Output Rate",
+  "aliases": [
+    "conforming_output_rate"
+  ],
+  "measures": "Rate of conforming output over time",
+  "definition": "Good output divided by elapsed time.",
+  "indicates": "Whether the process is generating conforming output fast enough.",
+  "problem_domains_associated": [
+    "output_and_throughput",
+    "quality_and_conformance"
+  ],
+  "problem_subdomains_associated": [
+    "insufficient_good_output",
+    "defect_rates_too_high"
+  ],
+  "required_inputs": [
+    {
+      "name": "good_output",
+      "type": "cumulative_quantity"
+    },
+    {
+      "name": "elapsed_time",
+      "type": "duration"
+    }
+  ],
+  "transformations": [
+    "delta"
+  ],
+  "expression": {
+    "human_readable": "good_output_rate = delta(good_output)/elapsed_time"
+  }
+}

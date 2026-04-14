@@ -1,0 +1,23 @@
+{
+  "kpi_id": "maintenance_backlog_age",
+  "kpi_name": "Maintenance Backlog Age",
+  "measures": "Age of outstanding maintenance work",
+  "definition": "Maintenance backlog age is the elapsed time outstanding maintenance work has remained open.",
+  "indicates": "Whether open maintenance work is aging too long before completion.",
+  "problem_domains_associated": [
+    "maintenance_and_asset_health"
+  ],
+  "problem_subdomains_associated": [
+    "equipment_is_unreliable"
+  ],
+  "required_inputs": [
+    {
+      "name": "backlog_age_duration",
+      "type": "duration"
+    }
+  ],
+  "transformations": [],
+  "expression": {
+    "human_readable": "maintenance_backlog_age = backlog_age_duration"
+  }
+}

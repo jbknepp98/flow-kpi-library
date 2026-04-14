@@ -1,0 +1,32 @@
+{
+  "kpi_id": "alert_effectiveness",
+  "kpi_name": "Alert Effectiveness",
+  "measures": "Share of alerts that lead to useful action",
+  "definition": "Alert effectiveness is actionable alerts divided by total alerts for the same interval.",
+  "indicates": "Whether alerting is driving the right operational response.",
+  "problem_domains_associated": [
+    "decision_and_response_effectiveness"
+  ],
+  "problem_subdomains_associated": [
+    "slow_time_to_detect",
+    "slow_time_to_respond",
+    "slow_time_to_resolution",
+    "low_alert_effectiveness"
+  ],
+  "required_inputs": [
+    {
+      "name": "actionable_alerts",
+      "type": "event_count"
+    },
+    {
+      "name": "total_alerts",
+      "type": "event_count"
+    }
+  ],
+  "transformations": [
+    "delta"
+  ],
+  "expression": {
+    "human_readable": "alert_effectiveness = delta(actionable_alerts)/delta(total_alerts)"
+  }
+}

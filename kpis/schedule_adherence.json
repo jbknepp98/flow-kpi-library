@@ -1,0 +1,29 @@
+{
+  "kpi_id": "schedule_adherence",
+  "kpi_name": "Schedule Adherence",
+  "measures": "Share of work executed according to the released schedule",
+  "definition": "Schedule adherence is work executed according to schedule divided by total scheduled work for the same interval.",
+  "indicates": "Whether execution is following the released plan.",
+  "problem_domains_associated": [
+    "planning_and_schedule_attainment"
+  ],
+  "problem_subdomains_associated": [
+    "poor_schedule_adherence"
+  ],
+  "required_inputs": [
+    {
+      "name": "work_executed_to_schedule",
+      "type": "cumulative_quantity"
+    },
+    {
+      "name": "total_scheduled_work",
+      "type": "cumulative_quantity"
+    }
+  ],
+  "transformations": [
+    "delta"
+  ],
+  "expression": {
+    "human_readable": "schedule_adherence = delta(work_executed_to_schedule)/delta(total_scheduled_work)"
+  }
+}

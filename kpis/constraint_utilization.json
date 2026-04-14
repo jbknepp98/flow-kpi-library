@@ -1,0 +1,30 @@
+{
+  "kpi_id": "constraint_utilization",
+  "kpi_name": "Constraint Utilization",
+  "measures": "Share of available constraint time spent productively",
+  "definition": "Constraint utilization is productive constraint time divided by available constraint time for the same interval.",
+  "indicates": "Whether the identified constraint is being protected and fully used.",
+  "problem_domains_associated": [
+    "constraint_and_system_dynamics"
+  ],
+  "problem_subdomains_associated": [
+    "lost_throughput_due_to_constraint",
+    "low_constraint_utilization"
+  ],
+  "required_inputs": [
+    {
+      "name": "productive_constraint_time",
+      "type": "duration"
+    },
+    {
+      "name": "available_constraint_time",
+      "type": "duration"
+    }
+  ],
+  "transformations": [
+    "delta"
+  ],
+  "expression": {
+    "human_readable": "constraint_utilization = delta(productive_constraint_time)/delta(available_constraint_time)"
+  }
+}

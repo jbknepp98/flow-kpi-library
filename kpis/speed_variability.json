@@ -1,0 +1,27 @@
+{
+  "kpi_id": "speed_variability",
+  "kpi_name": "Speed Variability",
+  "measures": "Observed variability in operating speed",
+  "definition": "Speed variability is the measured variation in operating speed over the interval.",
+  "indicates": "Whether unstable speed is contributing to performance loss.",
+  "problem_domains_associated": [
+    "performance_and_speed_loss",
+    "stability_variation_and_decision_confidence"
+  ],
+  "problem_subdomains_associated": [
+    "actual_rate_below_expected",
+    "low_data_availability",
+    "inconsistent_kpis",
+    "high_speed_variability"
+  ],
+  "required_inputs": [
+    {
+      "name": "speed_variability_value",
+      "type": "state_quantity"
+    }
+  ],
+  "transformations": [],
+  "expression": {
+    "human_readable": "speed_variability = speed_variability_value"
+  }
+}

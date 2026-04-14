@@ -1,0 +1,32 @@
+{
+  "kpi_id": "actual_vs_theoretical_output",
+  "kpi_name": "Actual vs Theoretical Output",
+  "measures": "Actual output relative to theoretical output",
+  "definition": "Actual versus theoretical output is actual output divided by theoretical output for the same interval.",
+  "indicates": "Whether realized output is close to theoretical potential.",
+  "problem_domains_associated": [
+    "performance_and_speed_loss",
+    "output_and_throughput"
+  ],
+  "problem_subdomains_associated": [
+    "actual_rate_below_expected",
+    "output_below_target",
+    "gap_between_actual_and_theoretical_output"
+  ],
+  "required_inputs": [
+    {
+      "name": "actual_output",
+      "type": "cumulative_quantity"
+    },
+    {
+      "name": "theoretical_output",
+      "type": "cumulative_quantity"
+    }
+  ],
+  "transformations": [
+    "delta"
+  ],
+  "expression": {
+    "human_readable": "actual_vs_theoretical_output = delta(actual_output)/delta(theoretical_output)"
+  }
+}

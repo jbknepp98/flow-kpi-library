@@ -1,0 +1,33 @@
+{
+  "kpi_id": "first_pass_yield",
+  "kpi_name": "First Pass Yield",
+  "measures": "Share of output that meets quality requirements without rework",
+  "definition": "First pass yield is good output without rework divided by total output for the same interval.",
+  "indicates": "Whether the process is producing conforming output on the first pass.",
+  "problem_domains_associated": [
+    "quality_and_conformance",
+    "output_and_throughput"
+  ],
+  "problem_subdomains_associated": [
+    "defect_rates_too_high",
+    "output_below_target",
+    "insufficient_good_output",
+    "low_first_pass_yield"
+  ],
+  "required_inputs": [
+    {
+      "name": "first_pass_good_output",
+      "type": "cumulative_quantity"
+    },
+    {
+      "name": "total_output",
+      "type": "cumulative_quantity"
+    }
+  ],
+  "transformations": [
+    "delta"
+  ],
+  "expression": {
+    "human_readable": "first_pass_yield = delta(first_pass_good_output)/delta(total_output)"
+  }
+}

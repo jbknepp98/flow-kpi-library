@@ -1,0 +1,27 @@
+{
+  "kpi_id": "material_delay_time",
+  "kpi_name": "Material Delay Time",
+  "measures": "Time lost waiting for material availability",
+  "definition": "Material delay time is the elapsed time operations wait for required material.",
+  "indicates": "Whether material availability issues are delaying flow.",
+  "problem_domains_associated": [
+    "flow_balance_and_inventory",
+    "coordination_and_dependency_losses"
+  ],
+  "problem_subdomains_associated": [
+    "wip_exceeds_target",
+    "handoff_delays_between_processes",
+    "high_dependency_delay_rate",
+    "material_delay_between_steps"
+  ],
+  "required_inputs": [
+    {
+      "name": "material_delay_duration",
+      "type": "duration"
+    }
+  ],
+  "transformations": [],
+  "expression": {
+    "human_readable": "material_delay_time = material_delay_duration"
+  }
+}

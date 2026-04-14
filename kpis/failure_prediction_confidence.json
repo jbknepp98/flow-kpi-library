@@ -1,0 +1,25 @@
+{
+  "kpi_id": "failure_prediction_confidence",
+  "kpi_name": "Failure Prediction Confidence",
+  "measures": "Measured confidence in a predicted failure outcome",
+  "definition": "Failure prediction confidence is the measured confidence in a predicted failure outcome.",
+  "indicates": "Whether predictive signals are strong enough to justify intervention.",
+  "problem_domains_associated": [
+    "degradation_and_predictive_indicators"
+  ],
+  "problem_subdomains_associated": [
+    "performance_degrading_over_time",
+    "low_asset_health_index",
+    "low_failure_prediction_confidence"
+  ],
+  "required_inputs": [
+    {
+      "name": "failure_prediction_confidence_value",
+      "type": "state_quantity"
+    }
+  ],
+  "transformations": [],
+  "expression": {
+    "human_readable": "failure_prediction_confidence = failure_prediction_confidence_value"
+  }
+}

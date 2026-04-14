@@ -1,0 +1,33 @@
+{
+  "kpi_id": "labor_cost_ratio",
+  "kpi_name": "Labor Cost Ratio",
+  "measures": "Share of total cost attributable to labor",
+  "definition": "Labor cost ratio is labor cost divided by total cost for the same interval.",
+  "indicates": "Whether labor is consuming too much of total operating cost.",
+  "problem_domains_associated": [
+    "cost_and_profitability",
+    "labor_and_work_execution"
+  ],
+  "problem_subdomains_associated": [
+    "cost_per_unit_too_high",
+    "labor_hours_per_unit_too_high",
+    "high_labor_cost_ratio",
+    "low_operating_margin"
+  ],
+  "required_inputs": [
+    {
+      "name": "labor_cost",
+      "type": "cumulative_quantity"
+    },
+    {
+      "name": "total_cost",
+      "type": "cumulative_quantity"
+    }
+  ],
+  "transformations": [
+    "delta"
+  ],
+  "expression": {
+    "human_readable": "labor_cost_ratio = delta(labor_cost)/delta(total_cost)"
+  }
+}

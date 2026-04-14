@@ -1,0 +1,25 @@
+{
+  "kpi_id": "time_to_resolution",
+  "kpi_name": "Time to Resolution",
+  "measures": "Elapsed time from issue detection to issue resolution",
+  "definition": "Time to resolution is the elapsed time from issue detection to issue resolution.",
+  "indicates": "Whether issues are being fully resolved fast enough.",
+  "problem_domains_associated": [
+    "decision_and_response_effectiveness"
+  ],
+  "problem_subdomains_associated": [
+    "slow_time_to_detect",
+    "slow_time_to_respond",
+    "slow_time_to_resolution"
+  ],
+  "required_inputs": [
+    {
+      "name": "time_to_resolution_duration",
+      "type": "duration"
+    }
+  ],
+  "transformations": [],
+  "expression": {
+    "human_readable": "time_to_resolution = time_to_resolution_duration"
+  }
+}

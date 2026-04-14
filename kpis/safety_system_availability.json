@@ -1,0 +1,30 @@
+{
+  "kpi_id": "safety_system_availability",
+  "kpi_name": "Safety System Availability",
+  "measures": "Share of required time safety systems remain available",
+  "definition": "Safety system availability is available safety system time divided by required safety system time for the same interval.",
+  "indicates": "Whether safety protections are available when needed.",
+  "problem_domains_associated": [
+    "safety_risk_and_compliance"
+  ],
+  "problem_subdomains_associated": [
+    "high_incident_rate",
+    "low_compliance_rate"
+  ],
+  "required_inputs": [
+    {
+      "name": "available_safety_system_time",
+      "type": "duration"
+    },
+    {
+      "name": "required_safety_system_time",
+      "type": "duration"
+    }
+  ],
+  "transformations": [
+    "delta"
+  ],
+  "expression": {
+    "human_readable": "safety_system_availability = delta(available_safety_system_time)/delta(required_safety_system_time)"
+  }
+}

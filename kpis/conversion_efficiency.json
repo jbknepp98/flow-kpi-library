@@ -1,0 +1,33 @@
+{
+  "kpi_id": "conversion_efficiency",
+  "kpi_name": "Conversion Efficiency",
+  "measures": "Share of input converted into intended output",
+  "definition": "Conversion efficiency is intended output divided by total input for the same interval.",
+  "indicates": "Whether conversion losses are too high.",
+  "problem_domains_associated": [
+    "resource_efficiency_and_utilities",
+    "output_and_throughput"
+  ],
+  "problem_subdomains_associated": [
+    "excessive_energy_consumption",
+    "high_energy_per_unit",
+    "output_below_target",
+    "poor_conversion_efficiency"
+  ],
+  "required_inputs": [
+    {
+      "name": "intended_output",
+      "type": "cumulative_quantity"
+    },
+    {
+      "name": "total_input",
+      "type": "cumulative_quantity"
+    }
+  ],
+  "transformations": [
+    "delta"
+  ],
+  "expression": {
+    "human_readable": "conversion_efficiency = delta(intended_output)/delta(total_input)"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "kpi_id": "rework_time",
+  "kpi_name": "Rework Time",
+  "measures": "Elapsed time spent reworking output",
+  "definition": "Rework time is the elapsed time spent bringing output back into conformance.",
+  "indicates": "Whether rework effort is consuming too much time.",
+  "problem_domains_associated": [
+    "quality_and_conformance"
+  ],
+  "problem_subdomains_associated": [
+    "defect_rates_too_high",
+    "rework_is_excessive"
+  ],
+  "required_inputs": [
+    {
+      "name": "rework_duration",
+      "type": "duration"
+    }
+  ],
+  "transformations": [],
+  "expression": {
+    "human_readable": "rework_time = rework_duration"
+  }
+}

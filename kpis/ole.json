@@ -1,0 +1,36 @@
+{
+  "kpi_id": "ole",
+  "kpi_name": "OLE",
+  "aliases": ["overall_line_effectiveness"],
+  "measures": "Overall effectiveness of an entire production line rather than a single asset",
+  "definition": "OLE is the product of availability, performance, and quality measured across a full production line, accounting for the interdependencies between sequential equipment.",
+  "indicates": "Whether the line as a whole is delivering expected output, factoring in bottlenecks, starved stations, and cascading losses.",
+  "problem_domains_associated": [
+    "output_and_throughput",
+    "availability_and_downtime",
+    "performance_and_speed_loss",
+    "quality_and_conformance",
+    "coordination_and_dependency_losses"
+  ],
+  "problem_subdomains_associated": [
+    "not_hitting_production_targets",
+    "capacity_not_fully_utilized",
+    "too_much_downtime",
+    "excessive_unplanned_downtime",
+    "actual_rate_below_expected",
+    "excessive_speed_loss",
+    "defect_rates_too_high",
+    "handoff_delays_between_processes"
+  ],
+  "required_inputs": [
+    { "name": "line_available_time", "type": "duration" },
+    { "name": "line_planned_time", "type": "duration" },
+    { "name": "line_ideal_cycle_time", "type": "duration" },
+    { "name": "line_total_output", "type": "cumulative_quantity" },
+    { "name": "line_good_output", "type": "cumulative_quantity" }
+  ],
+  "transformations": ["delta"],
+  "expression": {
+    "human_readable": "ole = (delta(line_available_time) / delta(line_planned_time)) × (delta(line_total_output) × line_ideal_cycle_time / delta(line_available_time)) × (delta(line_good_output) / delta(line_total_output))"
+  }
+}

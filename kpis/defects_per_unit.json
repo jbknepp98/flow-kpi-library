@@ -1,0 +1,30 @@
+{
+  "kpi_id": "defects_per_unit",
+  "kpi_name": "Defects per Unit",
+  "measures": "Average number of defects per unit produced",
+  "definition": "Defects per unit is defect count divided by units produced for the same interval.",
+  "indicates": "Whether defect density per unit is too high.",
+  "problem_domains_associated": [
+    "quality_and_conformance"
+  ],
+  "problem_subdomains_associated": [
+    "defect_rates_too_high",
+    "inconsistent_product_quality"
+  ],
+  "required_inputs": [
+    {
+      "name": "defect_count",
+      "type": "event_count"
+    },
+    {
+      "name": "units_produced",
+      "type": "cumulative_quantity"
+    }
+  ],
+  "transformations": [
+    "delta"
+  ],
+  "expression": {
+    "human_readable": "defects_per_unit = delta(defect_count)/delta(units_produced)"
+  }
+}

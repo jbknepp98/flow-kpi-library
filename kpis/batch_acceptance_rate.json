@@ -1,0 +1,30 @@
+{
+  "kpi_id": "batch_acceptance_rate",
+  "kpi_name": "Batch Acceptance Rate",
+  "measures": "Share of batches accepted without rejection",
+  "definition": "Batch acceptance rate is accepted batches divided by total batches for the same interval.",
+  "indicates": "Whether batches are consistently meeting release criteria.",
+  "problem_domains_associated": [
+    "quality_and_conformance"
+  ],
+  "problem_subdomains_associated": [
+    "defect_rates_too_high",
+    "inconsistent_product_quality"
+  ],
+  "required_inputs": [
+    {
+      "name": "accepted_batches",
+      "type": "event_count"
+    },
+    {
+      "name": "total_batches",
+      "type": "event_count"
+    }
+  ],
+  "transformations": [
+    "delta"
+  ],
+  "expression": {
+    "human_readable": "batch_acceptance_rate = delta(accepted_batches)/delta(total_batches)"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "kpi_id": "resource_intensity",
+  "kpi_name": "Resource Intensity",
+  "measures": "Total resource use per unit of output",
+  "definition": "Resource intensity is total resource use divided by total output for the same interval.",
+  "indicates": "Whether too many resources are required per unit of output.",
+  "problem_domains_associated": [
+    "resource_efficiency_and_utilities"
+  ],
+  "problem_subdomains_associated": [
+    "excessive_energy_consumption",
+    "high_energy_per_unit",
+    "high_resource_cost_per_unit"
+  ],
+  "required_inputs": [
+    {
+      "name": "total_resource_use",
+      "type": "cumulative_quantity"
+    },
+    {
+      "name": "total_output",
+      "type": "cumulative_quantity"
+    }
+  ],
+  "transformations": [
+    "delta"
+  ],
+  "expression": {
+    "human_readable": "resource_intensity = delta(total_resource_use)/delta(total_output)"
+  }
+}

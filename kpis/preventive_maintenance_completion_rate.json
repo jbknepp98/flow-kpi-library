@@ -1,0 +1,30 @@
+{
+  "kpi_id": "preventive_maintenance_completion_rate",
+  "kpi_name": "Preventive Maintenance Completion Rate",
+  "measures": "Share of preventive maintenance work completed",
+  "definition": "Preventive maintenance completion rate is completed preventive maintenance work divided by scheduled preventive maintenance work for the same interval.",
+  "indicates": "Whether preventive work is being completed consistently.",
+  "problem_domains_associated": [
+    "maintenance_and_asset_health"
+  ],
+  "problem_subdomains_associated": [
+    "equipment_is_unreliable",
+    "preventive_maintenance_not_completed"
+  ],
+  "required_inputs": [
+    {
+      "name": "completed_preventive_maintenance",
+      "type": "cumulative_quantity"
+    },
+    {
+      "name": "scheduled_preventive_maintenance",
+      "type": "cumulative_quantity"
+    }
+  ],
+  "transformations": [
+    "delta"
+  ],
+  "expression": {
+    "human_readable": "preventive_maintenance_completion_rate = delta(completed_preventive_maintenance)/delta(scheduled_preventive_maintenance)"
+  }
+}

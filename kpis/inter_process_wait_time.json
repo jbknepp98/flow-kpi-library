@@ -1,0 +1,25 @@
+{
+  "kpi_id": "inter_process_wait_time",
+  "kpi_name": "Inter-process Wait Time",
+  "measures": "Elapsed time lost while one process waits on another",
+  "definition": "Inter-process wait time is the elapsed time lost while one process waits on another.",
+  "indicates": "Whether dependency delays between processes are too long.",
+  "problem_domains_associated": [
+    "coordination_and_dependency_losses"
+  ],
+  "problem_subdomains_associated": [
+    "handoff_delays_between_processes",
+    "high_dependency_delay_rate",
+    "excessive_inter_process_wait_time"
+  ],
+  "required_inputs": [
+    {
+      "name": "inter_process_wait_duration",
+      "type": "duration"
+    }
+  ],
+  "transformations": [],
+  "expression": {
+    "human_readable": "inter_process_wait_time = inter_process_wait_duration"
+  }
+}

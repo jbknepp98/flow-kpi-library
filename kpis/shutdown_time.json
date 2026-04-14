@@ -1,0 +1,23 @@
+{
+  "kpi_id": "shutdown_time",
+  "kpi_name": "Shutdown Time",
+  "measures": "Elapsed time required to stop production safely or fully",
+  "definition": "Shutdown time is the elapsed time required to stop production safely or fully.",
+  "indicates": "Whether shutdown activity is consuming excessive production time.",
+  "problem_domains_associated": [
+    "availability_and_downtime"
+  ],
+  "problem_subdomains_associated": [
+    "too_much_downtime"
+  ],
+  "required_inputs": [
+    {
+      "name": "shutdown_duration",
+      "type": "duration"
+    }
+  ],
+  "transformations": [],
+  "expression": {
+    "human_readable": "shutdown_time = shutdown_duration"
+  }
+}

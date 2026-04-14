@@ -1,0 +1,24 @@
+{
+  "kpi_id": "actual_cycle_time",
+  "kpi_name": "Actual Cycle Time",
+  "measures": "Observed elapsed time per cycle",
+  "definition": "Actual cycle time is the observed elapsed time per cycle.",
+  "indicates": "Whether the process is cycling more slowly than intended.",
+  "problem_domains_associated": [
+    "performance_and_speed_loss"
+  ],
+  "problem_subdomains_associated": [
+    "actual_rate_below_expected",
+    "cycle_time_longer_than_expected"
+  ],
+  "required_inputs": [
+    {
+      "name": "actual_cycle_duration",
+      "type": "duration"
+    }
+  ],
+  "transformations": [],
+  "expression": {
+    "human_readable": "actual_cycle_time = actual_cycle_duration"
+  }
+}

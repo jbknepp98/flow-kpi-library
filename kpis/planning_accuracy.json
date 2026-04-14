@@ -1,0 +1,31 @@
+{
+  "kpi_id": "planning_accuracy",
+  "kpi_name": "Planning Accuracy",
+  "measures": "Closeness of planned output or demand to actual results",
+  "definition": "Planning accuracy is actual output or demand divided by planned output or demand for the same interval.",
+  "indicates": "Whether planning assumptions are close enough to reality.",
+  "problem_domains_associated": [
+    "planning_and_schedule_attainment"
+  ],
+  "problem_subdomains_associated": [
+    "poor_schedule_adherence",
+    "inaccurate_forecasts",
+    "poor_planning_accuracy"
+  ],
+  "required_inputs": [
+    {
+      "name": "actual_output_or_demand",
+      "type": "cumulative_quantity"
+    },
+    {
+      "name": "planned_output_or_demand",
+      "type": "cumulative_quantity"
+    }
+  ],
+  "transformations": [
+    "delta"
+  ],
+  "expression": {
+    "human_readable": "planning_accuracy = delta(actual_output_or_demand)/delta(planned_output_or_demand)"
+  }
+}

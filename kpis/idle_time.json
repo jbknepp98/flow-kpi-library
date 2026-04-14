@@ -1,0 +1,27 @@
+{
+  "kpi_id": "idle_time",
+  "kpi_name": "Idle Time",
+  "measures": "Elapsed time the asset is ready but not producing",
+  "definition": "Idle time is the elapsed time the asset is ready but not producing.",
+  "indicates": "Whether capacity is being left unused.",
+  "problem_domains_associated": [
+    "availability_and_downtime",
+    "output_and_throughput"
+  ],
+  "problem_subdomains_associated": [
+    "too_much_downtime",
+    "output_below_target",
+    "excessive_idle_time",
+    "capacity_not_fully_utilized"
+  ],
+  "required_inputs": [
+    {
+      "name": "idle_duration",
+      "type": "duration"
+    }
+  ],
+  "transformations": [],
+  "expression": {
+    "human_readable": "idle_time = idle_duration"
+  }
+}

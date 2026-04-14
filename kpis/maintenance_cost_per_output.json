@@ -1,0 +1,33 @@
+{
+  "kpi_id": "maintenance_cost_per_output",
+  "kpi_name": "Maintenance Cost per Output",
+  "measures": "Maintenance cost normalized by output volume",
+  "definition": "Maintenance cost per output is total maintenance cost divided by total output for the same interval.",
+  "indicates": "Whether maintenance spending is too high relative to production.",
+  "problem_domains_associated": [
+    "maintenance_and_asset_health",
+    "cost_and_profitability"
+  ],
+  "problem_subdomains_associated": [
+    "equipment_is_unreliable",
+    "cost_per_unit_too_high",
+    "maintenance_cost_not_linked_to_output",
+    "high_maintenance_cost"
+  ],
+  "required_inputs": [
+    {
+      "name": "total_maintenance_cost",
+      "type": "cumulative_quantity"
+    },
+    {
+      "name": "total_output",
+      "type": "cumulative_quantity"
+    }
+  ],
+  "transformations": [
+    "delta"
+  ],
+  "expression": {
+    "human_readable": "maintenance_cost_per_output = delta(total_maintenance_cost)/delta(total_output)"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "kpi_id": "mtbf",
+  "kpi_name": "Mean Time Between Failures (MTBF)",
+  "measures": "Average operating time between failure events",
+  "definition": "MTBF is operating time divided by failure count for the same interval.",
+  "indicates": "Whether equipment reliability is improving or deteriorating.",
+  "problem_domains_associated": [
+    "maintenance_and_asset_health"
+  ],
+  "problem_subdomains_associated": [
+    "equipment_is_unreliable"
+  ],
+  "required_inputs": [
+    {
+      "name": "operating_time",
+      "type": "duration"
+    },
+    {
+      "name": "failure_count",
+      "type": "event_count"
+    }
+  ],
+  "transformations": [
+    "delta"
+  ],
+  "expression": {
+    "human_readable": "mtbf = delta(operating_time)/delta(failure_count)"
+  }
+}

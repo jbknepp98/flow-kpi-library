@@ -1,0 +1,30 @@
+{
+  "kpi_id": "recordable_injury_rate",
+  "kpi_name": "Recordable Injury Rate",
+  "measures": "Rate of recordable injuries over time",
+  "definition": "Recordable injury rate is the number of recordable injuries divided by elapsed time.",
+  "indicates": "Whether injury exposure is unacceptably high.",
+  "problem_domains_associated": [
+    "safety_risk_and_compliance"
+  ],
+  "problem_subdomains_associated": [
+    "high_incident_rate",
+    "low_compliance_rate"
+  ],
+  "required_inputs": [
+    {
+      "name": "recordable_injury_count",
+      "type": "event_count"
+    },
+    {
+      "name": "elapsed_time",
+      "type": "duration"
+    }
+  ],
+  "transformations": [
+    "delta"
+  ],
+  "expression": {
+    "human_readable": "recordable_injury_rate = delta(recordable_injury_count)/elapsed_time"
+  }
+}

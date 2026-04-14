@@ -1,0 +1,24 @@
+{
+  "kpi_id": "blockage_time",
+  "kpi_name": "Blockage Time",
+  "measures": "Time a process step cannot release output downstream",
+  "definition": "Blockage time is the elapsed time a process step cannot release output downstream.",
+  "indicates": "Whether downstream congestion is restricting flow.",
+  "problem_domains_associated": [
+    "flow_balance_and_inventory"
+  ],
+  "problem_subdomains_associated": [
+    "wip_exceeds_target",
+    "process_blockage_occurring"
+  ],
+  "required_inputs": [
+    {
+      "name": "blockage_duration",
+      "type": "duration"
+    }
+  ],
+  "transformations": [],
+  "expression": {
+    "human_readable": "blockage_time = blockage_duration"
+  }
+}

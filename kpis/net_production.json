@@ -1,0 +1,35 @@
+{
+  "kpi_id": "net_production",
+  "kpi_name": "Net Production",
+  "aliases": [
+    "net_output"
+  ],
+  "measures": "Usable production after subtracting rejected output",
+  "definition": "Net production is total output minus rejected output during the measurement interval.",
+  "indicates": "Whether enough usable output remains after losses.",
+  "problem_domains_associated": [
+    "output_and_throughput",
+    "quality_and_conformance"
+  ],
+  "problem_subdomains_associated": [
+    "insufficient_good_output",
+    "defect_rates_too_high",
+    "output_below_target"
+  ],
+  "required_inputs": [
+    {
+      "name": "total_output",
+      "type": "cumulative_quantity"
+    },
+    {
+      "name": "rejected_output",
+      "type": "cumulative_quantity"
+    }
+  ],
+  "transformations": [
+    "delta"
+  ],
+  "expression": {
+    "human_readable": "net_production = delta(total_output) - delta(rejected_output)"
+  }
+}

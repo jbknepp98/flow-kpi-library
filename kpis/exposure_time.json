@@ -1,0 +1,25 @@
+{
+  "kpi_id": "exposure_time",
+  "kpi_name": "Exposure Time",
+  "measures": "Elapsed time personnel or assets remain exposed to a hazard",
+  "definition": "Exposure time is the elapsed time personnel or assets remain exposed to a hazard.",
+  "indicates": "Whether hazardous exposure is persisting too long.",
+  "problem_domains_associated": [
+    "safety_risk_and_compliance"
+  ],
+  "problem_subdomains_associated": [
+    "high_incident_rate",
+    "low_compliance_rate",
+    "excessive_exposure_time"
+  ],
+  "required_inputs": [
+    {
+      "name": "hazard_exposure_duration",
+      "type": "duration"
+    }
+  ],
+  "transformations": [],
+  "expression": {
+    "human_readable": "exposure_time = hazard_exposure_duration"
+  }
+}

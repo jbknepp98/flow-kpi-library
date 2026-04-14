@@ -1,0 +1,33 @@
+{
+  "kpi_id": "energy_cost_per_unit",
+  "kpi_name": "Energy Cost per Unit",
+  "measures": "Energy cost required per unit of output",
+  "definition": "Energy cost per unit is total energy cost divided by total output for the same interval.",
+  "indicates": "Whether energy cost burden per unit is too high.",
+  "problem_domains_associated": [
+    "cost_and_profitability",
+    "resource_efficiency_and_utilities"
+  ],
+  "problem_subdomains_associated": [
+    "cost_per_unit_too_high",
+    "excessive_energy_consumption",
+    "high_energy_per_unit",
+    "high_energy_cost_per_unit"
+  ],
+  "required_inputs": [
+    {
+      "name": "total_energy_cost",
+      "type": "cumulative_quantity"
+    },
+    {
+      "name": "total_output",
+      "type": "cumulative_quantity"
+    }
+  ],
+  "transformations": [
+    "delta"
+  ],
+  "expression": {
+    "human_readable": "energy_cost_per_unit = delta(total_energy_cost)/delta(total_output)"
+  }
+}

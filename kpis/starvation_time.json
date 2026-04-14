@@ -1,0 +1,24 @@
+{
+  "kpi_id": "starvation_time",
+  "kpi_name": "Starvation Time",
+  "measures": "Time a process step waits for upstream material",
+  "definition": "Starvation time is the elapsed time a process step waits for upstream material.",
+  "indicates": "Whether upstream shortages are interrupting flow.",
+  "problem_domains_associated": [
+    "flow_balance_and_inventory"
+  ],
+  "problem_subdomains_associated": [
+    "wip_exceeds_target",
+    "process_starvation_occurring"
+  ],
+  "required_inputs": [
+    {
+      "name": "starvation_duration",
+      "type": "duration"
+    }
+  ],
+  "transformations": [],
+  "expression": {
+    "human_readable": "starvation_time = starvation_duration"
+  }
+}

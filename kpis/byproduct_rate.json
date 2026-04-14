@@ -1,0 +1,31 @@
+{
+  "kpi_id": "byproduct_rate",
+  "kpi_name": "Byproduct Rate",
+  "measures": "Rate of byproduct generation over time",
+  "definition": "Byproduct rate is byproduct quantity divided by elapsed time.",
+  "indicates": "Whether byproduct formation is increasing in ways that matter operationally.",
+  "problem_domains_associated": [
+    "resource_efficiency_and_utilities"
+  ],
+  "problem_subdomains_associated": [
+    "excessive_energy_consumption",
+    "high_energy_per_unit",
+    "excessive_waste_generation"
+  ],
+  "required_inputs": [
+    {
+      "name": "byproduct_quantity",
+      "type": "cumulative_quantity"
+    },
+    {
+      "name": "elapsed_time",
+      "type": "duration"
+    }
+  ],
+  "transformations": [
+    "delta"
+  ],
+  "expression": {
+    "human_readable": "byproduct_rate = delta(byproduct_quantity)/elapsed_time"
+  }
+}

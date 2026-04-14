@@ -1,0 +1,27 @@
+{
+  "kpi_id": "crew_performance_variability",
+  "kpi_name": "Crew Performance Variability",
+  "measures": "Observed variability in crew performance",
+  "definition": "Crew performance variability is the measured variation in crew performance over the interval.",
+  "indicates": "Whether crew execution is inconsistent enough to create losses.",
+  "problem_domains_associated": [
+    "labor_and_work_execution",
+    "stability_variation_and_decision_confidence"
+  ],
+  "problem_subdomains_associated": [
+    "labor_hours_per_unit_too_high",
+    "low_data_availability",
+    "inconsistent_kpis",
+    "high_crew_performance_variability"
+  ],
+  "required_inputs": [
+    {
+      "name": "crew_performance_variability_value",
+      "type": "state_quantity"
+    }
+  ],
+  "transformations": [],
+  "expression": {
+    "human_readable": "crew_performance_variability = crew_performance_variability_value"
+  }
+}

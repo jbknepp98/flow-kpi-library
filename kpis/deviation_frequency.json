@@ -1,0 +1,30 @@
+{
+  "kpi_id": "deviation_frequency",
+  "kpi_name": "Deviation Frequency",
+  "measures": "Frequency of quality deviations over time",
+  "definition": "Deviation frequency is the number of quality deviations divided by elapsed time.",
+  "indicates": "Whether deviations are occurring too often.",
+  "problem_domains_associated": [
+    "quality_and_conformance"
+  ],
+  "problem_subdomains_associated": [
+    "defect_rates_too_high",
+    "frequent_process_deviations"
+  ],
+  "required_inputs": [
+    {
+      "name": "deviation_count",
+      "type": "event_count"
+    },
+    {
+      "name": "elapsed_time",
+      "type": "duration"
+    }
+  ],
+  "transformations": [
+    "delta"
+  ],
+  "expression": {
+    "human_readable": "deviation_frequency = delta(deviation_count)/elapsed_time"
+  }
+}

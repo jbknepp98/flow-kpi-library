@@ -1,0 +1,29 @@
+{
+  "kpi_id": "constraint_downtime_impact",
+  "kpi_name": "Constraint Downtime Impact",
+  "measures": "Output impact attributable to downtime at the constraint in the interval",
+  "definition": "Constraint downtime impact is the output impact attributable to downtime at the constraint in the interval.",
+  "indicates": "Whether downtime at the constraint is disproportionately harming system output.",
+  "problem_domains_associated": [
+    "constraint_and_system_dynamics",
+    "availability_and_downtime"
+  ],
+  "problem_subdomains_associated": [
+    "lost_throughput_due_to_constraint",
+    "low_constraint_utilization",
+    "too_much_downtime",
+    "high_constraint_downtime_impact"
+  ],
+  "required_inputs": [
+    {
+      "name": "constraint_downtime_output_impact",
+      "type": "cumulative_quantity"
+    }
+  ],
+  "transformations": [
+    "delta"
+  ],
+  "expression": {
+    "human_readable": "constraint_downtime_impact = delta(constraint_downtime_output_impact)"
+  }
+}

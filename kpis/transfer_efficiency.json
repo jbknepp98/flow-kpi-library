@@ -1,0 +1,31 @@
+{
+  "kpi_id": "transfer_efficiency",
+  "kpi_name": "Transfer Efficiency",
+  "measures": "Share of transfers completed without delay or loss",
+  "definition": "Transfer efficiency is successful transfers divided by total transfers for the same interval.",
+  "indicates": "Whether handoffs are occurring cleanly enough to preserve flow.",
+  "problem_domains_associated": [
+    "coordination_and_dependency_losses"
+  ],
+  "problem_subdomains_associated": [
+    "handoff_delays_between_processes",
+    "high_dependency_delay_rate",
+    "low_transfer_efficiency"
+  ],
+  "required_inputs": [
+    {
+      "name": "successful_transfers",
+      "type": "event_count"
+    },
+    {
+      "name": "total_transfers",
+      "type": "event_count"
+    }
+  ],
+  "transformations": [
+    "delta"
+  ],
+  "expression": {
+    "human_readable": "transfer_efficiency = delta(successful_transfers)/delta(total_transfers)"
+  }
+}

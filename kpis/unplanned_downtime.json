@@ -1,0 +1,26 @@
+{
+  "kpi_id": "unplanned_downtime",
+  "kpi_name": "Unplanned Downtime",
+  "measures": "Elapsed time lost to unplanned stoppages",
+  "definition": "Unplanned downtime is the elapsed time lost to unplanned stoppages.",
+  "indicates": "Whether unexpected failures or interruptions are too frequent or too long.",
+  "problem_domains_associated": [
+    "availability_and_downtime",
+    "maintenance_and_asset_health"
+  ],
+  "problem_subdomains_associated": [
+    "too_much_downtime",
+    "equipment_is_unreliable",
+    "excessive_unplanned_downtime"
+  ],
+  "required_inputs": [
+    {
+      "name": "unplanned_downtime_duration",
+      "type": "duration"
+    }
+  ],
+  "transformations": [],
+  "expression": {
+    "human_readable": "unplanned_downtime = unplanned_downtime_duration"
+  }
+}

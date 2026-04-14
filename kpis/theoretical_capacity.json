@@ -1,0 +1,29 @@
+{
+  "kpi_id": "theoretical_capacity",
+  "kpi_name": "Theoretical Capacity",
+  "measures": "Maximum achievable output under ideal conditions in the interval",
+  "definition": "Theoretical capacity is the maximum achievable output under ideal conditions in the interval.",
+  "indicates": "The upper bound of output available at ideal performance.",
+  "problem_domains_associated": [
+    "performance_and_speed_loss",
+    "output_and_throughput"
+  ],
+  "problem_subdomains_associated": [
+    "actual_rate_below_expected",
+    "output_below_target",
+    "gap_between_actual_and_theoretical_output",
+    "capacity_not_fully_utilized"
+  ],
+  "required_inputs": [
+    {
+      "name": "theoretical_output_capacity",
+      "type": "cumulative_quantity"
+    }
+  ],
+  "transformations": [
+    "delta"
+  ],
+  "expression": {
+    "human_readable": "theoretical_capacity = delta(theoretical_output_capacity)"
+  }
+}

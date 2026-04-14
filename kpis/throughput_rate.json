@@ -1,0 +1,36 @@
+{
+  "kpi_id": "throughput_rate",
+  "kpi_name": "Throughput Rate",
+  "aliases": [
+    "production_rate"
+  ],
+  "measures": "Rate of usable output over time",
+  "definition": "Usable output divided by elapsed time.",
+  "indicates": "Ability to meet demand",
+  "problem_domains_associated": [
+    "output_and_throughput",
+    "performance_and_speed_loss"
+  ],
+  "problem_subdomains_associated": [
+    "not_hitting_production_targets",
+    "output_below_target",
+    "actual_rate_below_expected",
+    "insufficient_good_output"
+  ],
+  "required_inputs": [
+    {
+      "name": "usable_output",
+      "type": "cumulative_quantity"
+    },
+    {
+      "name": "elapsed_time",
+      "type": "duration"
+    }
+  ],
+  "transformations": [
+    "delta"
+  ],
+  "expression": {
+    "human_readable": "throughput_rate = delta(usable_output)/elapsed_time"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "kpi_id": "schedule_volatility",
+  "kpi_name": "Schedule Volatility",
+  "measures": "Observed variability in schedule changes and rescheduling",
+  "definition": "Schedule volatility is the measured amount of schedule change during the interval.",
+  "indicates": "Whether frequent plan changes are disrupting execution.",
+  "problem_domains_associated": [
+    "planning_and_schedule_attainment",
+    "stability_variation_and_decision_confidence"
+  ],
+  "problem_subdomains_associated": [
+    "poor_schedule_adherence",
+    "low_data_availability",
+    "inconsistent_kpis",
+    "high_schedule_volatility"
+  ],
+  "required_inputs": [
+    {
+      "name": "schedule_volatility_value",
+      "type": "state_quantity"
+    }
+  ],
+  "transformations": [],
+  "expression": {
+    "human_readable": "schedule_volatility = schedule_volatility_value"
+  }
+}

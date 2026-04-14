@@ -1,0 +1,30 @@
+{
+  "kpi_id": "scrap_rate",
+  "kpi_name": "Scrap Rate",
+  "measures": "Share of output lost as scrap",
+  "definition": "Scrap rate is scrap quantity divided by total output for the same interval.",
+  "indicates": "Whether too much output is being discarded.",
+  "problem_domains_associated": [
+    "quality_and_conformance"
+  ],
+  "problem_subdomains_associated": [
+    "defect_rates_too_high",
+    "scrap_levels_too_high"
+  ],
+  "required_inputs": [
+    {
+      "name": "scrap_quantity",
+      "type": "cumulative_quantity"
+    },
+    {
+      "name": "total_output",
+      "type": "cumulative_quantity"
+    }
+  ],
+  "transformations": [
+    "delta"
+  ],
+  "expression": {
+    "human_readable": "scrap_rate = delta(scrap_quantity)/delta(total_output)"
+  }
+}

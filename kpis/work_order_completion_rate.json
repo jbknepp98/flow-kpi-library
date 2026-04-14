@@ -1,0 +1,30 @@
+{
+  "kpi_id": "work_order_completion_rate",
+  "kpi_name": "Work Order Completion Rate",
+  "measures": "Share of work orders completed in the interval",
+  "definition": "Work order completion rate is completed work orders divided by released work orders for the same interval.",
+  "indicates": "Whether maintenance work is being closed out reliably.",
+  "problem_domains_associated": [
+    "maintenance_and_asset_health"
+  ],
+  "problem_subdomains_associated": [
+    "equipment_is_unreliable",
+    "maintenance_backlog_is_high"
+  ],
+  "required_inputs": [
+    {
+      "name": "completed_work_orders",
+      "type": "event_count"
+    },
+    {
+      "name": "released_work_orders",
+      "type": "event_count"
+    }
+  ],
+  "transformations": [
+    "delta"
+  ],
+  "expression": {
+    "human_readable": "work_order_completion_rate = delta(completed_work_orders)/delta(released_work_orders)"
+  }
+}

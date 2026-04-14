@@ -1,0 +1,29 @@
+{
+  "kpi_id": "wip_turnover_rate",
+  "kpi_name": "WIP Turnover Rate",
+  "measures": "Rate at which work in progress is converted to completed output",
+  "definition": "WIP turnover rate is completed output divided by average work in progress for the same interval.",
+  "indicates": "Whether work in progress is moving through the process efficiently.",
+  "problem_domains_associated": [
+    "flow_balance_and_inventory"
+  ],
+  "problem_subdomains_associated": [
+    "wip_exceeds_target"
+  ],
+  "required_inputs": [
+    {
+      "name": "completed_output",
+      "type": "cumulative_quantity"
+    },
+    {
+      "name": "average_wip_level",
+      "type": "state_quantity"
+    }
+  ],
+  "transformations": [
+    "delta"
+  ],
+  "expression": {
+    "human_readable": "wip_turnover_rate = delta(completed_output)/delta(average_wip_level)"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "kpi_id": "peak_throughput",
+  "kpi_name": "Peak Throughput",
+  "aliases": [
+    "maximum_throughput"
+  ],
+  "measures": "Highest observed throughput within a defined interval",
+  "definition": "Peak throughput is the maximum throughput observed within the defined interval.",
+  "indicates": "Whether the operation can achieve its highest expected output rate.",
+  "problem_domains_associated": [
+    "output_and_throughput",
+    "performance_and_speed_loss"
+  ],
+  "problem_subdomains_associated": [
+    "peak_output_not_achieved",
+    "actual_rate_below_expected"
+  ],
+  "required_inputs": [
+    {
+      "name": "usable_output",
+      "type": "cumulative_quantity"
+    },
+    {
+      "name": "elapsed_time",
+      "type": "duration"
+    }
+  ],
+  "transformations": [
+    "delta",
+    "max"
+  ],
+  "expression": {
+    "human_readable": "peak_throughput = max(delta(usable_output)/elapsed_time)"
+  }
+}

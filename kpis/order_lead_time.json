@@ -1,0 +1,27 @@
+{
+  "kpi_id": "order_lead_time",
+  "kpi_name": "Order Lead Time",
+  "measures": "Elapsed time from order release to order completion",
+  "definition": "Order lead time is the elapsed time from order release to order completion.",
+  "indicates": "Whether orders are taking too long to complete.",
+  "problem_domains_associated": [
+    "planning_and_schedule_attainment",
+    "flow_balance_and_inventory"
+  ],
+  "problem_subdomains_associated": [
+    "poor_schedule_adherence",
+    "wip_exceeds_target",
+    "long_order_lead_time",
+    "low_order_completion_rate"
+  ],
+  "required_inputs": [
+    {
+      "name": "order_lead_duration",
+      "type": "duration"
+    }
+  ],
+  "transformations": [],
+  "expression": {
+    "human_readable": "order_lead_time = order_lead_duration"
+  }
+}

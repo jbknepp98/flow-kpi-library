@@ -1,0 +1,29 @@
+{
+  "kpi_id": "scrap_cost_financial",
+  "kpi_name": "Scrap Cost",
+  "measures": "Financial cost attributable to scrapped output in the interval",
+  "definition": "Scrap cost is the financial cost attributable to scrapped output in the interval.",
+  "indicates": "Whether scrap is creating unacceptable direct financial loss.",
+  "problem_domains_associated": [
+    "cost_and_profitability",
+    "quality_and_conformance"
+  ],
+  "problem_subdomains_associated": [
+    "cost_per_unit_too_high",
+    "defect_rates_too_high",
+    "excessive_waste_cost",
+    "high_scrap_cost"
+  ],
+  "required_inputs": [
+    {
+      "name": "scrap_cost_amount",
+      "type": "cumulative_quantity"
+    }
+  ],
+  "transformations": [
+    "delta"
+  ],
+  "expression": {
+    "human_readable": "scrap_cost_financial = delta(scrap_cost_amount)"
+  }
+}

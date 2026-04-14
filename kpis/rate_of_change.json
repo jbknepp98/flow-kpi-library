@@ -1,0 +1,31 @@
+{
+  "kpi_id": "rate_of_change",
+  "kpi_name": "Rate of Change",
+  "measures": "Rate at which a measured variable changes over time",
+  "definition": "Rate of change is the change in a measured variable divided by elapsed time.",
+  "indicates": "Whether the signal is shifting quickly enough to matter operationally.",
+  "problem_domains_associated": [
+    "stability_variation_and_decision_confidence"
+  ],
+  "problem_subdomains_associated": [
+    "low_data_availability",
+    "inconsistent_kpis",
+    "process_drift_present"
+  ],
+  "required_inputs": [
+    {
+      "name": "measured_change",
+      "type": "cumulative_quantity"
+    },
+    {
+      "name": "elapsed_time",
+      "type": "duration"
+    }
+  ],
+  "transformations": [
+    "delta"
+  ],
+  "expression": {
+    "human_readable": "rate_of_change = delta(measured_change)/elapsed_time"
+  }
+}

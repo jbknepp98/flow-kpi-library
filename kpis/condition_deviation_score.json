@@ -1,0 +1,25 @@
+{
+  "kpi_id": "condition_deviation_score",
+  "kpi_name": "Condition Deviation Score",
+  "measures": "Measured deviation between current condition and expected condition",
+  "definition": "Condition deviation score is the measured deviation between current condition and expected condition.",
+  "indicates": "Whether current condition signals meaningful degradation.",
+  "problem_domains_associated": [
+    "degradation_and_predictive_indicators"
+  ],
+  "problem_subdomains_associated": [
+    "performance_degrading_over_time",
+    "low_asset_health_index",
+    "condition_deviation_detected"
+  ],
+  "required_inputs": [
+    {
+      "name": "condition_deviation_score_value",
+      "type": "state_quantity"
+    }
+  ],
+  "transformations": [],
+  "expression": {
+    "human_readable": "condition_deviation_score = condition_deviation_score_value"
+  }
+}

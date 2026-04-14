@@ -1,0 +1,31 @@
+{
+  "kpi_id": "waste_generation_rate",
+  "kpi_name": "Waste Generation Rate",
+  "measures": "Rate of waste generation over time",
+  "definition": "Waste generation rate is waste quantity divided by elapsed time.",
+  "indicates": "Whether waste is being generated too quickly.",
+  "problem_domains_associated": [
+    "resource_efficiency_and_utilities"
+  ],
+  "problem_subdomains_associated": [
+    "excessive_energy_consumption",
+    "high_energy_per_unit",
+    "excessive_waste_generation"
+  ],
+  "required_inputs": [
+    {
+      "name": "waste_quantity",
+      "type": "cumulative_quantity"
+    },
+    {
+      "name": "elapsed_time",
+      "type": "duration"
+    }
+  ],
+  "transformations": [
+    "delta"
+  ],
+  "expression": {
+    "human_readable": "waste_generation_rate = delta(waste_quantity)/elapsed_time"
+  }
+}

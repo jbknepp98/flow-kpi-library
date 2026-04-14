@@ -1,0 +1,33 @@
+{
+  "kpi_id": "cost_of_poor_quality",
+  "kpi_name": "Cost of Poor Quality",
+  "measures": "Total cost attributable to defects, scrap, and rework",
+  "definition": "Cost of poor quality is the sum of scrap cost, rework cost, and failure cost for the interval.",
+  "indicates": "Whether quality losses are creating unacceptable financial impact.",
+  "problem_domains_associated": [
+    "quality_and_conformance",
+    "cost_and_profitability"
+  ],
+  "problem_subdomains_associated": [
+    "defect_rates_too_high",
+    "cost_per_unit_too_high",
+    "high_cost_of_poor_quality",
+    "rework_is_excessive"
+  ],
+  "required_inputs": [
+    {
+      "name": "quality_loss_cost",
+      "type": "cumulative_quantity"
+    },
+    {
+      "name": "zero_baseline",
+      "type": "cumulative_quantity"
+    }
+  ],
+  "transformations": [
+    "delta"
+  ],
+  "expression": {
+    "human_readable": "cost_of_poor_quality = delta(quality_loss_cost) - delta(zero_baseline)"
+  }
+}

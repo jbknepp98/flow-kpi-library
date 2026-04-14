@@ -1,0 +1,21 @@
+{
+"kpi_id": "total_output",
+"kpi_name": "Total Output",
+"aliases": ["gross_output"],
+"measures": "Total produced output in a measurement interval",
+"definition": "Total output is the quantity produced during the measurement interval.",
+"indicates": "Whether overall production volume is sufficient.",
+"problem_domains_associated": [
+"output_and_throughput"
+],
+"problem_subdomains_associated": [
+"output_below_target"
+],
+"required_inputs": [
+{ "name": "total_output", "type": "cumulative_quantity" }
+],
+"transformations": ["delta"],
+"expression": {
+"human_readable": "total_output = delta(total_output)"
+}
+}

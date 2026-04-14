@@ -1,0 +1,25 @@
+{
+  "kpi_id": "standard_deviation",
+  "kpi_name": "Standard Deviation",
+  "measures": "Observed spread of a measured variable around its mean",
+  "definition": "Standard deviation is the measured spread of a variable around its mean over the interval.",
+  "indicates": "Whether process variation is large enough to weaken confidence in the signal.",
+  "problem_domains_associated": [
+    "stability_variation_and_decision_confidence"
+  ],
+  "problem_subdomains_associated": [
+    "low_data_availability",
+    "inconsistent_kpis",
+    "high_variability_in_process"
+  ],
+  "required_inputs": [
+    {
+      "name": "standard_deviation_value",
+      "type": "state_quantity"
+    }
+  ],
+  "transformations": [],
+  "expression": {
+    "human_readable": "standard_deviation = standard_deviation_value"
+  }
+}

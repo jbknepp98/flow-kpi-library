@@ -1,0 +1,32 @@
+{
+  "kpi_id": "labor_cost_per_unit",
+  "kpi_name": "Labor Cost per Unit",
+  "measures": "Labor cost per unit of output",
+  "definition": "Labor cost per unit is total labor cost divided by total output for the same interval.",
+  "indicates": "Whether labor cost burden per unit is too high.",
+  "problem_domains_associated": [
+    "labor_and_work_execution",
+    "cost_and_profitability"
+  ],
+  "problem_subdomains_associated": [
+    "labor_hours_per_unit_too_high",
+    "cost_per_unit_too_high",
+    "high_labor_cost_per_unit"
+  ],
+  "required_inputs": [
+    {
+      "name": "total_labor_cost",
+      "type": "cumulative_quantity"
+    },
+    {
+      "name": "total_output",
+      "type": "cumulative_quantity"
+    }
+  ],
+  "transformations": [
+    "delta"
+  ],
+  "expression": {
+    "human_readable": "labor_cost_per_unit = delta(total_labor_cost)/delta(total_output)"
+  }
+}

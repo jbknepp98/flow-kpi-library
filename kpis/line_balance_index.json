@@ -1,0 +1,24 @@
+{
+  "kpi_id": "line_balance_index",
+  "kpi_name": "Line Balance Index",
+  "measures": "Balance of workload across process steps",
+  "definition": "Line balance index is the measured balance of workload across process steps.",
+  "indicates": "Whether uneven work distribution is disrupting flow.",
+  "problem_domains_associated": [
+    "flow_balance_and_inventory"
+  ],
+  "problem_subdomains_associated": [
+    "wip_exceeds_target",
+    "line_imbalance_present"
+  ],
+  "required_inputs": [
+    {
+      "name": "line_balance_index_value",
+      "type": "state_quantity"
+    }
+  ],
+  "transformations": [],
+  "expression": {
+    "human_readable": "line_balance_index = line_balance_index_value"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "kpi_id": "alarm_rate",
+  "kpi_name": "Alarm Rate",
+  "measures": "Rate of alarms over time",
+  "definition": "Alarm rate is the number of alarms divided by elapsed time.",
+  "indicates": "Whether alarm activity is too frequent.",
+  "problem_domains_associated": [
+    "safety_risk_and_compliance",
+    "decision_and_response_effectiveness"
+  ],
+  "problem_subdomains_associated": [
+    "high_incident_rate",
+    "low_compliance_rate",
+    "slow_time_to_detect",
+    "excessive_alarm_rate"
+  ],
+  "required_inputs": [
+    {
+      "name": "alarm_count",
+      "type": "event_count"
+    },
+    {
+      "name": "elapsed_time",
+      "type": "duration"
+    }
+  ],
+  "transformations": [
+    "delta"
+  ],
+  "expression": {
+    "human_readable": "alarm_rate = delta(alarm_count)/elapsed_time"
+  }
+}

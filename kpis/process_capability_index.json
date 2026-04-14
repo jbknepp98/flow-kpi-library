@@ -1,0 +1,27 @@
+{
+  "kpi_id": "process_capability_index",
+  "kpi_name": "Process Capability Index (Cp/Cpk)",
+  "measures": "Capability of the process relative to specification limits",
+  "definition": "Process capability index is the measured capability of the process relative to specification limits.",
+  "indicates": "Whether the process can hold output within specification consistently.",
+  "problem_domains_associated": [
+    "stability_variation_and_decision_confidence",
+    "quality_and_conformance"
+  ],
+  "problem_subdomains_associated": [
+    "low_data_availability",
+    "inconsistent_kpis",
+    "defect_rates_too_high",
+    "poor_process_capability"
+  ],
+  "required_inputs": [
+    {
+      "name": "process_capability_index_value",
+      "type": "instantaneous_quantity"
+    }
+  ],
+  "transformations": [],
+  "expression": {
+    "human_readable": "process_capability_index = process_capability_index_value"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "kpi_id": "predictability_index",
+  "kpi_name": "Predictability Index",
+  "measures": "Measured predictability of process or KPI behavior",
+  "definition": "Predictability index is the measured predictability of process or KPI behavior over the interval.",
+  "indicates": "Whether current data and process behavior support confident prediction.",
+  "problem_domains_associated": [
+    "stability_variation_and_decision_confidence"
+  ],
+  "problem_subdomains_associated": [
+    "low_data_availability",
+    "inconsistent_kpis",
+    "high_variance_to_target",
+    "low_predictability"
+  ],
+  "required_inputs": [
+    {
+      "name": "predictability_index_value",
+      "type": "state_quantity"
+    }
+  ],
+  "transformations": [],
+  "expression": {
+    "human_readable": "predictability_index = predictability_index_value"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "kpi_id": "operating_margin",
+  "kpi_name": "Operating Margin",
+  "measures": "Operating profit relative to revenue",
+  "definition": "Operating margin is operating profit divided by revenue for the same interval.",
+  "indicates": "Whether revenue is being converted into operating profit effectively.",
+  "problem_domains_associated": [
+    "cost_and_profitability"
+  ],
+  "problem_subdomains_associated": [
+    "cost_per_unit_too_high",
+    "low_operating_margin"
+  ],
+  "required_inputs": [
+    {
+      "name": "operating_profit",
+      "type": "cumulative_quantity"
+    },
+    {
+      "name": "revenue",
+      "type": "cumulative_quantity"
+    }
+  ],
+  "transformations": [
+    "delta"
+  ],
+  "expression": {
+    "human_readable": "operating_margin = delta(operating_profit)/delta(revenue)"
+  }
+}

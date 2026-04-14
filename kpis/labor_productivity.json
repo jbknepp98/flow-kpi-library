@@ -1,0 +1,32 @@
+{
+  "kpi_id": "labor_productivity",
+  "kpi_name": "Labor Productivity",
+  "measures": "Output generated per unit of labor time",
+  "definition": "Labor productivity is total output divided by total labor time for the same interval.",
+  "indicates": "Whether labor is converting time into output effectively.",
+  "problem_domains_associated": [
+    "labor_and_work_execution",
+    "output_and_throughput"
+  ],
+  "problem_subdomains_associated": [
+    "labor_hours_per_unit_too_high",
+    "output_below_target",
+    "low_labor_productivity"
+  ],
+  "required_inputs": [
+    {
+      "name": "total_output",
+      "type": "cumulative_quantity"
+    },
+    {
+      "name": "total_labor_time",
+      "type": "duration"
+    }
+  ],
+  "transformations": [
+    "delta"
+  ],
+  "expression": {
+    "human_readable": "labor_productivity = delta(total_output)/delta(total_labor_time)"
+  }
+}

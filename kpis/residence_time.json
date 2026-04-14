@@ -1,0 +1,23 @@
+{
+  "kpi_id": "residence_time",
+  "kpi_name": "Residence Time",
+  "measures": "Time material spends inside the process",
+  "definition": "Residence time is the elapsed time material remains within the process.",
+  "indicates": "Whether material stays in process longer than expected.",
+  "problem_domains_associated": [
+    "flow_balance_and_inventory"
+  ],
+  "problem_subdomains_associated": [
+    "wip_exceeds_target"
+  ],
+  "required_inputs": [
+    {
+      "name": "residence_duration",
+      "type": "duration"
+    }
+  ],
+  "transformations": [],
+  "expression": {
+    "human_readable": "residence_time = residence_duration"
+  }
+}

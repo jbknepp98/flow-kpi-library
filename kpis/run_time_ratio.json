@@ -1,0 +1,30 @@
+{
+  "kpi_id": "run_time_ratio",
+  "kpi_name": "Run Time Ratio",
+  "measures": "Share of planned time spent running",
+  "definition": "Run time ratio is actual run time divided by planned production time for the same interval.",
+  "indicates": "Whether enough of planned time is actually being spent running.",
+  "problem_domains_associated": [
+    "availability_and_downtime"
+  ],
+  "problem_subdomains_associated": [
+    "too_much_downtime",
+    "low_run_time_ratio"
+  ],
+  "required_inputs": [
+    {
+      "name": "actual_run_time",
+      "type": "duration"
+    },
+    {
+      "name": "planned_production_time",
+      "type": "duration"
+    }
+  ],
+  "transformations": [
+    "delta"
+  ],
+  "expression": {
+    "human_readable": "run_time_ratio = delta(actual_run_time)/delta(planned_production_time)"
+  }
+}

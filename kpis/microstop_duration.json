@@ -1,0 +1,25 @@
+{
+  "kpi_id": "microstop_duration",
+  "kpi_name": "Microstop Duration",
+  "measures": "Elapsed time lost to short stoppages",
+  "definition": "Microstop duration is the elapsed time lost to short stoppages.",
+  "indicates": "Whether short interruptions are accumulating into meaningful speed loss.",
+  "problem_domains_associated": [
+    "performance_and_speed_loss"
+  ],
+  "problem_subdomains_associated": [
+    "actual_rate_below_expected",
+    "excessive_speed_loss",
+    "frequent_microstops"
+  ],
+  "required_inputs": [
+    {
+      "name": "microstop_time",
+      "type": "duration"
+    }
+  ],
+  "transformations": [],
+  "expression": {
+    "human_readable": "microstop_duration = microstop_time"
+  }
+}

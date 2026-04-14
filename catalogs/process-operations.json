@@ -1,0 +1,129 @@
+{
+"process_types": [
+  { "id": "continuous", "name": "Continuous" },
+  { "id": "batch", "name": "Batch" },
+  { "id": "semi_batch", "name": "Semi-batch" },
+  { "id": "hybrid", "name": "Hybrid (batch + continuous)" },
+  { "id": "discrete_manufacturing", "name": "Discrete Manufacturing" },
+  { "id": "job_shop", "name": "Job Shop / Custom Fabrication" },
+  { "id": "repetitive_manufacturing", "name": "Repetitive Manufacturing" }
+],
+
+"process_categories": [
+  { "id": "mixing_blending", "name": "Mixing / Blending", "group": "Material Transformation" },
+  { "id": "chemical_reaction", "name": "Chemical Reaction", "group": "Material Transformation" },
+  { "id": "heating_cooling", "name": "Heating / Cooling", "group": "Material Transformation" },
+  { "id": "drying_evaporation", "name": "Drying / Evaporation", "group": "Material Transformation" },
+  { "id": "distillation_separation", "name": "Distillation / Separation", "group": "Material Transformation" },
+  { "id": "filtration", "name": "Filtration", "group": "Material Transformation" },
+  { "id": "extraction", "name": "Extraction", "group": "Material Transformation" },
+  { "id": "crystallization", "name": "Crystallization", "group": "Material Transformation" },
+
+  { "id": "extrusion", "name": "Extrusion", "group": "Material Shaping" },
+  { "id": "molding", "name": "Molding", "group": "Material Shaping" },
+  { "id": "casting", "name": "Casting", "group": "Material Shaping" },
+  { "id": "forging", "name": "Forging", "group": "Material Shaping" },
+  { "id": "rolling", "name": "Rolling", "group": "Material Shaping" },
+  { "id": "drawing", "name": "Drawing (wire, tube)", "group": "Material Shaping" },
+  { "id": "pressing_compacting", "name": "Pressing / Compacting", "group": "Material Shaping" },
+
+  { "id": "machining", "name": "Machining (CNC, milling, turning)", "group": "Material Removal" },
+  { "id": "drilling", "name": "Drilling", "group": "Material Removal" },
+  { "id": "grinding", "name": "Grinding", "group": "Material Removal" },
+  { "id": "cutting", "name": "Cutting (laser, plasma, waterjet)", "group": "Material Removal" },
+
+  { "id": "coating", "name": "Coating (paint, powder, plating)", "group": "Surface & Finishing" },
+  { "id": "heat_treatment", "name": "Heat Treatment", "group": "Surface & Finishing" },
+  { "id": "polishing_finishing", "name": "Polishing / Finishing", "group": "Surface & Finishing" },
+  { "id": "cleaning_washing", "name": "Cleaning / Washing", "group": "Surface & Finishing" },
+
+  { "id": "manual_assembly", "name": "Manual Assembly", "group": "Assembly & Integration" },
+  { "id": "robotic_assembly", "name": "Robotic Assembly", "group": "Assembly & Integration" },
+  { "id": "welding", "name": "Welding (arc, spot, laser)", "group": "Assembly & Integration" },
+  { "id": "fastening", "name": "Fastening (bolting, riveting, adhesive)", "group": "Assembly & Integration" },
+
+  { "id": "filling", "name": "Filling (liquid, powder, gas)", "group": "Packaging & Finalization" },
+  { "id": "sealing", "name": "Sealing", "group": "Packaging & Finalization" },
+  { "id": "labeling", "name": "Labeling", "group": "Packaging & Finalization" },
+  { "id": "palletizing", "name": "Palletizing", "group": "Packaging & Finalization" },
+  { "id": "wrapping", "name": "Wrapping", "group": "Packaging & Finalization" }
+],
+
+"process_subcategories": [
+  { "id": "agitated_tank", "category_id": "mixing_blending", "name": "Agitated tank" },
+  { "id": "static_mixing", "category_id": "mixing_blending", "name": "Static mixing" },
+  { "id": "high_shear_mixing", "category_id": "mixing_blending", "name": "High shear mixing" },
+  { "id": "ribbon_blender", "category_id": "mixing_blending", "name": "Ribbon blender" },
+  { "id": "tumble_blending", "category_id": "mixing_blending", "name": "Tumble blending" },
+
+  { "id": "single_screw_extrusion", "category_id": "extrusion", "name": "Single screw" },
+  { "id": "twin_screw_extrusion", "category_id": "extrusion", "name": "Twin screw" },
+  { "id": "film_extrusion", "category_id": "extrusion", "name": "Film extrusion" },
+  { "id": "profile_extrusion", "category_id": "extrusion", "name": "Profile extrusion" },
+  { "id": "blow_extrusion", "category_id": "extrusion", "name": "Blow extrusion" },
+
+  { "id": "injection_molding", "category_id": "molding", "name": "Injection molding" },
+  { "id": "blow_molding", "category_id": "molding", "name": "Blow molding" },
+  { "id": "compression_molding", "category_id": "molding", "name": "Compression molding" },
+  { "id": "thermoforming", "category_id": "molding", "name": "Thermoforming" },
+
+  { "id": "batch_ovens", "category_id": "heating_cooling", "name": "Batch ovens" },
+  { "id": "continuous_furnaces", "category_id": "heating_cooling", "name": "Continuous furnaces" },
+  { "id": "kilns", "category_id": "heating_cooling", "name": "Kilns" },
+  { "id": "heat_exchangers", "category_id": "heating_cooling", "name": "Heat exchangers" },
+
+  { "id": "centrifugation", "category_id": "distillation_separation", "name": "Centrifugation" },
+  { "id": "membrane_separation", "category_id": "distillation_separation", "name": "Membrane separation" },
+  { "id": "distillation_columns", "category_id": "distillation_separation", "name": "Distillation columns" },
+  { "id": "cyclones", "category_id": "distillation_separation", "name": "Cyclones" },
+
+  { "id": "die_casting", "category_id": "casting", "name": "Die casting" },
+  { "id": "sand_casting", "category_id": "casting", "name": "Sand casting" },
+  { "id": "investment_casting", "category_id": "casting", "name": "Investment casting" },
+
+  { "id": "annealing", "category_id": "heat_treatment", "name": "Annealing" },
+  { "id": "quenching", "category_id": "heat_treatment", "name": "Quenching" },
+  { "id": "tempering", "category_id": "heat_treatment", "name": "Tempering" }
+],
+
+"industry_processes": [
+  { "id": "brewing_fermentation", "industry": "Food & Beverage", "name": "Brewing / Fermentation" },
+  { "id": "pasteurization", "industry": "Food & Beverage", "name": "Pasteurization" },
+  { "id": "homogenization", "industry": "Food & Beverage", "name": "Homogenization" },
+  { "id": "cooking_baking", "industry": "Food & Beverage", "name": "Cooking / Baking" },
+  { "id": "bottling_canning", "industry": "Food & Beverage", "name": "Bottling / Canning" },
+
+  { "id": "cracking", "industry": "Chemicals & Petrochemical", "name": "Cracking" },
+  { "id": "reforming", "industry": "Chemicals & Petrochemical", "name": "Reforming" },
+  { "id": "polymerization", "industry": "Chemicals & Petrochemical", "name": "Polymerization" },
+  { "id": "fractionation", "industry": "Chemicals & Petrochemical", "name": "Fractionation" },
+
+  { "id": "bioreactors", "industry": "Pharmaceuticals / Biotech", "name": "Bioreactors" },
+  { "id": "sterile_filling", "industry": "Pharmaceuticals / Biotech", "name": "Sterile filling" },
+  { "id": "granulation", "industry": "Pharmaceuticals / Biotech", "name": "Granulation" },
+  { "id": "tablet_pressing", "industry": "Pharmaceuticals / Biotech", "name": "Tablet pressing" },
+
+  { "id": "smelting", "industry": "Metals & Materials", "name": "Smelting" },
+  { "id": "metals_casting", "industry": "Metals & Materials", "name": "Casting" },
+  { "id": "rolling_mills", "industry": "Metals & Materials", "name": "Rolling mills" },
+  { "id": "metals_heat_treating", "industry": "Metals & Materials", "name": "Heat treating" },
+
+  { "id": "plastics_extrusion", "industry": "Plastics & Polymers", "name": "Extrusion" },
+  { "id": "plastics_injection_molding", "industry": "Plastics & Polymers", "name": "Injection molding" },
+  { "id": "compounding", "industry": "Plastics & Polymers", "name": "Compounding" },
+
+  { "id": "pcb_assembly", "industry": "Electronics", "name": "PCB assembly" },
+  { "id": "etching", "industry": "Electronics", "name": "Etching" },
+  { "id": "deposition", "industry": "Electronics", "name": "Deposition" },
+  { "id": "lithography", "industry": "Electronics", "name": "Lithography" }
+],
+
+"supporting_operations": [
+  { "id": "material_handling", "name": "Material handling (conveyors, pumps, robotics)" },
+  { "id": "storage", "name": "Storage (tanks, silos, warehouses)" },
+  { "id": "utilities", "name": "Utilities (steam, compressed air, water, electricity)" },
+  { "id": "cip_cleaning", "name": "CIP / cleaning systems" },
+  { "id": "quality_inspection", "name": "Quality inspection / testing" },
+  { "id": "rework_scrap_handling", "name": "Rework / scrap handling" }
+]
+}

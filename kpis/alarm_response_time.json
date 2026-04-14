@@ -1,0 +1,27 @@
+{
+  "kpi_id": "alarm_response_time",
+  "kpi_name": "Alarm Response Time",
+  "measures": "Elapsed time from alarm generation to acknowledged response",
+  "definition": "Alarm response time is the elapsed time from alarm generation to acknowledged response.",
+  "indicates": "Whether alarms are being responded to quickly enough.",
+  "problem_domains_associated": [
+    "safety_risk_and_compliance",
+    "decision_and_response_effectiveness"
+  ],
+  "problem_subdomains_associated": [
+    "high_incident_rate",
+    "low_compliance_rate",
+    "slow_time_to_detect",
+    "slow_alarm_response"
+  ],
+  "required_inputs": [
+    {
+      "name": "alarm_response_duration",
+      "type": "duration"
+    }
+  ],
+  "transformations": [],
+  "expression": {
+    "human_readable": "alarm_response_time = alarm_response_duration"
+  }
+}

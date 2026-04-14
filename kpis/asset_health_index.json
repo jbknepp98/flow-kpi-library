@@ -1,0 +1,27 @@
+{
+  "kpi_id": "asset_health_index",
+  "kpi_name": "Asset Health Index",
+  "measures": "Measured overall health of the asset",
+  "definition": "Asset health index is the measured overall health of the asset during the interval.",
+  "indicates": "Whether the asset condition is trending toward elevated risk.",
+  "problem_domains_associated": [
+    "degradation_and_predictive_indicators",
+    "maintenance_and_asset_health"
+  ],
+  "problem_subdomains_associated": [
+    "performance_degrading_over_time",
+    "low_asset_health_index",
+    "equipment_is_unreliable",
+    "lack_of_asset_condition_visibility"
+  ],
+  "required_inputs": [
+    {
+      "name": "asset_health_index_value",
+      "type": "state_quantity"
+    }
+  ],
+  "transformations": [],
+  "expression": {
+    "human_readable": "asset_health_index = asset_health_index_value"
+  }
+}

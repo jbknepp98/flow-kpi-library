@@ -1,0 +1,25 @@
+{
+  "kpi_id": "time_to_detect",
+  "kpi_name": "Time to Detect (TTD)",
+  "measures": "Elapsed time from issue occurrence to issue detection",
+  "definition": "Time to detect is the elapsed time from issue occurrence to issue detection.",
+  "indicates": "Whether issues are being detected quickly enough to limit impact.",
+  "problem_domains_associated": [
+    "decision_and_response_effectiveness"
+  ],
+  "problem_subdomains_associated": [
+    "slow_time_to_detect",
+    "slow_time_to_respond",
+    "slow_time_to_resolution"
+  ],
+  "required_inputs": [
+    {
+      "name": "time_to_detect_duration",
+      "type": "duration"
+    }
+  ],
+  "transformations": [],
+  "expression": {
+    "human_readable": "time_to_detect = time_to_detect_duration"
+  }
+}

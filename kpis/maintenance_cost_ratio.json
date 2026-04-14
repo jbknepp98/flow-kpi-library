@@ -1,0 +1,33 @@
+{
+  "kpi_id": "maintenance_cost_ratio",
+  "kpi_name": "Maintenance Cost Ratio",
+  "measures": "Share of total cost attributable to maintenance",
+  "definition": "Maintenance cost ratio is maintenance cost divided by total cost for the same interval.",
+  "indicates": "Whether maintenance is consuming too much of total operating cost.",
+  "problem_domains_associated": [
+    "cost_and_profitability",
+    "maintenance_and_asset_health"
+  ],
+  "problem_subdomains_associated": [
+    "cost_per_unit_too_high",
+    "equipment_is_unreliable",
+    "high_maintenance_cost",
+    "low_operating_margin"
+  ],
+  "required_inputs": [
+    {
+      "name": "maintenance_cost",
+      "type": "cumulative_quantity"
+    },
+    {
+      "name": "total_cost",
+      "type": "cumulative_quantity"
+    }
+  ],
+  "transformations": [
+    "delta"
+  ],
+  "expression": {
+    "human_readable": "maintenance_cost_ratio = delta(maintenance_cost)/delta(total_cost)"
+  }
+}

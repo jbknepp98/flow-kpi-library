@@ -1,0 +1,29 @@
+{
+  "kpi_id": "changeover_frequency",
+  "kpi_name": "Changeover Frequency",
+  "measures": "Frequency of changeovers over time",
+  "definition": "Changeover frequency is the number of changeovers divided by elapsed time.",
+  "indicates": "Whether the schedule is forcing too many product or run transitions.",
+  "problem_domains_associated": [
+    "planning_and_schedule_attainment"
+  ],
+  "problem_subdomains_associated": [
+    "poor_schedule_adherence"
+  ],
+  "required_inputs": [
+    {
+      "name": "changeover_count",
+      "type": "event_count"
+    },
+    {
+      "name": "elapsed_time",
+      "type": "duration"
+    }
+  ],
+  "transformations": [
+    "delta"
+  ],
+  "expression": {
+    "human_readable": "changeover_frequency = delta(changeover_count)/elapsed_time"
+  }
+}

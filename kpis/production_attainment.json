@@ -1,0 +1,35 @@
+{
+  "kpi_id": "production_attainment",
+  "kpi_name": "Production Attainment",
+  "aliases": [
+    "output_attainment"
+  ],
+  "measures": "Actual output relative to target output",
+  "definition": "Production attainment is actual output divided by target output for the same interval.",
+  "indicates": "Whether production targets are being met.",
+  "problem_domains_associated": [
+    "output_and_throughput",
+    "planning_and_schedule_attainment"
+  ],
+  "problem_subdomains_associated": [
+    "not_hitting_production_targets",
+    "output_below_target",
+    "poor_schedule_adherence"
+  ],
+  "required_inputs": [
+    {
+      "name": "actual_output",
+      "type": "cumulative_quantity"
+    },
+    {
+      "name": "target_output",
+      "type": "cumulative_quantity"
+    }
+  ],
+  "transformations": [
+    "delta"
+  ],
+  "expression": {
+    "human_readable": "production_attainment = delta(actual_output)/delta(target_output)"
+  }
+}

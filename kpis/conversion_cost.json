@@ -1,0 +1,26 @@
+{
+  "kpi_id": "conversion_cost",
+  "kpi_name": "Conversion Cost",
+  "measures": "Conversion-related cost incurred in the interval",
+  "definition": "Conversion cost is the total conversion-related cost incurred in the interval.",
+  "indicates": "Whether the cost of converting inputs into output is too high.",
+  "problem_domains_associated": [
+    "cost_and_profitability"
+  ],
+  "problem_subdomains_associated": [
+    "cost_per_unit_too_high",
+    "high_conversion_cost"
+  ],
+  "required_inputs": [
+    {
+      "name": "conversion_cost_amount",
+      "type": "cumulative_quantity"
+    }
+  ],
+  "transformations": [
+    "delta"
+  ],
+  "expression": {
+    "human_readable": "conversion_cost = delta(conversion_cost_amount)"
+  }
+}

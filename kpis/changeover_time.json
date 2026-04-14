@@ -1,0 +1,24 @@
+{
+  "kpi_id": "changeover_time",
+  "kpi_name": "Changeover Time",
+  "measures": "Elapsed time required to change from one product or run state to another",
+  "definition": "Changeover time is the elapsed time required to change from one product or run state to another.",
+  "indicates": "Whether setup and transition activity is consuming too much time.",
+  "problem_domains_associated": [
+    "planning_and_schedule_attainment"
+  ],
+  "problem_subdomains_associated": [
+    "poor_schedule_adherence",
+    "excessive_changeover_time"
+  ],
+  "required_inputs": [
+    {
+      "name": "changeover_duration",
+      "type": "duration"
+    }
+  ],
+  "transformations": [],
+  "expression": {
+    "human_readable": "changeover_time = changeover_duration"
+  }
+}
