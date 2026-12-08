@@ -1,0 +1,161 @@
+[
+  {
+    "id": "PX-Site",
+    "name": "Proxa ZLD Demo Plant",
+    "type": "urn:atlas:ontology:isa95-equipment:Site",
+    "instanceId": "PX-Site",
+    "label": "Proxa ZLD Demo Plant",
+    "properties": {
+      "urn:atlas:ontology:atlas-common:Description": [
+        {
+          "type": "StaticStrategy",
+          "value": "Proxa ZLD Demo Plant"
+        }
+      ]
+    }
+  },
+  {
+    "id": "PX-Area-Pretreatment",
+    "name": "Pretreatment (120)",
+    "type": "urn:atlas:ontology:isa95-equipment:Area",
+    "instanceId": "PX-Area-Pretreatment",
+    "label": "Pretreatment (120)",
+    "properties": {
+      "urn:atlas:ontology:atlas-common:Description": [
+        {
+          "type": "StaticStrategy",
+          "value": "Pretreatment (120)"
+        }
+      ]
+    }
+  },
+  {
+    "id": "contains-PX-Site-PX-Area-Pretreatment",
+    "name": "contains (PX-Site -> PX-Area-Pretreatment)",
+    "type": "urn:atlas:ontology:isa95-equipment:siteContains",
+    "instanceId": "contains-PX-Site-PX-Area-Pretreatment",
+    "source": "PX-Site",
+    "target": "PX-Area-Pretreatment",
+    "label": "Contains Pretreatment (120)"
+  },
+  {
+    "id": "PX-PU-Pretreatment",
+    "name": "Ultrafiltration",
+    "type": "urn:atlas:ontology:isa95-equipment:ProductionUnit",
+    "instanceId": "PX-PU-Pretreatment",
+    "label": "Ultrafiltration",
+    "properties": {
+      "urn:atlas:ontology:atlas-common:Description": [
+        {
+          "type": "StaticStrategy",
+          "value": "Ultrafiltration"
+        }
+      ]
+    }
+  },
+  {
+    "id": "contains-PX-Area-Pretreatment-PX-PU-Pretreatment",
+    "name": "contains (PX-Area-Pretreatment -> PX-PU-Pretreatment)",
+    "type": "urn:atlas:ontology:isa95-equipment:areaContains",
+    "instanceId": "contains-PX-Area-Pretreatment-PX-PU-Pretreatment",
+    "source": "PX-Area-Pretreatment",
+    "target": "PX-PU-Pretreatment",
+    "label": "Contains Ultrafiltration"
+  },
+  {
+    "id": "PX-Area-Desalination",
+    "name": "Desalination (210)",
+    "type": "urn:atlas:ontology:isa95-equipment:Area",
+    "instanceId": "PX-Area-Desalination",
+    "label": "Desalination (210)",
+    "properties": {
+      "urn:atlas:ontology:atlas-common:Description": [
+        {
+          "type": "StaticStrategy",
+          "value": "Desalination (210)"
+        }
+      ]
+    }
+  },
+  {
+    "id": "contains-PX-Site-PX-Area-Desalination",
+    "name": "contains (PX-Site -> PX-Area-Desalination)",
+    "type": "urn:atlas:ontology:isa95-equipment:siteContains",
+    "instanceId": "contains-PX-Site-PX-Area-Desalination",
+    "source": "PX-Site",
+    "target": "PX-Area-Desalination",
+    "label": "Contains Desalination (210)"
+  },
+  {
+    "id": "PX-PU-Desalination",
+    "name": "Reverse Osmosis",
+    "type": "urn:atlas:ontology:isa95-equipment:ProductionUnit",
+    "instanceId": "PX-PU-Desalination",
+    "label": "Reverse Osmosis",
+    "properties": {
+      "urn:atlas:ontology:atlas-common:Description": [
+        {
+          "type": "StaticStrategy",
+          "value": "Reverse Osmosis"
+        }
+      ]
+    }
+  },
+  {
+    "id": "contains-PX-Area-Desalination-PX-PU-Desalination",
+    "name": "contains (PX-Area-Desalination -> PX-PU-Desalination)",
+    "type": "urn:atlas:ontology:isa95-equipment:areaContains",
+    "instanceId": "contains-PX-Area-Desalination-PX-PU-Desalination",
+    "source": "PX-Area-Desalination",
+    "target": "PX-PU-Desalination",
+    "label": "Contains Reverse Osmosis"
+  },
+  {
+    "id": "PX-Area-Brine",
+    "name": "Brine Management (310-320)",
+    "type": "urn:atlas:ontology:isa95-equipment:Area",
+    "instanceId": "PX-Area-Brine",
+    "label": "Brine Management (310-320)",
+    "properties": {
+      "urn:atlas:ontology:atlas-common:Description": [
+        {
+          "type": "StaticStrategy",
+          "value": "Brine Management (310-320)"
+        }
+      ]
+    }
+  },
+  {
+    "id": "contains-PX-Site-PX-Area-Brine",
+    "name": "contains (PX-Site -> PX-Area-Brine)",
+    "type": "urn:atlas:ontology:isa95-equipment:siteContains",
+    "instanceId": "contains-PX-Site-PX-Area-Brine",
+    "source": "PX-Site",
+    "target": "PX-Area-Brine",
+    "label": "Contains Brine Management (310-320)"
+  },
+  {
+    "id": "PX-PU-Brine",
+    "name": "Zero Liquid Discharge",
+    "type": "urn:atlas:ontology:isa95-equipment:ProductionUnit",
+    "instanceId": "PX-PU-Brine",
+    "label": "Zero Liquid Discharge",
+    "properties": {
+      "urn:atlas:ontology:atlas-common:Description": [
+        {
+          "type": "StaticStrategy",
+          "value": "Zero Liquid Discharge"
+        }
+      ]
+    }
+  },
+  {
+    "id": "contains-PX-Area-Brine-PX-PU-Brine",
+    "name": "contains (PX-Area-Brine -> PX-PU-Brine)",
+    "type": "urn:atlas:ontology:isa95-equipment:areaContains",
+    "instanceId": "contains-PX-Area-Brine-PX-PU-Brine",
+    "source": "PX-Area-Brine",
+    "target": "PX-PU-Brine",
+    "label": "Contains Zero Liquid Discharge"
+  }
+]

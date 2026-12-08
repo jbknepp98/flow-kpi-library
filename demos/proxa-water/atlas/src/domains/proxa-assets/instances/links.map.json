@@ -1,0 +1,29 @@
+[
+  {
+    "id": "feeds-HPP-1-MR-1",
+    "name": "feeds (HPP-1 -> MR-1)",
+    "type": "urn:atlas:ontology:proxa-asset-types:feeds",
+    "instanceId": "feeds-HPP-1-MR-1",
+    "source": "HPP-1",
+    "target": "MR-1",
+    "label": "High pressure feed to MR-1"
+  },
+  {
+    "id": "feeds-HPP-2-MR-2",
+    "name": "feeds (HPP-2 -> MR-2)",
+    "type": "urn:atlas:ontology:proxa-asset-types:feeds",
+    "instanceId": "feeds-HPP-2-MR-2",
+    "source": "HPP-2",
+    "target": "MR-2",
+    "label": "High pressure feed to MR-2"
+  },
+  {
+    "id": "feeds-HPP-3-MR-3",
+    "name": "feeds (HPP-3 -> MR-3)",
+    "type": "urn:atlas:ontology:proxa-asset-types:feeds",
+    "instanceId": "feeds-HPP-3-MR-3",
+    "source": "HPP-3",
+    "target": "MR-3",
+    "label": "High pressure feed to MR-3"
+  }
+]

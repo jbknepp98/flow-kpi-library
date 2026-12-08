@@ -1,0 +1,1411 @@
+[
+  {
+    "id": "FW-1",
+    "name": "Feed Water Monitor",
+    "type": "urn:atlas:ontology:proxa-quality-types:FeedWaterMonitor",
+    "instanceId": "FW-1",
+    "label": "Feed Water Monitor",
+    "properties": {
+      "urn:atlas:ontology:atlas-common:Description": [
+        {
+          "type": "StaticStrategy",
+          "value": "Online analysers on mine water entering the plant."
+        }
+      ],
+      "urn:atlas:ontology:proxa-quality-types:FeedWaterState": [
+        {
+          "type": "ReferenceStrategy",
+          "instanceUri": "FW-1-FeedWaterState",
+          "propertyUri": "urn:atlas:ontology:atlas-common:Data"
+        }
+      ],
+      "urn:atlas:ontology:proxa-quality-types:Flow": [
+        {
+          "type": "ReferenceStrategy",
+          "instanceUri": "FW-1-Flow",
+          "propertyUri": "urn:atlas:ontology:atlas-common:Data"
+        }
+      ],
+      "urn:atlas:ontology:proxa-quality-types:pH": [
+        {
+          "type": "ReferenceStrategy",
+          "instanceUri": "FW-1-pH",
+          "propertyUri": "urn:atlas:ontology:atlas-common:Data"
+        }
+      ],
+      "urn:atlas:ontology:proxa-quality-types:Conductivity": [
+        {
+          "type": "ReferenceStrategy",
+          "instanceUri": "FW-1-Conductivity",
+          "propertyUri": "urn:atlas:ontology:atlas-common:Data"
+        }
+      ],
+      "urn:atlas:ontology:proxa-quality-types:Sulfate": [
+        {
+          "type": "ReferenceStrategy",
+          "instanceUri": "FW-1-Sulfate",
+          "propertyUri": "urn:atlas:ontology:atlas-common:Data"
+        }
+      ]
+    }
+  },
+  {
+    "id": "contains-PX-PU-Monitoring-FW-1",
+    "name": "contains (PX-PU-Monitoring -> FW-1)",
+    "type": "urn:atlas:ontology:isa95-equipment:productionUnitContains",
+    "instanceId": "contains-PX-PU-Monitoring-FW-1",
+    "source": "PX-PU-Monitoring",
+    "target": "FW-1",
+    "label": "Contains Feed Water Monitor"
+  },
+  {
+    "id": "PW-1",
+    "name": "Product Water Monitor",
+    "type": "urn:atlas:ontology:proxa-quality-types:ProductWaterMonitor",
+    "instanceId": "PW-1",
+    "label": "Product Water Monitor",
+    "properties": {
+      "urn:atlas:ontology:atlas-common:Description": [
+        {
+          "type": "StaticStrategy",
+          "value": "Online analysers on product water leaving for reuse."
+        }
+      ],
+      "urn:atlas:ontology:proxa-quality-types:ProductWaterState": [
+        {
+          "type": "ReferenceStrategy",
+          "instanceUri": "PW-1-ProductWaterState",
+          "propertyUri": "urn:atlas:ontology:atlas-common:Data"
+        }
+      ],
+      "urn:atlas:ontology:proxa-quality-types:Flow": [
+        {
+          "type": "ReferenceStrategy",
+          "instanceUri": "PW-1-Flow",
+          "propertyUri": "urn:atlas:ontology:atlas-common:Data"
+        }
+      ],
+      "urn:atlas:ontology:proxa-quality-types:Conductivity": [
+        {
+          "type": "ReferenceStrategy",
+          "instanceUri": "PW-1-Conductivity",
+          "propertyUri": "urn:atlas:ontology:atlas-common:Data"
+        }
+      ],
+      "urn:atlas:ontology:proxa-quality-types:pH": [
+        {
+          "type": "ReferenceStrategy",
+          "instanceUri": "PW-1-pH",
+          "propertyUri": "urn:atlas:ontology:atlas-common:Data"
+        }
+      ],
+      "urn:atlas:ontology:proxa-quality-types:Turbidity": [
+        {
+          "type": "ReferenceStrategy",
+          "instanceUri": "PW-1-Turbidity",
+          "propertyUri": "urn:atlas:ontology:atlas-common:Data"
+        }
+      ],
+      "urn:atlas:ontology:proxa-quality-types:VolumeTotal": [
+        {
+          "type": "ReferenceStrategy",
+          "instanceUri": "PW-1-VolumeTotal",
+          "propertyUri": "urn:atlas:ontology:atlas-common:Data"
+        }
+      ]
+    }
+  },
+  {
+    "id": "contains-PX-PU-Monitoring-PW-1",
+    "name": "contains (PX-PU-Monitoring -> PW-1)",
+    "type": "urn:atlas:ontology:isa95-equipment:productionUnitContains",
+    "instanceId": "contains-PX-PU-Monitoring-PW-1",
+    "source": "PX-PU-Monitoring",
+    "target": "PW-1",
+    "label": "Contains Product Water Monitor"
+  },
+  {
+    "id": "PS-1",
+    "name": "RO Train 1 Permeate",
+    "type": "urn:atlas:ontology:proxa-quality-types:PermeateSamplePoint",
+    "instanceId": "PS-1",
+    "label": "RO Train 1 Permeate",
+    "properties": {
+      "urn:atlas:ontology:atlas-common:Description": [
+        {
+          "type": "StaticStrategy",
+          "value": "Permeate sample point on RO Train 1."
+        }
+      ],
+      "urn:atlas:ontology:proxa-quality-types:Conductivity": [
+        {
+          "type": "ReferenceStrategy",
+          "instanceUri": "PS-1-Conductivity",
+          "propertyUri": "urn:atlas:ontology:atlas-common:Data"
+        }
+      ],
+      "urn:atlas:ontology:proxa-quality-types:Flow": [
+        {
+          "type": "ReferenceStrategy",
+          "instanceUri": "PS-1-Flow",
+          "propertyUri": "urn:atlas:ontology:atlas-common:Data"
+        }
+      ]
+    }
+  },
+  {
+    "id": "contains-PX-PU-Monitoring-PS-1",
+    "name": "contains (PX-PU-Monitoring -> PS-1)",
+    "type": "urn:atlas:ontology:isa95-equipment:productionUnitContains",
+    "instanceId": "contains-PX-PU-Monitoring-PS-1",
+    "source": "PX-PU-Monitoring",
+    "target": "PS-1",
+    "label": "Contains RO Train 1 Permeate"
+  },
+  {
+    "id": "PS-2",
+    "name": "RO Train 2 Permeate",
+    "type": "urn:atlas:ontology:proxa-quality-types:PermeateSamplePoint",
+    "instanceId": "PS-2",
+    "label": "RO Train 2 Permeate",
+    "properties": {
+      "urn:atlas:ontology:atlas-common:Description": [
+        {
+          "type": "StaticStrategy",
+          "value": "Permeate sample point on RO Train 2."
+        }
+      ],
+      "urn:atlas:ontology:proxa-quality-types:Conductivity": [
+        {
+          "type": "ReferenceStrategy",
+          "instanceUri": "PS-2-Conductivity",
+          "propertyUri": "urn:atlas:ontology:atlas-common:Data"
+        }
+      ],
+      "urn:atlas:ontology:proxa-quality-types:Flow": [
+        {
+          "type": "ReferenceStrategy",
+          "instanceUri": "PS-2-Flow",
+          "propertyUri": "urn:atlas:ontology:atlas-common:Data"
+        }
+      ]
+    }
+  },
+  {
+    "id": "contains-PX-PU-Monitoring-PS-2",
+    "name": "contains (PX-PU-Monitoring -> PS-2)",
+    "type": "urn:atlas:ontology:isa95-equipment:productionUnitContains",
+    "instanceId": "contains-PX-PU-Monitoring-PS-2",
+    "source": "PX-PU-Monitoring",
+    "target": "PS-2",
+    "label": "Contains RO Train 2 Permeate"
+  },
+  {
+    "id": "PS-3",
+    "name": "RO Train 3 Permeate",
+    "type": "urn:atlas:ontology:proxa-quality-types:PermeateSamplePoint",
+    "instanceId": "PS-3",
+    "label": "RO Train 3 Permeate",
+    "properties": {
+      "urn:atlas:ontology:atlas-common:Description": [
+        {
+          "type": "StaticStrategy",
+          "value": "Permeate sample point on RO Train 3."
+        }
+      ],
+      "urn:atlas:ontology:proxa-quality-types:Conductivity": [
+        {
+          "type": "ReferenceStrategy",
+          "instanceUri": "PS-3-Conductivity",
+          "propertyUri": "urn:atlas:ontology:atlas-common:Data"
+        }
+      ],
+      "urn:atlas:ontology:proxa-quality-types:Flow": [
+        {
+          "type": "ReferenceStrategy",
+          "instanceUri": "PS-3-Flow",
+          "propertyUri": "urn:atlas:ontology:atlas-common:Data"
+        }
+      ]
+    }
+  },
+  {
+    "id": "contains-PX-PU-Monitoring-PS-3",
+    "name": "contains (PX-PU-Monitoring -> PS-3)",
+    "type": "urn:atlas:ontology:isa95-equipment:productionUnitContains",
+    "instanceId": "contains-PX-PU-Monitoring-PS-3",
+    "source": "PX-PU-Monitoring",
+    "target": "PS-3",
+    "label": "Contains RO Train 3 Permeate"
+  },
+  {
+    "id": "tags-FW-FeedWaterState",
+    "name": "FW State tags",
+    "type": "urn:atlas:ontology:atlas-common:IntegerTag",
+    "instanceId": "FW-[Num]-FeedWaterState",
+    "label": "[Descr]",
+    "sources": {
+      "catalog": {
+        "bindingPath": "historian-proxa/Proxa ZLD",
+        "transforms": {
+          "name": {
+            "regex": "^FW0(?<Num>1)\\.State$"
+          }
+        }
+      }
+    },
+    "map": [
+      {
+        "name": "Num",
+        "data": "[catalog.Num]"
+      },
+      {
+        "name": "Tag",
+        "data": "[catalog.name]"
+      },
+      {
+        "name": "Descr",
+        "data": "[catalog.description]"
+      },
+      {
+        "name": "Fmt",
+        "data": "[catalog.format]"
+      }
+    ],
+    "properties": {
+      "urn:atlas:ontology:atlas-common:Description": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Descr]"
+        }
+      ],
+      "urn:atlas:ontology:atlas-common:Format": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Fmt]"
+        }
+      ],
+      "urn:atlas:ontology:atlas-common:Data": [
+        {
+          "type": "BoundStrategy",
+          "bindingPath": "historian-proxa/Proxa ZLD/[Tag]"
+        }
+      ]
+    }
+  },
+  {
+    "id": "tags-FW-Flow",
+    "name": "FW Flow tags",
+    "type": "urn:atlas:ontology:atlas-common:AnalogTag",
+    "instanceId": "FW-[Num]-Flow",
+    "label": "[Descr]",
+    "sources": {
+      "catalog": {
+        "bindingPath": "historian-proxa/Proxa ZLD",
+        "transforms": {
+          "name": {
+            "regex": "^110-FIT-(?<Num>1)1\\.PV$"
+          },
+          "uom": {
+            "regex": "\"1\"\\s*:\\s*\"(?<Unit>[^\"]*)\""
+          }
+        }
+      }
+    },
+    "map": [
+      {
+        "name": "Num",
+        "data": "[catalog.Num]"
+      },
+      {
+        "name": "Tag",
+        "data": "[catalog.name]"
+      },
+      {
+        "name": "Descr",
+        "data": "[catalog.description]"
+      },
+      {
+        "name": "Unit",
+        "data": "[catalog.Unit]"
+      },
+      {
+        "name": "Fmt",
+        "data": "[catalog.format]"
+      }
+    ],
+    "properties": {
+      "urn:atlas:ontology:atlas-common:Description": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Descr]"
+        }
+      ],
+      "urn:atlas:ontology:atlas-common:UOM": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Unit]"
+        }
+      ],
+      "urn:atlas:ontology:atlas-common:Format": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Fmt]"
+        }
+      ],
+      "urn:atlas:ontology:atlas-common:Data": [
+        {
+          "type": "BoundStrategy",
+          "bindingPath": "historian-proxa/Proxa ZLD/[Tag]"
+        }
+      ]
+    }
+  },
+  {
+    "id": "tags-FW-pH",
+    "name": "FW pH tags",
+    "type": "urn:atlas:ontology:atlas-common:AnalogTag",
+    "instanceId": "FW-[Num]-pH",
+    "label": "[Descr]",
+    "sources": {
+      "catalog": {
+        "bindingPath": "historian-proxa/Proxa ZLD",
+        "transforms": {
+          "name": {
+            "regex": "^110-PHT-(?<Num>1)2\\.PV$"
+          },
+          "uom": {
+            "regex": "\"1\"\\s*:\\s*\"(?<Unit>[^\"]*)\""
+          }
+        }
+      }
+    },
+    "map": [
+      {
+        "name": "Num",
+        "data": "[catalog.Num]"
+      },
+      {
+        "name": "Tag",
+        "data": "[catalog.name]"
+      },
+      {
+        "name": "Descr",
+        "data": "[catalog.description]"
+      },
+      {
+        "name": "Unit",
+        "data": "[catalog.Unit]"
+      },
+      {
+        "name": "Fmt",
+        "data": "[catalog.format]"
+      }
+    ],
+    "properties": {
+      "urn:atlas:ontology:atlas-common:Description": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Descr]"
+        }
+      ],
+      "urn:atlas:ontology:atlas-common:UOM": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Unit]"
+        }
+      ],
+      "urn:atlas:ontology:atlas-common:Format": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Fmt]"
+        }
+      ],
+      "urn:atlas:ontology:atlas-common:Data": [
+        {
+          "type": "BoundStrategy",
+          "bindingPath": "historian-proxa/Proxa ZLD/[Tag]"
+        }
+      ]
+    }
+  },
+  {
+    "id": "tags-FW-Conductivity",
+    "name": "FW Conductivity tags",
+    "type": "urn:atlas:ontology:atlas-common:AnalogTag",
+    "instanceId": "FW-[Num]-Conductivity",
+    "label": "[Descr]",
+    "sources": {
+      "catalog": {
+        "bindingPath": "historian-proxa/Proxa ZLD",
+        "transforms": {
+          "name": {
+            "regex": "^110-CIT-(?<Num>1)3\\.PV$"
+          },
+          "uom": {
+            "regex": "\"1\"\\s*:\\s*\"(?<Unit>[^\"]*)\""
+          }
+        }
+      }
+    },
+    "map": [
+      {
+        "name": "Num",
+        "data": "[catalog.Num]"
+      },
+      {
+        "name": "Tag",
+        "data": "[catalog.name]"
+      },
+      {
+        "name": "Descr",
+        "data": "[catalog.description]"
+      },
+      {
+        "name": "Unit",
+        "data": "[catalog.Unit]"
+      },
+      {
+        "name": "Fmt",
+        "data": "[catalog.format]"
+      }
+    ],
+    "properties": {
+      "urn:atlas:ontology:atlas-common:Description": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Descr]"
+        }
+      ],
+      "urn:atlas:ontology:atlas-common:UOM": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Unit]"
+        }
+      ],
+      "urn:atlas:ontology:atlas-common:Format": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Fmt]"
+        }
+      ],
+      "urn:atlas:ontology:atlas-common:Data": [
+        {
+          "type": "BoundStrategy",
+          "bindingPath": "historian-proxa/Proxa ZLD/[Tag]"
+        }
+      ]
+    }
+  },
+  {
+    "id": "tags-FW-Sulfate",
+    "name": "FW Sulfate tags",
+    "type": "urn:atlas:ontology:atlas-common:AnalogTag",
+    "instanceId": "FW-[Num]-Sulfate",
+    "label": "[Descr]",
+    "sources": {
+      "catalog": {
+        "bindingPath": "historian-proxa/Proxa ZLD",
+        "transforms": {
+          "name": {
+            "regex": "^110-AIT-(?<Num>1)4\\.PV$"
+          },
+          "uom": {
+            "regex": "\"1\"\\s*:\\s*\"(?<Unit>[^\"]*)\""
+          }
+        }
+      }
+    },
+    "map": [
+      {
+        "name": "Num",
+        "data": "[catalog.Num]"
+      },
+      {
+        "name": "Tag",
+        "data": "[catalog.name]"
+      },
+      {
+        "name": "Descr",
+        "data": "[catalog.description]"
+      },
+      {
+        "name": "Unit",
+        "data": "[catalog.Unit]"
+      },
+      {
+        "name": "Fmt",
+        "data": "[catalog.format]"
+      }
+    ],
+    "properties": {
+      "urn:atlas:ontology:atlas-common:Description": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Descr]"
+        }
+      ],
+      "urn:atlas:ontology:atlas-common:UOM": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Unit]"
+        }
+      ],
+      "urn:atlas:ontology:atlas-common:Format": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Fmt]"
+        }
+      ],
+      "urn:atlas:ontology:atlas-common:Data": [
+        {
+          "type": "BoundStrategy",
+          "bindingPath": "historian-proxa/Proxa ZLD/[Tag]"
+        }
+      ]
+    }
+  },
+  {
+    "id": "containsTag-FW-FeedWaterState",
+    "name": "FW contains State tag",
+    "type": "urn:atlas:ontology:isa95-equipment:equipmentContainsTag",
+    "instanceId": "containsTag-FW-[Num]-FeedWaterState",
+    "sources": {
+      "catalog": {
+        "bindingPath": "historian-proxa/Proxa ZLD",
+        "transforms": {
+          "name": {
+            "regex": "^FW0(?<Num>1)\\.State$"
+          }
+        }
+      }
+    },
+    "map": [
+      {
+        "name": "Num",
+        "data": "[catalog.Num]"
+      }
+    ],
+    "source": "FW-[Num]",
+    "target": "FW-[Num]-FeedWaterState"
+  },
+  {
+    "id": "containsTag-FW-Flow",
+    "name": "FW contains Flow tag",
+    "type": "urn:atlas:ontology:isa95-equipment:equipmentContainsTag",
+    "instanceId": "containsTag-FW-[Num]-Flow",
+    "sources": {
+      "catalog": {
+        "bindingPath": "historian-proxa/Proxa ZLD",
+        "transforms": {
+          "name": {
+            "regex": "^110-FIT-(?<Num>1)1\\.PV$"
+          }
+        }
+      }
+    },
+    "map": [
+      {
+        "name": "Num",
+        "data": "[catalog.Num]"
+      }
+    ],
+    "source": "FW-[Num]",
+    "target": "FW-[Num]-Flow"
+  },
+  {
+    "id": "containsTag-FW-pH",
+    "name": "FW contains pH tag",
+    "type": "urn:atlas:ontology:isa95-equipment:equipmentContainsTag",
+    "instanceId": "containsTag-FW-[Num]-pH",
+    "sources": {
+      "catalog": {
+        "bindingPath": "historian-proxa/Proxa ZLD",
+        "transforms": {
+          "name": {
+            "regex": "^110-PHT-(?<Num>1)2\\.PV$"
+          }
+        }
+      }
+    },
+    "map": [
+      {
+        "name": "Num",
+        "data": "[catalog.Num]"
+      }
+    ],
+    "source": "FW-[Num]",
+    "target": "FW-[Num]-pH"
+  },
+  {
+    "id": "containsTag-FW-Conductivity",
+    "name": "FW contains Conductivity tag",
+    "type": "urn:atlas:ontology:isa95-equipment:equipmentContainsTag",
+    "instanceId": "containsTag-FW-[Num]-Conductivity",
+    "sources": {
+      "catalog": {
+        "bindingPath": "historian-proxa/Proxa ZLD",
+        "transforms": {
+          "name": {
+            "regex": "^110-CIT-(?<Num>1)3\\.PV$"
+          }
+        }
+      }
+    },
+    "map": [
+      {
+        "name": "Num",
+        "data": "[catalog.Num]"
+      }
+    ],
+    "source": "FW-[Num]",
+    "target": "FW-[Num]-Conductivity"
+  },
+  {
+    "id": "containsTag-FW-Sulfate",
+    "name": "FW contains Sulfate tag",
+    "type": "urn:atlas:ontology:isa95-equipment:equipmentContainsTag",
+    "instanceId": "containsTag-FW-[Num]-Sulfate",
+    "sources": {
+      "catalog": {
+        "bindingPath": "historian-proxa/Proxa ZLD",
+        "transforms": {
+          "name": {
+            "regex": "^110-AIT-(?<Num>1)4\\.PV$"
+          }
+        }
+      }
+    },
+    "map": [
+      {
+        "name": "Num",
+        "data": "[catalog.Num]"
+      }
+    ],
+    "source": "FW-[Num]",
+    "target": "FW-[Num]-Sulfate"
+  },
+  {
+    "id": "tags-PW-ProductWaterState",
+    "name": "PW State tags",
+    "type": "urn:atlas:ontology:atlas-common:IntegerTag",
+    "instanceId": "PW-[Num]-ProductWaterState",
+    "label": "[Descr]",
+    "sources": {
+      "catalog": {
+        "bindingPath": "historian-proxa/Proxa ZLD",
+        "transforms": {
+          "name": {
+            "regex": "^PW0(?<Num>1)\\.State$"
+          }
+        }
+      }
+    },
+    "map": [
+      {
+        "name": "Num",
+        "data": "[catalog.Num]"
+      },
+      {
+        "name": "Tag",
+        "data": "[catalog.name]"
+      },
+      {
+        "name": "Descr",
+        "data": "[catalog.description]"
+      },
+      {
+        "name": "Fmt",
+        "data": "[catalog.format]"
+      }
+    ],
+    "properties": {
+      "urn:atlas:ontology:atlas-common:Description": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Descr]"
+        }
+      ],
+      "urn:atlas:ontology:atlas-common:Format": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Fmt]"
+        }
+      ],
+      "urn:atlas:ontology:atlas-common:Data": [
+        {
+          "type": "BoundStrategy",
+          "bindingPath": "historian-proxa/Proxa ZLD/[Tag]"
+        }
+      ]
+    }
+  },
+  {
+    "id": "tags-PW-Flow",
+    "name": "PW Flow tags",
+    "type": "urn:atlas:ontology:atlas-common:AnalogTag",
+    "instanceId": "PW-[Num]-Flow",
+    "label": "[Descr]",
+    "sources": {
+      "catalog": {
+        "bindingPath": "historian-proxa/Proxa ZLD",
+        "transforms": {
+          "name": {
+            "regex": "^410-FIT-(?<Num>1)1\\.PV$"
+          },
+          "uom": {
+            "regex": "\"1\"\\s*:\\s*\"(?<Unit>[^\"]*)\""
+          }
+        }
+      }
+    },
+    "map": [
+      {
+        "name": "Num",
+        "data": "[catalog.Num]"
+      },
+      {
+        "name": "Tag",
+        "data": "[catalog.name]"
+      },
+      {
+        "name": "Descr",
+        "data": "[catalog.description]"
+      },
+      {
+        "name": "Unit",
+        "data": "[catalog.Unit]"
+      },
+      {
+        "name": "Fmt",
+        "data": "[catalog.format]"
+      }
+    ],
+    "properties": {
+      "urn:atlas:ontology:atlas-common:Description": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Descr]"
+        }
+      ],
+      "urn:atlas:ontology:atlas-common:UOM": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Unit]"
+        }
+      ],
+      "urn:atlas:ontology:atlas-common:Format": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Fmt]"
+        }
+      ],
+      "urn:atlas:ontology:atlas-common:Data": [
+        {
+          "type": "BoundStrategy",
+          "bindingPath": "historian-proxa/Proxa ZLD/[Tag]"
+        }
+      ]
+    }
+  },
+  {
+    "id": "tags-PW-Conductivity",
+    "name": "PW Conductivity tags",
+    "type": "urn:atlas:ontology:atlas-common:AnalogTag",
+    "instanceId": "PW-[Num]-Conductivity",
+    "label": "[Descr]",
+    "sources": {
+      "catalog": {
+        "bindingPath": "historian-proxa/Proxa ZLD",
+        "transforms": {
+          "name": {
+            "regex": "^410-CIT-(?<Num>1)2\\.PV$"
+          },
+          "uom": {
+            "regex": "\"1\"\\s*:\\s*\"(?<Unit>[^\"]*)\""
+          }
+        }
+      }
+    },
+    "map": [
+      {
+        "name": "Num",
+        "data": "[catalog.Num]"
+      },
+      {
+        "name": "Tag",
+        "data": "[catalog.name]"
+      },
+      {
+        "name": "Descr",
+        "data": "[catalog.description]"
+      },
+      {
+        "name": "Unit",
+        "data": "[catalog.Unit]"
+      },
+      {
+        "name": "Fmt",
+        "data": "[catalog.format]"
+      }
+    ],
+    "properties": {
+      "urn:atlas:ontology:atlas-common:Description": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Descr]"
+        }
+      ],
+      "urn:atlas:ontology:atlas-common:UOM": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Unit]"
+        }
+      ],
+      "urn:atlas:ontology:atlas-common:Format": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Fmt]"
+        }
+      ],
+      "urn:atlas:ontology:atlas-common:Data": [
+        {
+          "type": "BoundStrategy",
+          "bindingPath": "historian-proxa/Proxa ZLD/[Tag]"
+        }
+      ]
+    }
+  },
+  {
+    "id": "tags-PW-pH",
+    "name": "PW pH tags",
+    "type": "urn:atlas:ontology:atlas-common:AnalogTag",
+    "instanceId": "PW-[Num]-pH",
+    "label": "[Descr]",
+    "sources": {
+      "catalog": {
+        "bindingPath": "historian-proxa/Proxa ZLD",
+        "transforms": {
+          "name": {
+            "regex": "^410-PHT-(?<Num>1)3\\.PV$"
+          },
+          "uom": {
+            "regex": "\"1\"\\s*:\\s*\"(?<Unit>[^\"]*)\""
+          }
+        }
+      }
+    },
+    "map": [
+      {
+        "name": "Num",
+        "data": "[catalog.Num]"
+      },
+      {
+        "name": "Tag",
+        "data": "[catalog.name]"
+      },
+      {
+        "name": "Descr",
+        "data": "[catalog.description]"
+      },
+      {
+        "name": "Unit",
+        "data": "[catalog.Unit]"
+      },
+      {
+        "name": "Fmt",
+        "data": "[catalog.format]"
+      }
+    ],
+    "properties": {
+      "urn:atlas:ontology:atlas-common:Description": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Descr]"
+        }
+      ],
+      "urn:atlas:ontology:atlas-common:UOM": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Unit]"
+        }
+      ],
+      "urn:atlas:ontology:atlas-common:Format": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Fmt]"
+        }
+      ],
+      "urn:atlas:ontology:atlas-common:Data": [
+        {
+          "type": "BoundStrategy",
+          "bindingPath": "historian-proxa/Proxa ZLD/[Tag]"
+        }
+      ]
+    }
+  },
+  {
+    "id": "tags-PW-Turbidity",
+    "name": "PW Turbidity tags",
+    "type": "urn:atlas:ontology:atlas-common:AnalogTag",
+    "instanceId": "PW-[Num]-Turbidity",
+    "label": "[Descr]",
+    "sources": {
+      "catalog": {
+        "bindingPath": "historian-proxa/Proxa ZLD",
+        "transforms": {
+          "name": {
+            "regex": "^410-AIT-(?<Num>1)4\\.PV$"
+          },
+          "uom": {
+            "regex": "\"1\"\\s*:\\s*\"(?<Unit>[^\"]*)\""
+          }
+        }
+      }
+    },
+    "map": [
+      {
+        "name": "Num",
+        "data": "[catalog.Num]"
+      },
+      {
+        "name": "Tag",
+        "data": "[catalog.name]"
+      },
+      {
+        "name": "Descr",
+        "data": "[catalog.description]"
+      },
+      {
+        "name": "Unit",
+        "data": "[catalog.Unit]"
+      },
+      {
+        "name": "Fmt",
+        "data": "[catalog.format]"
+      }
+    ],
+    "properties": {
+      "urn:atlas:ontology:atlas-common:Description": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Descr]"
+        }
+      ],
+      "urn:atlas:ontology:atlas-common:UOM": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Unit]"
+        }
+      ],
+      "urn:atlas:ontology:atlas-common:Format": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Fmt]"
+        }
+      ],
+      "urn:atlas:ontology:atlas-common:Data": [
+        {
+          "type": "BoundStrategy",
+          "bindingPath": "historian-proxa/Proxa ZLD/[Tag]"
+        }
+      ]
+    }
+  },
+  {
+    "id": "tags-PW-VolumeTotal",
+    "name": "PW VolumeTotal tags",
+    "type": "urn:atlas:ontology:atlas-common:AnalogTag",
+    "instanceId": "PW-[Num]-VolumeTotal",
+    "label": "[Descr]",
+    "sources": {
+      "catalog": {
+        "bindingPath": "historian-proxa/Proxa ZLD",
+        "transforms": {
+          "name": {
+            "regex": "^410-FQ-(?<Num>1)5\\.PV$"
+          },
+          "uom": {
+            "regex": "\"1\"\\s*:\\s*\"(?<Unit>[^\"]*)\""
+          }
+        }
+      }
+    },
+    "map": [
+      {
+        "name": "Num",
+        "data": "[catalog.Num]"
+      },
+      {
+        "name": "Tag",
+        "data": "[catalog.name]"
+      },
+      {
+        "name": "Descr",
+        "data": "[catalog.description]"
+      },
+      {
+        "name": "Unit",
+        "data": "[catalog.Unit]"
+      },
+      {
+        "name": "Fmt",
+        "data": "[catalog.format]"
+      }
+    ],
+    "properties": {
+      "urn:atlas:ontology:atlas-common:Description": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Descr]"
+        }
+      ],
+      "urn:atlas:ontology:atlas-common:UOM": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Unit]"
+        }
+      ],
+      "urn:atlas:ontology:atlas-common:Format": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Fmt]"
+        }
+      ],
+      "urn:atlas:ontology:atlas-common:Data": [
+        {
+          "type": "BoundStrategy",
+          "bindingPath": "historian-proxa/Proxa ZLD/[Tag]"
+        }
+      ]
+    }
+  },
+  {
+    "id": "containsTag-PW-ProductWaterState",
+    "name": "PW contains State tag",
+    "type": "urn:atlas:ontology:isa95-equipment:equipmentContainsTag",
+    "instanceId": "containsTag-PW-[Num]-ProductWaterState",
+    "sources": {
+      "catalog": {
+        "bindingPath": "historian-proxa/Proxa ZLD",
+        "transforms": {
+          "name": {
+            "regex": "^PW0(?<Num>1)\\.State$"
+          }
+        }
+      }
+    },
+    "map": [
+      {
+        "name": "Num",
+        "data": "[catalog.Num]"
+      }
+    ],
+    "source": "PW-[Num]",
+    "target": "PW-[Num]-ProductWaterState"
+  },
+  {
+    "id": "containsTag-PW-Flow",
+    "name": "PW contains Flow tag",
+    "type": "urn:atlas:ontology:isa95-equipment:equipmentContainsTag",
+    "instanceId": "containsTag-PW-[Num]-Flow",
+    "sources": {
+      "catalog": {
+        "bindingPath": "historian-proxa/Proxa ZLD",
+        "transforms": {
+          "name": {
+            "regex": "^410-FIT-(?<Num>1)1\\.PV$"
+          }
+        }
+      }
+    },
+    "map": [
+      {
+        "name": "Num",
+        "data": "[catalog.Num]"
+      }
+    ],
+    "source": "PW-[Num]",
+    "target": "PW-[Num]-Flow"
+  },
+  {
+    "id": "containsTag-PW-Conductivity",
+    "name": "PW contains Conductivity tag",
+    "type": "urn:atlas:ontology:isa95-equipment:equipmentContainsTag",
+    "instanceId": "containsTag-PW-[Num]-Conductivity",
+    "sources": {
+      "catalog": {
+        "bindingPath": "historian-proxa/Proxa ZLD",
+        "transforms": {
+          "name": {
+            "regex": "^410-CIT-(?<Num>1)2\\.PV$"
+          }
+        }
+      }
+    },
+    "map": [
+      {
+        "name": "Num",
+        "data": "[catalog.Num]"
+      }
+    ],
+    "source": "PW-[Num]",
+    "target": "PW-[Num]-Conductivity"
+  },
+  {
+    "id": "containsTag-PW-pH",
+    "name": "PW contains pH tag",
+    "type": "urn:atlas:ontology:isa95-equipment:equipmentContainsTag",
+    "instanceId": "containsTag-PW-[Num]-pH",
+    "sources": {
+      "catalog": {
+        "bindingPath": "historian-proxa/Proxa ZLD",
+        "transforms": {
+          "name": {
+            "regex": "^410-PHT-(?<Num>1)3\\.PV$"
+          }
+        }
+      }
+    },
+    "map": [
+      {
+        "name": "Num",
+        "data": "[catalog.Num]"
+      }
+    ],
+    "source": "PW-[Num]",
+    "target": "PW-[Num]-pH"
+  },
+  {
+    "id": "containsTag-PW-Turbidity",
+    "name": "PW contains Turbidity tag",
+    "type": "urn:atlas:ontology:isa95-equipment:equipmentContainsTag",
+    "instanceId": "containsTag-PW-[Num]-Turbidity",
+    "sources": {
+      "catalog": {
+        "bindingPath": "historian-proxa/Proxa ZLD",
+        "transforms": {
+          "name": {
+            "regex": "^410-AIT-(?<Num>1)4\\.PV$"
+          }
+        }
+      }
+    },
+    "map": [
+      {
+        "name": "Num",
+        "data": "[catalog.Num]"
+      }
+    ],
+    "source": "PW-[Num]",
+    "target": "PW-[Num]-Turbidity"
+  },
+  {
+    "id": "containsTag-PW-VolumeTotal",
+    "name": "PW contains VolumeTotal tag",
+    "type": "urn:atlas:ontology:isa95-equipment:equipmentContainsTag",
+    "instanceId": "containsTag-PW-[Num]-VolumeTotal",
+    "sources": {
+      "catalog": {
+        "bindingPath": "historian-proxa/Proxa ZLD",
+        "transforms": {
+          "name": {
+            "regex": "^410-FQ-(?<Num>1)5\\.PV$"
+          }
+        }
+      }
+    },
+    "map": [
+      {
+        "name": "Num",
+        "data": "[catalog.Num]"
+      }
+    ],
+    "source": "PW-[Num]",
+    "target": "PW-[Num]-VolumeTotal"
+  },
+  {
+    "id": "tags-PS-Conductivity",
+    "name": "PS Conductivity tags",
+    "type": "urn:atlas:ontology:atlas-common:AnalogTag",
+    "instanceId": "PS-[Num]-Conductivity",
+    "label": "[Descr]",
+    "sources": {
+      "catalog": {
+        "bindingPath": "historian-proxa/Proxa ZLD",
+        "transforms": {
+          "name": {
+            "regex": "^210-CIT-(?<Num>1|2|3)5\\.PV$"
+          },
+          "uom": {
+            "regex": "\"1\"\\s*:\\s*\"(?<Unit>[^\"]*)\""
+          }
+        }
+      }
+    },
+    "map": [
+      {
+        "name": "Num",
+        "data": "[catalog.Num]"
+      },
+      {
+        "name": "Tag",
+        "data": "[catalog.name]"
+      },
+      {
+        "name": "Descr",
+        "data": "[catalog.description]"
+      },
+      {
+        "name": "Unit",
+        "data": "[catalog.Unit]"
+      },
+      {
+        "name": "Fmt",
+        "data": "[catalog.format]"
+      }
+    ],
+    "properties": {
+      "urn:atlas:ontology:atlas-common:Description": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Descr]"
+        }
+      ],
+      "urn:atlas:ontology:atlas-common:UOM": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Unit]"
+        }
+      ],
+      "urn:atlas:ontology:atlas-common:Format": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Fmt]"
+        }
+      ],
+      "urn:atlas:ontology:atlas-common:Data": [
+        {
+          "type": "BoundStrategy",
+          "bindingPath": "historian-proxa/Proxa ZLD/[Tag]"
+        }
+      ]
+    }
+  },
+  {
+    "id": "tags-PS-Flow",
+    "name": "PS Flow tags",
+    "type": "urn:atlas:ontology:atlas-common:AnalogTag",
+    "instanceId": "PS-[Num]-Flow",
+    "label": "[Descr]",
+    "sources": {
+      "catalog": {
+        "bindingPath": "historian-proxa/Proxa ZLD",
+        "transforms": {
+          "name": {
+            "regex": "^210-FIT-(?<Num>1|2|3)2\\.PV$"
+          },
+          "uom": {
+            "regex": "\"1\"\\s*:\\s*\"(?<Unit>[^\"]*)\""
+          }
+        }
+      }
+    },
+    "map": [
+      {
+        "name": "Num",
+        "data": "[catalog.Num]"
+      },
+      {
+        "name": "Tag",
+        "data": "[catalog.name]"
+      },
+      {
+        "name": "Descr",
+        "data": "[catalog.description]"
+      },
+      {
+        "name": "Unit",
+        "data": "[catalog.Unit]"
+      },
+      {
+        "name": "Fmt",
+        "data": "[catalog.format]"
+      }
+    ],
+    "properties": {
+      "urn:atlas:ontology:atlas-common:Description": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Descr]"
+        }
+      ],
+      "urn:atlas:ontology:atlas-common:UOM": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Unit]"
+        }
+      ],
+      "urn:atlas:ontology:atlas-common:Format": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Fmt]"
+        }
+      ],
+      "urn:atlas:ontology:atlas-common:Data": [
+        {
+          "type": "BoundStrategy",
+          "bindingPath": "historian-proxa/Proxa ZLD/[Tag]"
+        }
+      ]
+    }
+  },
+  {
+    "id": "containsTag-PS-Conductivity",
+    "name": "PS contains Conductivity tag",
+    "type": "urn:atlas:ontology:isa95-equipment:equipmentContainsTag",
+    "instanceId": "containsTag-PS-[Num]-Conductivity",
+    "sources": {
+      "catalog": {
+        "bindingPath": "historian-proxa/Proxa ZLD",
+        "transforms": {
+          "name": {
+            "regex": "^210-CIT-(?<Num>1|2|3)5\\.PV$"
+          }
+        }
+      }
+    },
+    "map": [
+      {
+        "name": "Num",
+        "data": "[catalog.Num]"
+      }
+    ],
+    "source": "PS-[Num]",
+    "target": "PS-[Num]-Conductivity"
+  },
+  {
+    "id": "containsTag-PS-Flow",
+    "name": "PS contains Flow tag",
+    "type": "urn:atlas:ontology:isa95-equipment:equipmentContainsTag",
+    "instanceId": "containsTag-PS-[Num]-Flow",
+    "sources": {
+      "catalog": {
+        "bindingPath": "historian-proxa/Proxa ZLD",
+        "transforms": {
+          "name": {
+            "regex": "^210-FIT-(?<Num>1|2|3)2\\.PV$"
+          }
+        }
+      }
+    },
+    "map": [
+      {
+        "name": "Num",
+        "data": "[catalog.Num]"
+      }
+    ],
+    "source": "PS-[Num]",
+    "target": "PS-[Num]-Flow"
+  }
+]

@@ -1,0 +1,65 @@
+[
+  {
+    "id": "PX-Site",
+    "name": "Proxa ZLD Demo Plant",
+    "type": "urn:atlas:ontology:isa95-equipment:Site",
+    "instanceId": "PX-Site",
+    "label": "Proxa ZLD Demo Plant",
+    "properties": {
+      "urn:atlas:ontology:atlas-common:Description": [
+        {
+          "type": "StaticStrategy",
+          "value": "Proxa ZLD Demo Plant"
+        }
+      ]
+    }
+  },
+  {
+    "id": "PX-Area-Monitoring",
+    "name": "Compliance Monitoring",
+    "type": "urn:atlas:ontology:isa95-equipment:Area",
+    "instanceId": "PX-Area-Monitoring",
+    "label": "Compliance Monitoring",
+    "properties": {
+      "urn:atlas:ontology:atlas-common:Description": [
+        {
+          "type": "StaticStrategy",
+          "value": "Compliance Monitoring"
+        }
+      ]
+    }
+  },
+  {
+    "id": "contains-PX-Site-PX-Area-Monitoring",
+    "name": "contains (PX-Site -> PX-Area-Monitoring)",
+    "type": "urn:atlas:ontology:isa95-equipment:siteContains",
+    "instanceId": "contains-PX-Site-PX-Area-Monitoring",
+    "source": "PX-Site",
+    "target": "PX-Area-Monitoring",
+    "label": "Contains Compliance Monitoring"
+  },
+  {
+    "id": "PX-PU-Monitoring",
+    "name": "Online Quality Monitoring",
+    "type": "urn:atlas:ontology:isa95-equipment:ProductionUnit",
+    "instanceId": "PX-PU-Monitoring",
+    "label": "Online Quality Monitoring",
+    "properties": {
+      "urn:atlas:ontology:atlas-common:Description": [
+        {
+          "type": "StaticStrategy",
+          "value": "Online Quality Monitoring"
+        }
+      ]
+    }
+  },
+  {
+    "id": "contains-PX-Area-Monitoring-PX-PU-Monitoring",
+    "name": "contains (PX-Area-Monitoring -> PX-PU-Monitoring)",
+    "type": "urn:atlas:ontology:isa95-equipment:areaContains",
+    "instanceId": "contains-PX-Area-Monitoring-PX-PU-Monitoring",
+    "source": "PX-Area-Monitoring",
+    "target": "PX-PU-Monitoring",
+    "label": "Contains Online Quality Monitoring"
+  }
+]

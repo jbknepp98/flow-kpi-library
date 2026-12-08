@@ -1,0 +1,444 @@
+{
+  "@context": [
+    "atlas-core.jsonld",
+    "atlas-common.jsonld",
+    "isa95-equipment.jsonld",
+    {
+      "proxa-asset-types": "urn:atlas:ontology:proxa-asset-types:"
+    }
+  ],
+  "@graph": [
+    {
+      "@id": "urn:atlas:ontology:proxa-asset-types",
+      "@type": "owl:Ontology",
+      "rdfs:label": "Proxa Asset Types",
+      "rdfs:comment": "Maintenance and reliability types for the Proxa ZLD demo plant: high pressure pumps, RO membrane racks and vapour compressors."
+    },
+    {
+      "@id": "proxa-asset-types:ROTrainStateEnum",
+      "@type": "owl:Class",
+      "rdfs:label": "RO Train State",
+      "rdfs:comment": "Operating state of a ro train, as the integer code its State tag carries.",
+      "rdfs:subClassOf": [
+        {
+          "@id": "atlas:NodeBase"
+        },
+        {
+          "@id": "atlas:EnumerationType"
+        }
+      ],
+      "enumKeyType": "xsd:long",
+      "enumMembers": [
+        {
+          "rdfs:label": "Offline",
+          "enumKey": {
+            "@type": "xsd:long",
+            "@value": "0"
+          },
+          "enumName": "Offline"
+        },
+        {
+          "rdfs:label": "Flush and startup",
+          "enumKey": {
+            "@type": "xsd:long",
+            "@value": "10"
+          },
+          "enumName": "FlushAndStartup"
+        },
+        {
+          "rdfs:label": "Production",
+          "enumKey": {
+            "@type": "xsd:long",
+            "@value": "20"
+          },
+          "enumName": "Production"
+        },
+        {
+          "rdfs:label": "High differential pressure",
+          "enumKey": {
+            "@type": "xsd:long",
+            "@value": "25"
+          },
+          "enumName": "HighDifferentialPressure"
+        },
+        {
+          "rdfs:label": "Clean-in-place",
+          "enumKey": {
+            "@type": "xsd:long",
+            "@value": "30"
+          },
+          "enumName": "CleanInPlace"
+        }
+      ]
+    },
+    {
+      "@id": "proxa-asset-types:ROTrainState",
+      "@type": "owl:ObjectProperty",
+      "rdfs:label": "RO Train State",
+      "rdfs:comment": "State of the RO train the asset belongs to; Value is a ROTrainStateEnum code. Tells maintenance whether a reading is under load.",
+      "rdfs:range": {
+        "@type": "owl:Class",
+        "owl:intersectionOf": {
+          "@list": [
+            {
+              "@id": "atlas-common:TVQ"
+            },
+            {
+              "@type": "owl:Restriction",
+              "owl:onProperty": {
+                "@id": "atlas-common:Value"
+              },
+              "owl:allValuesFrom": {
+                "@id": "xsd:long"
+              },
+              "enumType": "proxa-asset-types:ROTrainStateEnum"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "@id": "proxa-asset-types:Vibration",
+      "@type": "owl:ObjectProperty",
+      "rdfs:label": "Vibration",
+      "rdfs:comment": "Overall velocity vibration (mm/s RMS).",
+      "rdfs:range": {
+        "@type": "owl:Class",
+        "owl:intersectionOf": {
+          "@list": [
+            {
+              "@id": "atlas-common:TVQ"
+            },
+            {
+              "@type": "owl:Restriction",
+              "owl:onProperty": {
+                "@id": "atlas-common:Value"
+              },
+              "owl:allValuesFrom": {
+                "@id": "xsd:double"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "@id": "proxa-asset-types:BearingTemperature",
+      "@type": "owl:ObjectProperty",
+      "rdfs:label": "Bearing Temperature",
+      "rdfs:comment": "Drive end bearing temperature (degrees C).",
+      "rdfs:range": {
+        "@type": "owl:Class",
+        "owl:intersectionOf": {
+          "@list": [
+            {
+              "@id": "atlas-common:TVQ"
+            },
+            {
+              "@type": "owl:Restriction",
+              "owl:onProperty": {
+                "@id": "atlas-common:Value"
+              },
+              "owl:allValuesFrom": {
+                "@id": "xsd:double"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "@id": "proxa-asset-types:MotorPower",
+      "@type": "owl:ObjectProperty",
+      "rdfs:label": "Motor Power",
+      "rdfs:comment": "Motor electrical power (kW).",
+      "rdfs:range": {
+        "@type": "owl:Class",
+        "owl:intersectionOf": {
+          "@list": [
+            {
+              "@id": "atlas-common:TVQ"
+            },
+            {
+              "@type": "owl:Restriction",
+              "owl:onProperty": {
+                "@id": "atlas-common:Value"
+              },
+              "owl:allValuesFrom": {
+                "@id": "xsd:double"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "@id": "proxa-asset-types:DischargePressure",
+      "@type": "owl:ObjectProperty",
+      "rdfs:label": "Discharge Pressure",
+      "rdfs:comment": "Pump discharge pressure (bar).",
+      "rdfs:range": {
+        "@type": "owl:Class",
+        "owl:intersectionOf": {
+          "@list": [
+            {
+              "@id": "atlas-common:TVQ"
+            },
+            {
+              "@type": "owl:Restriction",
+              "owl:onProperty": {
+                "@id": "atlas-common:Value"
+              },
+              "owl:allValuesFrom": {
+                "@id": "xsd:double"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "@id": "proxa-asset-types:DifferentialPressure",
+      "@type": "owl:ObjectProperty",
+      "rdfs:label": "Differential Pressure",
+      "rdfs:comment": "Pressure drop across the membrane rack (bar). The CIP trigger.",
+      "rdfs:range": {
+        "@type": "owl:Class",
+        "owl:intersectionOf": {
+          "@list": [
+            {
+              "@id": "atlas-common:TVQ"
+            },
+            {
+              "@type": "owl:Restriction",
+              "owl:onProperty": {
+                "@id": "atlas-common:Value"
+              },
+              "owl:allValuesFrom": {
+                "@id": "xsd:double"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "@id": "proxa-asset-types:PermeateFlow",
+      "@type": "owl:ObjectProperty",
+      "rdfs:label": "Permeate Flow",
+      "rdfs:comment": "Permeate flow from the rack (m3/h). Falling flow at rising DP is fouling.",
+      "rdfs:range": {
+        "@type": "owl:Class",
+        "owl:intersectionOf": {
+          "@list": [
+            {
+              "@id": "atlas-common:TVQ"
+            },
+            {
+              "@type": "owl:Restriction",
+              "owl:onProperty": {
+                "@id": "atlas-common:Value"
+              },
+              "owl:allValuesFrom": {
+                "@id": "xsd:double"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "@id": "proxa-asset-types:HighPressurePump",
+      "@type": "owl:Class",
+      "rdfs:label": "High Pressure Pump",
+      "rdfs:comment": "Multistage centrifugal pump feeding an RO train. The largest single energy consumer per cubic metre of permeate. Its historian signals are Tag entities it contains via isa95-equipment:equipmentContainsTag; each signal property references the matching tag's Data.",
+      "rdfs:subClassOf": [
+        {
+          "@id": "isa95-equipment:Unit"
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {
+            "@id": "proxa-asset-types:ROTrainState"
+          },
+          "owl:minCardinality": {
+            "@type": "xsd:nonNegativeInteger",
+            "@value": "0"
+          }
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {
+            "@id": "proxa-asset-types:Vibration"
+          },
+          "owl:minCardinality": {
+            "@type": "xsd:nonNegativeInteger",
+            "@value": "0"
+          }
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {
+            "@id": "proxa-asset-types:BearingTemperature"
+          },
+          "owl:minCardinality": {
+            "@type": "xsd:nonNegativeInteger",
+            "@value": "0"
+          }
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {
+            "@id": "proxa-asset-types:MotorPower"
+          },
+          "owl:minCardinality": {
+            "@type": "xsd:nonNegativeInteger",
+            "@value": "0"
+          }
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {
+            "@id": "proxa-asset-types:DischargePressure"
+          },
+          "owl:minCardinality": {
+            "@type": "xsd:nonNegativeInteger",
+            "@value": "0"
+          }
+        }
+      ]
+    },
+    {
+      "@id": "proxa-asset-types:MembraneRack",
+      "@type": "owl:Class",
+      "rdfs:label": "RO Membrane Rack",
+      "rdfs:comment": "The pressure vessels and membrane elements of one RO train. A consumable asset: fouling, cleaning and replacement. Its historian signals are Tag entities it contains via isa95-equipment:equipmentContainsTag; each signal property references the matching tag's Data.",
+      "rdfs:subClassOf": [
+        {
+          "@id": "isa95-equipment:Unit"
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {
+            "@id": "proxa-asset-types:ROTrainState"
+          },
+          "owl:minCardinality": {
+            "@type": "xsd:nonNegativeInteger",
+            "@value": "0"
+          }
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {
+            "@id": "proxa-asset-types:DifferentialPressure"
+          },
+          "owl:minCardinality": {
+            "@type": "xsd:nonNegativeInteger",
+            "@value": "0"
+          }
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {
+            "@id": "proxa-asset-types:PermeateFlow"
+          },
+          "owl:minCardinality": {
+            "@type": "xsd:nonNegativeInteger",
+            "@value": "0"
+          }
+        }
+      ]
+    },
+    {
+      "@id": "proxa-asset-types:VapourCompressor",
+      "@type": "owl:Class",
+      "rdfs:label": "Vapour Compressor",
+      "rdfs:comment": "Mechanical vapour recompression fan on the brine concentrator or crystallizer. Its historian signals are Tag entities it contains via isa95-equipment:equipmentContainsTag; each signal property references the matching tag's Data.",
+      "rdfs:subClassOf": [
+        {
+          "@id": "isa95-equipment:Unit"
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {
+            "@id": "proxa-asset-types:Vibration"
+          },
+          "owl:minCardinality": {
+            "@type": "xsd:nonNegativeInteger",
+            "@value": "0"
+          }
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {
+            "@id": "proxa-asset-types:MotorPower"
+          },
+          "owl:minCardinality": {
+            "@type": "xsd:nonNegativeInteger",
+            "@value": "0"
+          }
+        }
+      ]
+    },
+    {
+      "@id": "proxa-asset-types:FeedNode",
+      "@type": "owl:Class",
+      "rdfs:label": "Feed Node",
+      "rdfs:comment": "A piece of supply infrastructure outside the modeled units (dam, tank, store, bagging line). Participates in the feeds topology.",
+      "rdfs:subClassOf": {
+        "@id": "atlas:NodeBase"
+      }
+    },
+    {
+      "@id": "proxa-asset-types:feeds",
+      "@type": "owl:Class",
+      "rdfs:label": "Feeds",
+      "rdfs:comment": "Directed supply edge: Source feeds Target. Here: a high pressure pump feeds the membrane rack it pressurises.",
+      "rdfs:subClassOf": [
+        {
+          "@id": "atlas-common:feeds"
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {
+            "@id": "atlas:Source"
+          },
+          "owl:allValuesFrom": {
+            "@id": "atlas:NodeBase"
+          }
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {
+            "@id": "atlas:Target"
+          },
+          "owl:allValuesFrom": {
+            "@id": "atlas:NodeBase"
+          }
+        }
+      ],
+      "inverseName": "fedBy",
+      "inverseProperty": "proxa-asset-types:fedBy",
+      "traversalProperty": "proxa-asset-types:feeds/traversal"
+    },
+    {
+      "@id": "proxa-asset-types:fedBy",
+      "@type": "owl:ObjectProperty",
+      "rdfs:label": "fedBy",
+      "owl:inverseOf": {
+        "@id": "proxa-asset-types:feeds/traversal"
+      }
+    },
+    {
+      "@id": "proxa-asset-types:feeds/traversal",
+      "@type": "owl:ObjectProperty",
+      "rdfs:label": "Feeds",
+      "rdfs:domain": {
+        "@id": "atlas:NodeBase"
+      },
+      "rdfs:range": {
+        "@id": "atlas:NodeBase"
+      }
+    }
+  ]
+}

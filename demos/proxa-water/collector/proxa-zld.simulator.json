@@ -1,0 +1,1070 @@
+{
+  "Backfill": 7,
+  "Sequences": {
+    "FeedWater": {
+      "map": [
+        {
+          "name": "Area Code",
+          "data": "110"
+        },
+        {
+          "name": "Equipment",
+          "data": "Feed Water Monitor"
+        },
+        {
+          "name": "Equipment Number",
+          "data": "1"
+        }
+      ],
+      "steps": [
+        {
+          "value": "10",
+          "duration": "random(180, 420)"
+        },
+        {
+          "value": "20",
+          "duration": "random(30, 90)"
+        },
+        {
+          "value": "10",
+          "duration": "random(180, 420)"
+        },
+        {
+          "value": "30",
+          "duration": "random(15, 45)"
+        }
+      ],
+      "tags": [
+        {
+          "name": "[Equipment Number, FW00].[Measure]",
+          "description": "[Equipment] [Equipment Number] [Measure]",
+          "uom": {
+            "10": "Normal",
+            "20": "High salinity event",
+            "30": "Low dam level"
+          },
+          "fields": {
+            "Measure": "State"
+          },
+          "type": "System.Int32",
+          "format": "0",
+          "values": [
+            "step"
+          ]
+        },
+        {
+          "name": "[Area Code, 000]-[Instrument Code]-[Equipment Number][Loop].PV",
+          "description": "[Equipment] [Equipment Number] [Measure]",
+          "uom": {
+            "1": "m³/h"
+          },
+          "fields": {
+            "Measure": "Flow",
+            "Instrument Code": "FIT",
+            "Loop": "1"
+          },
+          "type": "System.Double",
+          "format": "0.0",
+          "values": [
+            "flat(5.0, 460.0, 12.0)",
+            "flat(5.0, 455.0, 12.0)",
+            "flat(5.0, 460.0, 12.0)",
+            "ramp(5.0, 240.0, 10.0)"
+          ]
+        },
+        {
+          "name": "[Area Code, 000]-[Instrument Code]-[Equipment Number][Loop].PV",
+          "description": "[Equipment] [Equipment Number] [Measure]",
+          "uom": {
+            "1": "pH"
+          },
+          "fields": {
+            "Measure": "pH",
+            "Instrument Code": "PHT",
+            "Loop": "2"
+          },
+          "type": "System.Double",
+          "format": "0.00",
+          "values": [
+            "flat(10.0, 5.9, 0.1)",
+            "ramp(10.0, 4.6, 0.1)",
+            "flat(10.0, 5.9, 0.1)",
+            "flat(10.0, 6.1, 0.1)"
+          ]
+        },
+        {
+          "name": "[Area Code, 000]-[Instrument Code]-[Equipment Number][Loop].PV",
+          "description": "[Equipment] [Equipment Number] [Measure]",
+          "uom": {
+            "1": "µS/cm"
+          },
+          "fields": {
+            "Measure": "Conductivity",
+            "Instrument Code": "CIT",
+            "Loop": "3"
+          },
+          "type": "System.Double",
+          "format": "0",
+          "values": [
+            "flat(10.0, 6400.0, 150.0)",
+            "ramp(10.0, 9800.0, 200.0)",
+            "flat(10.0, 6400.0, 150.0)",
+            "flat(10.0, 7100.0, 150.0)"
+          ]
+        },
+        {
+          "name": "[Area Code, 000]-[Instrument Code]-[Equipment Number][Loop].PV",
+          "description": "[Equipment] [Equipment Number] [Measure]",
+          "uom": {
+            "1": "mg/L"
+          },
+          "fields": {
+            "Measure": "Sulfate",
+            "Instrument Code": "AIT",
+            "Loop": "4"
+          },
+          "type": "System.Double",
+          "format": "0",
+          "values": [
+            "flat(30.0, 2800.0, 60.0)",
+            "ramp(30.0, 4300.0, 80.0)",
+            "flat(30.0, 2800.0, 60.0)",
+            "flat(30.0, 3000.0, 60.0)"
+          ]
+        }
+      ]
+    },
+    "UFSkids": {
+      "map": [
+        {
+          "name": "Area Code",
+          "data": "120"
+        },
+        {
+          "name": "Equipment",
+          "data": "UF Skid"
+        },
+        {
+          "name": "Equipment Number",
+          "data": "1-2"
+        }
+      ],
+      "steps": [
+        {
+          "value": "0",
+          "duration": "random(10, 40)"
+        },
+        {
+          "value": "20",
+          "duration": "random(25, 40)"
+        },
+        {
+          "value": "30",
+          "duration": "random(1, 2)"
+        },
+        {
+          "value": "20",
+          "duration": "random(25, 40)"
+        },
+        {
+          "value": "30",
+          "duration": "random(1, 2)"
+        },
+        {
+          "value": "20",
+          "duration": "random(25, 40)"
+        },
+        {
+          "value": "30",
+          "duration": "random(1, 2)"
+        },
+        {
+          "value": "20",
+          "duration": "random(25, 40)"
+        },
+        {
+          "value": "40",
+          "duration": "random(10, 20)"
+        }
+      ],
+      "tags": [
+        {
+          "name": "[Equipment Number, UF00].[Measure]",
+          "description": "[Equipment] [Equipment Number] [Measure]",
+          "uom": {
+            "0": "Standby",
+            "20": "Filtration",
+            "30": "Backwash",
+            "40": "Chemically enhanced backwash"
+          },
+          "fields": {
+            "Measure": "State"
+          },
+          "type": "System.Int32",
+          "format": "0",
+          "values": [
+            "step"
+          ]
+        },
+        {
+          "name": "[Area Code, 000]-[Instrument Code]-[Equipment Number][Loop].PV",
+          "description": "[Equipment] [Equipment Number] [Measure]",
+          "uom": {
+            "1": "m³/h"
+          },
+          "fields": {
+            "Measure": "Filtrate Flow",
+            "Instrument Code": "FIT",
+            "Loop": "1"
+          },
+          "type": "System.Double",
+          "format": "0.0",
+          "values": [
+            "flat(5.0, 0.0, 0.0)",
+            "flat(5.0, 232.0, 5.0)",
+            "flat(5.0, 0.0, 0.0)",
+            "flat(5.0, 232.0, 5.0)",
+            "flat(5.0, 0.0, 0.0)",
+            "flat(5.0, 230.0, 5.0)",
+            "flat(5.0, 0.0, 0.0)",
+            "flat(5.0, 228.0, 5.0)",
+            "flat(5.0, 0.0, 0.0)"
+          ]
+        },
+        {
+          "name": "[Area Code, 000]-[Instrument Code]-[Equipment Number][Loop].PV",
+          "description": "[Equipment] [Equipment Number] [Measure]",
+          "uom": {
+            "1": "kPa"
+          },
+          "fields": {
+            "Measure": "Transmembrane Pressure",
+            "Instrument Code": "PDIT",
+            "Loop": "2"
+          },
+          "type": "System.Double",
+          "format": "0.0",
+          "values": [
+            "flat(5.0, 2.0, 0.5)",
+            "ramp(5.0, 48.0, 1.0)",
+            "flat(5.0, 12.0, 2.0)",
+            "ramp(5.0, 54.0, 1.0)",
+            "flat(5.0, 14.0, 2.0)",
+            "ramp(5.0, 60.0, 1.0)",
+            "flat(5.0, 16.0, 2.0)",
+            "ramp(5.0, 68.0, 1.2)",
+            "ramp(5.0, 3.0, 0.5)"
+          ]
+        },
+        {
+          "name": "[Area Code, 000]-[Instrument Code]-[Equipment Number][Loop].PV",
+          "description": "[Equipment] [Equipment Number] [Measure]",
+          "uom": {
+            "1": "NTU"
+          },
+          "fields": {
+            "Measure": "Filtrate Turbidity",
+            "Instrument Code": "AIT",
+            "Loop": "3"
+          },
+          "type": "System.Double",
+          "format": "0.000",
+          "values": [
+            "flat(10.0, 0.05, 0.01)",
+            "flat(10.0, 0.06, 0.02)",
+            "flat(10.0, 0.3, 0.1)",
+            "flat(10.0, 0.06, 0.02)",
+            "flat(10.0, 0.3, 0.1)",
+            "flat(10.0, 0.07, 0.02)",
+            "flat(10.0, 0.3, 0.1)",
+            "flat(10.0, 0.08, 0.02)",
+            "flat(10.0, 0.05, 0.01)"
+          ]
+        },
+        {
+          "name": "[Area Code, 000]-[Instrument Code]-[Equipment Number][Loop].PV",
+          "description": "[Equipment] [Equipment Number] [Measure]",
+          "uom": {
+            "1": "m³"
+          },
+          "fields": {
+            "Measure": "Filtrate Total",
+            "Instrument Code": "FQ",
+            "Loop": "4"
+          },
+          "type": "System.Double",
+          "format": "#,##0.0",
+          "values": [
+            "integrate([Area Code, 000]-FIT-[Equipment Number]1.PV, hour, false)"
+          ]
+        }
+      ]
+    },
+    "ROTrains": {
+      "map": [
+        {
+          "name": "Area Code",
+          "data": "210"
+        },
+        {
+          "name": "Equipment",
+          "data": "RO Train"
+        },
+        {
+          "name": "Equipment Number",
+          "data": "1-3"
+        }
+      ],
+      "steps": [
+        {
+          "value": "0",
+          "duration": "random(10, 40)"
+        },
+        {
+          "value": "10",
+          "duration": "random(3, 8)"
+        },
+        {
+          "value": "20",
+          "duration": "random(180, 360)"
+        },
+        {
+          "value": "25",
+          "duration": "random(5, 20)"
+        },
+        {
+          "value": "20",
+          "duration": "random(120, 300)"
+        },
+        {
+          "value": "30",
+          "duration": "random(45, 90)"
+        }
+      ],
+      "tags": [
+        {
+          "name": "[Equipment Number, RO00].[Measure]",
+          "description": "[Equipment] [Equipment Number] [Measure]",
+          "uom": {
+            "0": "Offline",
+            "10": "Flush and startup",
+            "20": "Production",
+            "25": "High differential pressure",
+            "30": "Clean-in-place"
+          },
+          "fields": {
+            "Measure": "State"
+          },
+          "type": "System.Int32",
+          "format": "0",
+          "values": [
+            "step"
+          ]
+        },
+        {
+          "name": "[Area Code, 000]-[Instrument Code]-[Equipment Number][Loop].PV",
+          "description": "[Equipment] [Equipment Number] [Measure]",
+          "uom": {
+            "1": "m³/h"
+          },
+          "fields": {
+            "Measure": "Feed Flow",
+            "Instrument Code": "FIT",
+            "Loop": "1"
+          },
+          "type": "System.Double",
+          "format": "0.0",
+          "values": [
+            "flat(5.0, 0.0, 0.0)",
+            "ramp(5.0, 150.0, 3.0)",
+            "flat(5.0, 152.0, 3.0)",
+            "flat(5.0, 140.0, 4.0)",
+            "flat(5.0, 150.0, 3.0)",
+            "flat(5.0, 30.0, 2.0)"
+          ]
+        },
+        {
+          "name": "[Area Code, 000]-[Instrument Code]-[Equipment Number][Loop].PV",
+          "description": "[Equipment] [Equipment Number] [Measure]",
+          "uom": {
+            "1": "m³/h"
+          },
+          "fields": {
+            "Measure": "Permeate Flow",
+            "Instrument Code": "FIT",
+            "Loop": "2"
+          },
+          "type": "System.Double",
+          "format": "0.0",
+          "values": [
+            "flat(5.0, 0.0, 0.0)",
+            "ramp(5.0, 105.0, 2.0)",
+            "ramp(5.0, 101.0, 2.0)",
+            "ramp(5.0, 92.0, 3.0)",
+            "ramp(5.0, 96.0, 2.0)",
+            "flat(5.0, 0.0, 0.0)"
+          ]
+        },
+        {
+          "name": "[Area Code, 000]-[Instrument Code]-[Equipment Number][Loop].PV",
+          "description": "[Equipment] [Equipment Number] [Measure]",
+          "uom": {
+            "1": "bar"
+          },
+          "fields": {
+            "Measure": "Feed Pressure",
+            "Instrument Code": "PIT",
+            "Loop": "3"
+          },
+          "type": "System.Double",
+          "format": "0.0",
+          "values": [
+            "flat(5.0, 1.2, 0.1)",
+            "ramp(5.0, 38.0, 0.5)",
+            "ramp(5.0, 42.0, 0.5)",
+            "ramp(5.0, 46.0, 0.6)",
+            "ramp(5.0, 47.0, 0.6)",
+            "flat(5.0, 4.5, 0.3)"
+          ]
+        },
+        {
+          "name": "[Area Code, 000]-[Instrument Code]-[Equipment Number][Loop].PV",
+          "description": "[Equipment] [Equipment Number] [Measure]",
+          "uom": {
+            "1": "bar"
+          },
+          "fields": {
+            "Measure": "Differential Pressure",
+            "Instrument Code": "PDIT",
+            "Loop": "4"
+          },
+          "type": "System.Double",
+          "format": "0.00",
+          "values": [
+            "flat(5.0, 0.1, 0.02)",
+            "ramp(5.0, 1.4, 0.05)",
+            "ramp(5.0, 2.1, 0.06)",
+            "ramp(5.0, 3.2, 0.08)",
+            "ramp(5.0, 3.4, 0.08)",
+            "flat(5.0, 0.8, 0.05)"
+          ]
+        },
+        {
+          "name": "[Area Code, 000]-[Instrument Code]-[Equipment Number][Loop].PV",
+          "description": "[Equipment] [Equipment Number] [Measure]",
+          "uom": {
+            "1": "µS/cm"
+          },
+          "fields": {
+            "Measure": "Permeate Conductivity",
+            "Instrument Code": "CIT",
+            "Loop": "5"
+          },
+          "type": "System.Double",
+          "format": "0",
+          "values": [
+            "flat(10.0, 40.0, 5.0)",
+            "ramp(10.0, 180.0, 10.0)",
+            "ramp(10.0, 210.0, 8.0)",
+            "ramp(10.0, 290.0, 10.0)",
+            "ramp(10.0, 260.0, 10.0)",
+            "flat(10.0, 900.0, 60.0)"
+          ]
+        },
+        {
+          "name": "[Area Code, 000]-[Instrument Code]-[Equipment Number][Loop].PV",
+          "description": "[Equipment] [Equipment Number] [Measure]",
+          "uom": {
+            "1": "mm/s"
+          },
+          "fields": {
+            "Measure": "HP Pump Vibration",
+            "Instrument Code": "VT",
+            "Loop": "6"
+          },
+          "type": "System.Double",
+          "format": "0.00",
+          "values": [
+            "flat(10.0, 0.2, 0.05)",
+            "ramp(10.0, 2.2, 0.2)",
+            "ramp(10.0, 2.8, 0.25)",
+            "ramp(10.0, 3.4, 0.3)",
+            "ramp(10.0, 3.6, 0.3)",
+            "flat(10.0, 0.9, 0.2)"
+          ]
+        },
+        {
+          "name": "[Area Code, 000]-[Instrument Code]-[Equipment Number][Loop].PV",
+          "description": "[Equipment] [Equipment Number] [Measure]",
+          "uom": {
+            "1": "°C"
+          },
+          "fields": {
+            "Measure": "HP Pump Bearing Temperature",
+            "Instrument Code": "TT",
+            "Loop": "7"
+          },
+          "type": "System.Double",
+          "format": "0.0",
+          "values": [
+            "flat(15.0, 26.0, 0.4)",
+            "ramp(15.0, 48.0, 0.8)",
+            "ramp(15.0, 61.0, 1.0)",
+            "ramp(15.0, 64.0, 1.0)",
+            "ramp(15.0, 66.0, 1.0)",
+            "ramp(15.0, 38.0, 0.8)"
+          ]
+        },
+        {
+          "name": "[Area Code, 000]-[Instrument Code]-[Equipment Number][Loop].PV",
+          "description": "[Equipment] [Equipment Number] [Measure]",
+          "uom": {
+            "1": "kW"
+          },
+          "fields": {
+            "Measure": "HP Pump Power",
+            "Instrument Code": "JT",
+            "Loop": "8"
+          },
+          "type": "System.Double",
+          "format": "0",
+          "values": [
+            "flat(5.0, 0.0, 0.0)",
+            "ramp(5.0, 310.0, 6.0)",
+            "ramp(5.0, 335.0, 6.0)",
+            "ramp(5.0, 360.0, 8.0)",
+            "ramp(5.0, 365.0, 8.0)",
+            "flat(5.0, 45.0, 4.0)"
+          ]
+        },
+        {
+          "name": "[Area Code, 000]-[Instrument Code]-[Equipment Number][Loop].PV",
+          "description": "[Equipment] [Equipment Number] [Measure]",
+          "uom": {
+            "1": "m³"
+          },
+          "fields": {
+            "Measure": "Permeate Total",
+            "Instrument Code": "FQ",
+            "Loop": "9"
+          },
+          "type": "System.Double",
+          "format": "#,##0.0",
+          "values": [
+            "integrate([Area Code, 000]-FIT-[Equipment Number]2.PV, hour, false)"
+          ]
+        }
+      ]
+    },
+    "BrineConcentrator": {
+      "map": [
+        {
+          "name": "Area Code",
+          "data": "310"
+        },
+        {
+          "name": "Equipment",
+          "data": "Brine Concentrator"
+        },
+        {
+          "name": "Equipment Number",
+          "data": "1"
+        }
+      ],
+      "steps": [
+        {
+          "value": "0",
+          "duration": "random(15, 40)"
+        },
+        {
+          "value": "10",
+          "duration": "random(20, 45)"
+        },
+        {
+          "value": "20",
+          "duration": "random(300, 600)"
+        },
+        {
+          "value": "25",
+          "duration": "random(10, 30)"
+        },
+        {
+          "value": "20",
+          "duration": "random(240, 480)"
+        },
+        {
+          "value": "30",
+          "duration": "random(40, 90)"
+        }
+      ],
+      "tags": [
+        {
+          "name": "[Equipment Number, BC00].[Measure]",
+          "description": "[Equipment] [Equipment Number] [Measure]",
+          "uom": {
+            "0": "Standby",
+            "10": "Heat-up",
+            "20": "Concentrating",
+            "25": "Scaling upset",
+            "30": "Wash"
+          },
+          "fields": {
+            "Measure": "State"
+          },
+          "type": "System.Int32",
+          "format": "0",
+          "values": [
+            "step"
+          ]
+        },
+        {
+          "name": "[Area Code, 000]-[Instrument Code]-[Equipment Number][Loop].PV",
+          "description": "[Equipment] [Equipment Number] [Measure]",
+          "uom": {
+            "1": "m³/h"
+          },
+          "fields": {
+            "Measure": "Feed Flow",
+            "Instrument Code": "FIT",
+            "Loop": "1"
+          },
+          "type": "System.Double",
+          "format": "0.0",
+          "values": [
+            "flat(5.0, 0.0, 0.0)",
+            "ramp(5.0, 90.0, 3.0)",
+            "flat(5.0, 132.0, 4.0)",
+            "flat(5.0, 110.0, 6.0)",
+            "flat(5.0, 130.0, 4.0)",
+            "flat(5.0, 20.0, 2.0)"
+          ]
+        },
+        {
+          "name": "[Area Code, 000]-[Instrument Code]-[Equipment Number][Loop].PV",
+          "description": "[Equipment] [Equipment Number] [Measure]",
+          "uom": {
+            "1": "m³/h"
+          },
+          "fields": {
+            "Measure": "Distillate Flow",
+            "Instrument Code": "FIT",
+            "Loop": "2"
+          },
+          "type": "System.Double",
+          "format": "0.0",
+          "values": [
+            "flat(5.0, 0.0, 0.0)",
+            "ramp(5.0, 60.0, 3.0)",
+            "flat(5.0, 118.0, 3.0)",
+            "ramp(5.0, 92.0, 4.0)",
+            "flat(5.0, 116.0, 3.0)",
+            "flat(5.0, 0.0, 0.0)"
+          ]
+        },
+        {
+          "name": "[Area Code, 000]-[Instrument Code]-[Equipment Number][Loop].PV",
+          "description": "[Equipment] [Equipment Number] [Measure]",
+          "uom": {
+            "1": "g/L"
+          },
+          "fields": {
+            "Measure": "Concentrate TDS",
+            "Instrument Code": "AIT",
+            "Loop": "3"
+          },
+          "type": "System.Double",
+          "format": "0",
+          "values": [
+            "flat(30.0, 60.0, 2.0)",
+            "ramp(30.0, 150.0, 4.0)",
+            "flat(30.0, 240.0, 6.0)",
+            "ramp(30.0, 275.0, 6.0)",
+            "flat(30.0, 240.0, 6.0)",
+            "ramp(30.0, 40.0, 3.0)"
+          ]
+        },
+        {
+          "name": "[Area Code, 000]-[Instrument Code]-[Equipment Number][Loop].PV",
+          "description": "[Equipment] [Equipment Number] [Measure]",
+          "uom": {
+            "1": "kW"
+          },
+          "fields": {
+            "Measure": "Vapour Compressor Power",
+            "Instrument Code": "JT",
+            "Loop": "4"
+          },
+          "type": "System.Double",
+          "format": "0",
+          "values": [
+            "flat(5.0, 0.0, 0.0)",
+            "ramp(5.0, 1200.0, 20.0)",
+            "flat(5.0, 1480.0, 25.0)",
+            "ramp(5.0, 1620.0, 30.0)",
+            "flat(5.0, 1490.0, 25.0)",
+            "flat(5.0, 80.0, 5.0)"
+          ]
+        },
+        {
+          "name": "[Area Code, 000]-[Instrument Code]-[Equipment Number][Loop].PV",
+          "description": "[Equipment] [Equipment Number] [Measure]",
+          "uom": {
+            "1": "mm/s"
+          },
+          "fields": {
+            "Measure": "Vapour Compressor Vibration",
+            "Instrument Code": "VT",
+            "Loop": "5"
+          },
+          "type": "System.Double",
+          "format": "0.00",
+          "values": [
+            "flat(10.0, 0.3, 0.05)",
+            "ramp(10.0, 2.5, 0.2)",
+            "flat(10.0, 2.9, 0.25)",
+            "ramp(10.0, 4.8, 0.3)",
+            "flat(10.0, 3.0, 0.25)",
+            "flat(10.0, 0.6, 0.1)"
+          ]
+        },
+        {
+          "name": "[Area Code, 000]-[Instrument Code]-[Equipment Number][Loop].PV",
+          "description": "[Equipment] [Equipment Number] [Measure]",
+          "uom": {
+            "1": "°C"
+          },
+          "fields": {
+            "Measure": "Sump Temperature",
+            "Instrument Code": "TT",
+            "Loop": "6"
+          },
+          "type": "System.Double",
+          "format": "0.0",
+          "values": [
+            "flat(15.0, 35.0, 0.5)",
+            "ramp(15.0, 98.0, 0.8)",
+            "flat(15.0, 102.0, 0.6)",
+            "flat(15.0, 103.5, 0.8)",
+            "flat(15.0, 102.0, 0.6)",
+            "ramp(15.0, 60.0, 1.0)"
+          ]
+        }
+      ]
+    },
+    "Crystallizer": {
+      "map": [
+        {
+          "name": "Area Code",
+          "data": "320"
+        },
+        {
+          "name": "Equipment",
+          "data": "Crystallizer"
+        },
+        {
+          "name": "Equipment Number",
+          "data": "1"
+        }
+      ],
+      "steps": [
+        {
+          "value": "0",
+          "duration": "random(20, 60)"
+        },
+        {
+          "value": "10",
+          "duration": "random(20, 40)"
+        },
+        {
+          "value": "20",
+          "duration": "random(300, 720)"
+        },
+        {
+          "value": "30",
+          "duration": "random(60, 120)"
+        }
+      ],
+      "tags": [
+        {
+          "name": "[Equipment Number, CR00].[Measure]",
+          "description": "[Equipment] [Equipment Number] [Measure]",
+          "uom": {
+            "0": "Standby",
+            "10": "Startup",
+            "20": "Crystallizing",
+            "30": "Boil-out"
+          },
+          "fields": {
+            "Measure": "State"
+          },
+          "type": "System.Int32",
+          "format": "0",
+          "values": [
+            "step"
+          ]
+        },
+        {
+          "name": "[Area Code, 000]-[Instrument Code]-[Equipment Number][Loop].PV",
+          "description": "[Equipment] [Equipment Number] [Measure]",
+          "uom": {
+            "1": "m³/h"
+          },
+          "fields": {
+            "Measure": "Feed Flow",
+            "Instrument Code": "FIT",
+            "Loop": "1"
+          },
+          "type": "System.Double",
+          "format": "0.0",
+          "values": [
+            "flat(5.0, 0.0, 0.0)",
+            "ramp(5.0, 12.0, 0.5)",
+            "flat(5.0, 14.0, 0.6)",
+            "flat(5.0, 2.0, 0.2)"
+          ]
+        },
+        {
+          "name": "[Area Code, 000]-[Instrument Code]-[Equipment Number][Loop].PV",
+          "description": "[Equipment] [Equipment Number] [Measure]",
+          "uom": {
+            "1": "m³/h"
+          },
+          "fields": {
+            "Measure": "Condensate Flow",
+            "Instrument Code": "FIT",
+            "Loop": "2"
+          },
+          "type": "System.Double",
+          "format": "0.0",
+          "values": [
+            "flat(5.0, 0.0, 0.0)",
+            "ramp(5.0, 9.0, 0.4)",
+            "flat(5.0, 12.2, 0.5)",
+            "flat(5.0, 1.5, 0.2)"
+          ]
+        },
+        {
+          "name": "[Area Code, 000]-[Instrument Code]-[Equipment Number][Loop].PV",
+          "description": "[Equipment] [Equipment Number] [Measure]",
+          "uom": {
+            "1": "t/h"
+          },
+          "fields": {
+            "Measure": "Salt Production",
+            "Instrument Code": "WIT",
+            "Loop": "3"
+          },
+          "type": "System.Double",
+          "format": "0.00",
+          "values": [
+            "flat(30.0, 0.0, 0.0)",
+            "ramp(30.0, 0.4, 0.05)",
+            "flat(30.0, 1.35, 0.08)",
+            "flat(30.0, 0.0, 0.0)"
+          ]
+        },
+        {
+          "name": "[Area Code, 000]-[Instrument Code]-[Equipment Number][Loop].PV",
+          "description": "[Equipment] [Equipment Number] [Measure]",
+          "uom": {
+            "1": "kW"
+          },
+          "fields": {
+            "Measure": "Vapour Compressor Power",
+            "Instrument Code": "JT",
+            "Loop": "4"
+          },
+          "type": "System.Double",
+          "format": "0",
+          "values": [
+            "flat(5.0, 0.0, 0.0)",
+            "ramp(5.0, 520.0, 10.0)",
+            "flat(5.0, 610.0, 12.0)",
+            "flat(5.0, 150.0, 8.0)"
+          ]
+        },
+        {
+          "name": "[Area Code, 000]-[Instrument Code]-[Equipment Number][Loop].PV",
+          "description": "[Equipment] [Equipment Number] [Measure]",
+          "uom": {
+            "1": "mm/s"
+          },
+          "fields": {
+            "Measure": "Vapour Compressor Vibration",
+            "Instrument Code": "VT",
+            "Loop": "5"
+          },
+          "type": "System.Double",
+          "format": "0.00",
+          "values": [
+            "flat(10.0, 0.3, 0.05)",
+            "ramp(10.0, 2.0, 0.2)",
+            "ramp(10.0, 2.6, 0.25)",
+            "flat(10.0, 0.8, 0.1)"
+          ]
+        },
+        {
+          "name": "[Area Code, 000]-[Instrument Code]-[Equipment Number][Loop].PV",
+          "description": "[Equipment] [Equipment Number] [Measure]",
+          "uom": {
+            "1": "%"
+          },
+          "fields": {
+            "Measure": "Level",
+            "Instrument Code": "LIT",
+            "Loop": "6"
+          },
+          "type": "System.Double",
+          "format": "0.0",
+          "values": [
+            "flat(10.0, 20.0, 1.0)",
+            "ramp(10.0, 55.0, 1.5)",
+            "flat(10.0, 62.0, 2.0)",
+            "ramp(10.0, 15.0, 1.0)"
+          ]
+        }
+      ]
+    },
+    "ProductWater": {
+      "map": [
+        {
+          "name": "Area Code",
+          "data": "410"
+        },
+        {
+          "name": "Equipment",
+          "data": "Product Water Monitor"
+        },
+        {
+          "name": "Equipment Number",
+          "data": "1"
+        }
+      ],
+      "steps": [
+        {
+          "value": "10",
+          "duration": "random(240, 600)"
+        },
+        {
+          "value": "20",
+          "duration": "random(5, 25)"
+        },
+        {
+          "value": "10",
+          "duration": "random(240, 600)"
+        }
+      ],
+      "tags": [
+        {
+          "name": "[Equipment Number, PW00].[Measure]",
+          "description": "[Equipment] [Equipment Number] [Measure]",
+          "uom": {
+            "10": "To reuse",
+            "20": "Off-spec, diverted"
+          },
+          "fields": {
+            "Measure": "State"
+          },
+          "type": "System.Int32",
+          "format": "0",
+          "values": [
+            "step"
+          ]
+        },
+        {
+          "name": "[Area Code, 000]-[Instrument Code]-[Equipment Number][Loop].PV",
+          "description": "[Equipment] [Equipment Number] [Measure]",
+          "uom": {
+            "1": "m³/h"
+          },
+          "fields": {
+            "Measure": "Flow",
+            "Instrument Code": "FIT",
+            "Loop": "1"
+          },
+          "type": "System.Double",
+          "format": "0.0",
+          "values": [
+            "flat(5.0, 410.0, 10.0)",
+            "flat(5.0, 60.0, 8.0)",
+            "flat(5.0, 405.0, 10.0)"
+          ]
+        },
+        {
+          "name": "[Area Code, 000]-[Instrument Code]-[Equipment Number][Loop].PV",
+          "description": "[Equipment] [Equipment Number] [Measure]",
+          "uom": {
+            "1": "µS/cm"
+          },
+          "fields": {
+            "Measure": "Conductivity",
+            "Instrument Code": "CIT",
+            "Loop": "2"
+          },
+          "type": "System.Double",
+          "format": "0",
+          "values": [
+            "flat(10.0, 185.0, 15.0)",
+            "ramp(10.0, 950.0, 30.0)",
+            "flat(10.0, 185.0, 15.0)"
+          ]
+        },
+        {
+          "name": "[Area Code, 000]-[Instrument Code]-[Equipment Number][Loop].PV",
+          "description": "[Equipment] [Equipment Number] [Measure]",
+          "uom": {
+            "1": "pH"
+          },
+          "fields": {
+            "Measure": "pH",
+            "Instrument Code": "PHT",
+            "Loop": "3"
+          },
+          "type": "System.Double",
+          "format": "0.00",
+          "values": [
+            "flat(10.0, 7.3, 0.08)",
+            "flat(10.0, 6.6, 0.1)",
+            "flat(10.0, 7.3, 0.08)"
+          ]
+        },
+        {
+          "name": "[Area Code, 000]-[Instrument Code]-[Equipment Number][Loop].PV",
+          "description": "[Equipment] [Equipment Number] [Measure]",
+          "uom": {
+            "1": "NTU"
+          },
+          "fields": {
+            "Measure": "Turbidity",
+            "Instrument Code": "AIT",
+            "Loop": "4"
+          },
+          "type": "System.Double",
+          "format": "0.000",
+          "values": [
+            "flat(10.0, 0.08, 0.02)",
+            "flat(10.0, 0.6, 0.1)",
+            "flat(10.0, 0.08, 0.02)"
+          ]
+        },
+        {
+          "name": "[Area Code, 000]-[Instrument Code]-[Equipment Number][Loop].PV",
+          "description": "[Equipment] [Equipment Number] [Measure]",
+          "uom": {
+            "1": "m³"
+          },
+          "fields": {
+            "Measure": "Volume Total",
+            "Instrument Code": "FQ",
+            "Loop": "5"
+          },
+          "type": "System.Double",
+          "format": "#,##0.0",
+          "values": [
+            "integrate([Area Code, 000]-FIT-[Equipment Number]1.PV, hour, false)"
+          ]
+        }
+      ]
+    }
+  }
+}

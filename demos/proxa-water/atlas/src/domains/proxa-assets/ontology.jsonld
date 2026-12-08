@@ -1,0 +1,19 @@
+{
+  "@context": [
+    "../../libraries/atlas-core.jsonld",
+    "../../libraries/atlas-common.jsonld",
+    "../../libraries/isa95-equipment.jsonld",
+    "../../libraries/proxa-asset-types.jsonld",
+    {
+      "proxa-assets": "urn:atlas:ontology:proxa-assets:"
+    }
+  ],
+  "@graph": [
+    {
+      "@id": "urn:atlas:ontology:proxa-assets",
+      "@type": "owl:Ontology",
+      "rdfs:label": "Proxa ZLD Plant: Asset Health",
+      "rdfs:comment": "Maintenance's slice of the Proxa ZLD demo plant: the rotating equipment and membranes that fail, foul and get cleaned, with the condition signals that say when."
+    }
+  ]
+}

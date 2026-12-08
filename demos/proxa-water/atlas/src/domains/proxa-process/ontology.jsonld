@@ -1,0 +1,19 @@
+{
+  "@context": [
+    "../../libraries/atlas-core.jsonld",
+    "../../libraries/atlas-common.jsonld",
+    "../../libraries/isa95-equipment.jsonld",
+    "../../libraries/proxa-process-types.jsonld",
+    {
+      "proxa-process": "urn:atlas:ontology:proxa-process:"
+    }
+  ],
+  "@graph": [
+    {
+      "@id": "urn:atlas:ontology:proxa-process",
+      "@type": "owl:Ontology",
+      "rdfs:label": "Proxa ZLD Plant: Treatment Process",
+      "rdfs:comment": "Process engineering's slice of the Proxa ZLD demo plant: how water moves from the mine water dam through UF, RO, the brine concentrator and the crystallizer, and what each unit is doing right now."
+    }
+  ]
+}

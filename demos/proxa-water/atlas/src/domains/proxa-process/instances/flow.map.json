@@ -1,0 +1,185 @@
+[
+  {
+    "id": "PX-DAM",
+    "name": "Mine Water Dam",
+    "type": "urn:atlas:ontology:proxa-process-types:FeedNode",
+    "instanceId": "PX-DAM",
+    "label": "Mine Water Dam"
+  },
+  {
+    "id": "PX-PRODUCT-TANK",
+    "name": "Product Water Tank",
+    "type": "urn:atlas:ontology:proxa-process-types:FeedNode",
+    "instanceId": "PX-PRODUCT-TANK",
+    "label": "Product Water Tank"
+  },
+  {
+    "id": "PX-SALT-BAGGING",
+    "name": "Salt Bagging",
+    "type": "urn:atlas:ontology:proxa-process-types:FeedNode",
+    "instanceId": "PX-SALT-BAGGING",
+    "label": "Salt Bagging"
+  },
+  {
+    "id": "feeds-PX-DAM-UF-1",
+    "name": "feeds (PX-DAM -> UF-1)",
+    "type": "urn:atlas:ontology:proxa-process-types:feeds",
+    "instanceId": "feeds-PX-DAM-UF-1",
+    "source": "PX-DAM",
+    "target": "UF-1",
+    "label": "Mine water to UF-1"
+  },
+  {
+    "id": "feeds-PX-DAM-UF-2",
+    "name": "feeds (PX-DAM -> UF-2)",
+    "type": "urn:atlas:ontology:proxa-process-types:feeds",
+    "instanceId": "feeds-PX-DAM-UF-2",
+    "source": "PX-DAM",
+    "target": "UF-2",
+    "label": "Mine water to UF-2"
+  },
+  {
+    "id": "feeds-UF-1-RO-1",
+    "name": "feeds (UF-1 -> RO-1)",
+    "type": "urn:atlas:ontology:proxa-process-types:feeds",
+    "instanceId": "feeds-UF-1-RO-1",
+    "source": "UF-1",
+    "target": "RO-1",
+    "label": "Filtrate to RO-1"
+  },
+  {
+    "id": "feeds-UF-1-RO-2",
+    "name": "feeds (UF-1 -> RO-2)",
+    "type": "urn:atlas:ontology:proxa-process-types:feeds",
+    "instanceId": "feeds-UF-1-RO-2",
+    "source": "UF-1",
+    "target": "RO-2",
+    "label": "Filtrate to RO-2"
+  },
+  {
+    "id": "feeds-UF-1-RO-3",
+    "name": "feeds (UF-1 -> RO-3)",
+    "type": "urn:atlas:ontology:proxa-process-types:feeds",
+    "instanceId": "feeds-UF-1-RO-3",
+    "source": "UF-1",
+    "target": "RO-3",
+    "label": "Filtrate to RO-3"
+  },
+  {
+    "id": "feeds-UF-2-RO-1",
+    "name": "feeds (UF-2 -> RO-1)",
+    "type": "urn:atlas:ontology:proxa-process-types:feeds",
+    "instanceId": "feeds-UF-2-RO-1",
+    "source": "UF-2",
+    "target": "RO-1",
+    "label": "Filtrate to RO-1"
+  },
+  {
+    "id": "feeds-UF-2-RO-2",
+    "name": "feeds (UF-2 -> RO-2)",
+    "type": "urn:atlas:ontology:proxa-process-types:feeds",
+    "instanceId": "feeds-UF-2-RO-2",
+    "source": "UF-2",
+    "target": "RO-2",
+    "label": "Filtrate to RO-2"
+  },
+  {
+    "id": "feeds-UF-2-RO-3",
+    "name": "feeds (UF-2 -> RO-3)",
+    "type": "urn:atlas:ontology:proxa-process-types:feeds",
+    "instanceId": "feeds-UF-2-RO-3",
+    "source": "UF-2",
+    "target": "RO-3",
+    "label": "Filtrate to RO-3"
+  },
+  {
+    "id": "feeds-RO-1-PX-PRODUCT-TANK",
+    "name": "feeds (RO-1 -> PX-PRODUCT-TANK)",
+    "type": "urn:atlas:ontology:proxa-process-types:feeds",
+    "instanceId": "feeds-RO-1-PX-PRODUCT-TANK",
+    "source": "RO-1",
+    "target": "PX-PRODUCT-TANK",
+    "label": "Permeate to PX-PRODUCT-TANK"
+  },
+  {
+    "id": "feeds-RO-2-PX-PRODUCT-TANK",
+    "name": "feeds (RO-2 -> PX-PRODUCT-TANK)",
+    "type": "urn:atlas:ontology:proxa-process-types:feeds",
+    "instanceId": "feeds-RO-2-PX-PRODUCT-TANK",
+    "source": "RO-2",
+    "target": "PX-PRODUCT-TANK",
+    "label": "Permeate to PX-PRODUCT-TANK"
+  },
+  {
+    "id": "feeds-RO-3-PX-PRODUCT-TANK",
+    "name": "feeds (RO-3 -> PX-PRODUCT-TANK)",
+    "type": "urn:atlas:ontology:proxa-process-types:feeds",
+    "instanceId": "feeds-RO-3-PX-PRODUCT-TANK",
+    "source": "RO-3",
+    "target": "PX-PRODUCT-TANK",
+    "label": "Permeate to PX-PRODUCT-TANK"
+  },
+  {
+    "id": "feeds-RO-1-BC-1",
+    "name": "feeds (RO-1 -> BC-1)",
+    "type": "urn:atlas:ontology:proxa-process-types:feeds",
+    "instanceId": "feeds-RO-1-BC-1",
+    "source": "RO-1",
+    "target": "BC-1",
+    "label": "RO concentrate to BC-1"
+  },
+  {
+    "id": "feeds-RO-2-BC-1",
+    "name": "feeds (RO-2 -> BC-1)",
+    "type": "urn:atlas:ontology:proxa-process-types:feeds",
+    "instanceId": "feeds-RO-2-BC-1",
+    "source": "RO-2",
+    "target": "BC-1",
+    "label": "RO concentrate to BC-1"
+  },
+  {
+    "id": "feeds-RO-3-BC-1",
+    "name": "feeds (RO-3 -> BC-1)",
+    "type": "urn:atlas:ontology:proxa-process-types:feeds",
+    "instanceId": "feeds-RO-3-BC-1",
+    "source": "RO-3",
+    "target": "BC-1",
+    "label": "RO concentrate to BC-1"
+  },
+  {
+    "id": "feeds-BC-1-PX-PRODUCT-TANK",
+    "name": "feeds (BC-1 -> PX-PRODUCT-TANK)",
+    "type": "urn:atlas:ontology:proxa-process-types:feeds",
+    "instanceId": "feeds-BC-1-PX-PRODUCT-TANK",
+    "source": "BC-1",
+    "target": "PX-PRODUCT-TANK",
+    "label": "Distillate to PX-PRODUCT-TANK"
+  },
+  {
+    "id": "feeds-BC-1-CR-1",
+    "name": "feeds (BC-1 -> CR-1)",
+    "type": "urn:atlas:ontology:proxa-process-types:feeds",
+    "instanceId": "feeds-BC-1-CR-1",
+    "source": "BC-1",
+    "target": "CR-1",
+    "label": "Concentrated brine to CR-1"
+  },
+  {
+    "id": "feeds-CR-1-PX-PRODUCT-TANK",
+    "name": "feeds (CR-1 -> PX-PRODUCT-TANK)",
+    "type": "urn:atlas:ontology:proxa-process-types:feeds",
+    "instanceId": "feeds-CR-1-PX-PRODUCT-TANK",
+    "source": "CR-1",
+    "target": "PX-PRODUCT-TANK",
+    "label": "Condensate to PX-PRODUCT-TANK"
+  },
+  {
+    "id": "feeds-CR-1-PX-SALT-BAGGING",
+    "name": "feeds (CR-1 -> PX-SALT-BAGGING)",
+    "type": "urn:atlas:ontology:proxa-process-types:feeds",
+    "instanceId": "feeds-CR-1-PX-SALT-BAGGING",
+    "source": "CR-1",
+    "target": "PX-SALT-BAGGING",
+    "label": "Salt to PX-SALT-BAGGING"
+  }
+]

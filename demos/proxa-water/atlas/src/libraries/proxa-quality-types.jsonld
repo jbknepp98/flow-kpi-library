@@ -1,0 +1,457 @@
+{
+  "@context": [
+    "atlas-core.jsonld",
+    "atlas-common.jsonld",
+    "isa95-equipment.jsonld",
+    {
+      "proxa-quality-types": "urn:atlas:ontology:proxa-quality-types:"
+    }
+  ],
+  "@graph": [
+    {
+      "@id": "urn:atlas:ontology:proxa-quality-types",
+      "@type": "owl:Ontology",
+      "rdfs:label": "Proxa Quality Types",
+      "rdfs:comment": "Water quality and compliance types for the Proxa ZLD demo plant: feed and product water monitors and permeate sample points."
+    },
+    {
+      "@id": "proxa-quality-types:FeedWaterStateEnum",
+      "@type": "owl:Class",
+      "rdfs:label": "Feed Water State",
+      "rdfs:comment": "Operating state of a feed water, as the integer code its State tag carries.",
+      "rdfs:subClassOf": [
+        {
+          "@id": "atlas:NodeBase"
+        },
+        {
+          "@id": "atlas:EnumerationType"
+        }
+      ],
+      "enumKeyType": "xsd:long",
+      "enumMembers": [
+        {
+          "rdfs:label": "Normal",
+          "enumKey": {
+            "@type": "xsd:long",
+            "@value": "10"
+          },
+          "enumName": "Normal"
+        },
+        {
+          "rdfs:label": "High salinity event",
+          "enumKey": {
+            "@type": "xsd:long",
+            "@value": "20"
+          },
+          "enumName": "HighSalinityEvent"
+        },
+        {
+          "rdfs:label": "Low dam level",
+          "enumKey": {
+            "@type": "xsd:long",
+            "@value": "30"
+          },
+          "enumName": "LowDamLevel"
+        }
+      ]
+    },
+    {
+      "@id": "proxa-quality-types:ProductWaterStateEnum",
+      "@type": "owl:Class",
+      "rdfs:label": "Product Water State",
+      "rdfs:comment": "Operating state of a product water, as the integer code its State tag carries.",
+      "rdfs:subClassOf": [
+        {
+          "@id": "atlas:NodeBase"
+        },
+        {
+          "@id": "atlas:EnumerationType"
+        }
+      ],
+      "enumKeyType": "xsd:long",
+      "enumMembers": [
+        {
+          "rdfs:label": "To reuse",
+          "enumKey": {
+            "@type": "xsd:long",
+            "@value": "10"
+          },
+          "enumName": "ToReuse"
+        },
+        {
+          "rdfs:label": "Off-spec, diverted",
+          "enumKey": {
+            "@type": "xsd:long",
+            "@value": "20"
+          },
+          "enumName": "OffSpecDiverted"
+        }
+      ]
+    },
+    {
+      "@id": "proxa-quality-types:FeedWaterState",
+      "@type": "owl:ObjectProperty",
+      "rdfs:label": "Feed Water State",
+      "rdfs:comment": "Feed water condition; Value is a FeedWaterStateEnum code.",
+      "rdfs:range": {
+        "@type": "owl:Class",
+        "owl:intersectionOf": {
+          "@list": [
+            {
+              "@id": "atlas-common:TVQ"
+            },
+            {
+              "@type": "owl:Restriction",
+              "owl:onProperty": {
+                "@id": "atlas-common:Value"
+              },
+              "owl:allValuesFrom": {
+                "@id": "xsd:long"
+              },
+              "enumType": "proxa-quality-types:FeedWaterStateEnum"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "@id": "proxa-quality-types:ProductWaterState",
+      "@type": "owl:ObjectProperty",
+      "rdfs:label": "Product Water State",
+      "rdfs:comment": "Where product water is going; Value is a ProductWaterStateEnum code. Off-spec water is diverted, not released.",
+      "rdfs:range": {
+        "@type": "owl:Class",
+        "owl:intersectionOf": {
+          "@list": [
+            {
+              "@id": "atlas-common:TVQ"
+            },
+            {
+              "@type": "owl:Restriction",
+              "owl:onProperty": {
+                "@id": "atlas-common:Value"
+              },
+              "owl:allValuesFrom": {
+                "@id": "xsd:long"
+              },
+              "enumType": "proxa-quality-types:ProductWaterStateEnum"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "@id": "proxa-quality-types:Flow",
+      "@type": "owl:ObjectProperty",
+      "rdfs:label": "Flow",
+      "rdfs:comment": "Volumetric flow at the monitoring point (m3/h).",
+      "rdfs:range": {
+        "@type": "owl:Class",
+        "owl:intersectionOf": {
+          "@list": [
+            {
+              "@id": "atlas-common:TVQ"
+            },
+            {
+              "@type": "owl:Restriction",
+              "owl:onProperty": {
+                "@id": "atlas-common:Value"
+              },
+              "owl:allValuesFrom": {
+                "@id": "xsd:double"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "@id": "proxa-quality-types:pH",
+      "@type": "owl:ObjectProperty",
+      "rdfs:label": "pH",
+      "rdfs:comment": "pH at the monitoring point.",
+      "rdfs:range": {
+        "@type": "owl:Class",
+        "owl:intersectionOf": {
+          "@list": [
+            {
+              "@id": "atlas-common:TVQ"
+            },
+            {
+              "@type": "owl:Restriction",
+              "owl:onProperty": {
+                "@id": "atlas-common:Value"
+              },
+              "owl:allValuesFrom": {
+                "@id": "xsd:double"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "@id": "proxa-quality-types:Conductivity",
+      "@type": "owl:ObjectProperty",
+      "rdfs:label": "Conductivity",
+      "rdfs:comment": "Electrical conductivity (uS/cm), the online proxy for dissolved salts.",
+      "rdfs:range": {
+        "@type": "owl:Class",
+        "owl:intersectionOf": {
+          "@list": [
+            {
+              "@id": "atlas-common:TVQ"
+            },
+            {
+              "@type": "owl:Restriction",
+              "owl:onProperty": {
+                "@id": "atlas-common:Value"
+              },
+              "owl:allValuesFrom": {
+                "@id": "xsd:double"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "@id": "proxa-quality-types:Sulfate",
+      "@type": "owl:ObjectProperty",
+      "rdfs:label": "Sulfate",
+      "rdfs:comment": "Sulfate (mg/L). The signature contaminant of acid mine drainage.",
+      "rdfs:range": {
+        "@type": "owl:Class",
+        "owl:intersectionOf": {
+          "@list": [
+            {
+              "@id": "atlas-common:TVQ"
+            },
+            {
+              "@type": "owl:Restriction",
+              "owl:onProperty": {
+                "@id": "atlas-common:Value"
+              },
+              "owl:allValuesFrom": {
+                "@id": "xsd:double"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "@id": "proxa-quality-types:Turbidity",
+      "@type": "owl:ObjectProperty",
+      "rdfs:label": "Turbidity",
+      "rdfs:comment": "Turbidity (NTU).",
+      "rdfs:range": {
+        "@type": "owl:Class",
+        "owl:intersectionOf": {
+          "@list": [
+            {
+              "@id": "atlas-common:TVQ"
+            },
+            {
+              "@type": "owl:Restriction",
+              "owl:onProperty": {
+                "@id": "atlas-common:Value"
+              },
+              "owl:allValuesFrom": {
+                "@id": "xsd:double"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "@id": "proxa-quality-types:VolumeTotal",
+      "@type": "owl:ObjectProperty",
+      "rdfs:label": "Volume Total",
+      "rdfs:comment": "Lifetime volume totaliser (m3). Water returned for reuse.",
+      "rdfs:range": {
+        "@type": "owl:Class",
+        "owl:intersectionOf": {
+          "@list": [
+            {
+              "@id": "atlas-common:TVQ"
+            },
+            {
+              "@type": "owl:Restriction",
+              "owl:onProperty": {
+                "@id": "atlas-common:Value"
+              },
+              "owl:allValuesFrom": {
+                "@id": "xsd:double"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "@id": "proxa-quality-types:FeedWaterMonitor",
+      "@type": "owl:Class",
+      "rdfs:label": "Feed Water Monitor",
+      "rdfs:comment": "Online analysers on the mine water entering the plant. What the plant has to treat. Its historian signals are Tag entities it contains via isa95-equipment:equipmentContainsTag; each signal property references the matching tag's Data.",
+      "rdfs:subClassOf": [
+        {
+          "@id": "isa95-equipment:Unit"
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {
+            "@id": "proxa-quality-types:FeedWaterState"
+          },
+          "owl:minCardinality": {
+            "@type": "xsd:nonNegativeInteger",
+            "@value": "0"
+          }
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {
+            "@id": "proxa-quality-types:Flow"
+          },
+          "owl:minCardinality": {
+            "@type": "xsd:nonNegativeInteger",
+            "@value": "0"
+          }
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {
+            "@id": "proxa-quality-types:pH"
+          },
+          "owl:minCardinality": {
+            "@type": "xsd:nonNegativeInteger",
+            "@value": "0"
+          }
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {
+            "@id": "proxa-quality-types:Conductivity"
+          },
+          "owl:minCardinality": {
+            "@type": "xsd:nonNegativeInteger",
+            "@value": "0"
+          }
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {
+            "@id": "proxa-quality-types:Sulfate"
+          },
+          "owl:minCardinality": {
+            "@type": "xsd:nonNegativeInteger",
+            "@value": "0"
+          }
+        }
+      ]
+    },
+    {
+      "@id": "proxa-quality-types:ProductWaterMonitor",
+      "@type": "owl:Class",
+      "rdfs:label": "Product Water Monitor",
+      "rdfs:comment": "Online analysers on water leaving the plant for reuse. The compliance number. Its historian signals are Tag entities it contains via isa95-equipment:equipmentContainsTag; each signal property references the matching tag's Data.",
+      "rdfs:subClassOf": [
+        {
+          "@id": "isa95-equipment:Unit"
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {
+            "@id": "proxa-quality-types:ProductWaterState"
+          },
+          "owl:minCardinality": {
+            "@type": "xsd:nonNegativeInteger",
+            "@value": "0"
+          }
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {
+            "@id": "proxa-quality-types:Flow"
+          },
+          "owl:minCardinality": {
+            "@type": "xsd:nonNegativeInteger",
+            "@value": "0"
+          }
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {
+            "@id": "proxa-quality-types:Conductivity"
+          },
+          "owl:minCardinality": {
+            "@type": "xsd:nonNegativeInteger",
+            "@value": "0"
+          }
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {
+            "@id": "proxa-quality-types:pH"
+          },
+          "owl:minCardinality": {
+            "@type": "xsd:nonNegativeInteger",
+            "@value": "0"
+          }
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {
+            "@id": "proxa-quality-types:Turbidity"
+          },
+          "owl:minCardinality": {
+            "@type": "xsd:nonNegativeInteger",
+            "@value": "0"
+          }
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {
+            "@id": "proxa-quality-types:VolumeTotal"
+          },
+          "owl:minCardinality": {
+            "@type": "xsd:nonNegativeInteger",
+            "@value": "0"
+          }
+        }
+      ]
+    },
+    {
+      "@id": "proxa-quality-types:PermeateSamplePoint",
+      "@type": "owl:Class",
+      "rdfs:label": "Permeate Sample Point",
+      "rdfs:comment": "Permeate quality off one RO train, the early warning for a membrane breach. Its historian signals are Tag entities it contains via isa95-equipment:equipmentContainsTag; each signal property references the matching tag's Data.",
+      "rdfs:subClassOf": [
+        {
+          "@id": "isa95-equipment:Unit"
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {
+            "@id": "proxa-quality-types:Conductivity"
+          },
+          "owl:minCardinality": {
+            "@type": "xsd:nonNegativeInteger",
+            "@value": "0"
+          }
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {
+            "@id": "proxa-quality-types:Flow"
+          },
+          "owl:minCardinality": {
+            "@type": "xsd:nonNegativeInteger",
+            "@value": "0"
+          }
+        }
+      ]
+    }
+  ]
+}

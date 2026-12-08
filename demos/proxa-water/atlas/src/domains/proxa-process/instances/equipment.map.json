@@ -1,0 +1,1906 @@
+[
+  {
+    "id": "UF-1",
+    "name": "UF Skid 1",
+    "type": "urn:atlas:ontology:proxa-process-types:UltrafiltrationSkid",
+    "instanceId": "UF-1",
+    "label": "UF Skid 1",
+    "properties": {
+      "urn:atlas:ontology:atlas-common:Description": [
+        {
+          "type": "StaticStrategy",
+          "value": "UF Skid 1: pressurised ultrafiltration ahead of RO."
+        }
+      ],
+      "urn:atlas:ontology:proxa-process-types:UFSkidState": [
+        {
+          "type": "ReferenceStrategy",
+          "instanceUri": "UF-1-UFSkidState",
+          "propertyUri": "urn:atlas:ontology:atlas-common:Data"
+        }
+      ],
+      "urn:atlas:ontology:proxa-process-types:FiltrateFlow": [
+        {
+          "type": "ReferenceStrategy",
+          "instanceUri": "UF-1-FiltrateFlow",
+          "propertyUri": "urn:atlas:ontology:atlas-common:Data"
+        }
+      ],
+      "urn:atlas:ontology:proxa-process-types:TransmembranePressure": [
+        {
+          "type": "ReferenceStrategy",
+          "instanceUri": "UF-1-TransmembranePressure",
+          "propertyUri": "urn:atlas:ontology:atlas-common:Data"
+        }
+      ]
+    }
+  },
+  {
+    "id": "contains-PX-PU-Pretreatment-UF-1",
+    "name": "contains (PX-PU-Pretreatment -> UF-1)",
+    "type": "urn:atlas:ontology:isa95-equipment:productionUnitContains",
+    "instanceId": "contains-PX-PU-Pretreatment-UF-1",
+    "source": "PX-PU-Pretreatment",
+    "target": "UF-1",
+    "label": "Contains UF Skid 1"
+  },
+  {
+    "id": "UF-2",
+    "name": "UF Skid 2",
+    "type": "urn:atlas:ontology:proxa-process-types:UltrafiltrationSkid",
+    "instanceId": "UF-2",
+    "label": "UF Skid 2",
+    "properties": {
+      "urn:atlas:ontology:atlas-common:Description": [
+        {
+          "type": "StaticStrategy",
+          "value": "UF Skid 2: pressurised ultrafiltration ahead of RO."
+        }
+      ],
+      "urn:atlas:ontology:proxa-process-types:UFSkidState": [
+        {
+          "type": "ReferenceStrategy",
+          "instanceUri": "UF-2-UFSkidState",
+          "propertyUri": "urn:atlas:ontology:atlas-common:Data"
+        }
+      ],
+      "urn:atlas:ontology:proxa-process-types:FiltrateFlow": [
+        {
+          "type": "ReferenceStrategy",
+          "instanceUri": "UF-2-FiltrateFlow",
+          "propertyUri": "urn:atlas:ontology:atlas-common:Data"
+        }
+      ],
+      "urn:atlas:ontology:proxa-process-types:TransmembranePressure": [
+        {
+          "type": "ReferenceStrategy",
+          "instanceUri": "UF-2-TransmembranePressure",
+          "propertyUri": "urn:atlas:ontology:atlas-common:Data"
+        }
+      ]
+    }
+  },
+  {
+    "id": "contains-PX-PU-Pretreatment-UF-2",
+    "name": "contains (PX-PU-Pretreatment -> UF-2)",
+    "type": "urn:atlas:ontology:isa95-equipment:productionUnitContains",
+    "instanceId": "contains-PX-PU-Pretreatment-UF-2",
+    "source": "PX-PU-Pretreatment",
+    "target": "UF-2",
+    "label": "Contains UF Skid 2"
+  },
+  {
+    "id": "RO-1",
+    "name": "RO Train 1",
+    "type": "urn:atlas:ontology:proxa-process-types:ReverseOsmosisTrain",
+    "instanceId": "RO-1",
+    "label": "RO Train 1",
+    "properties": {
+      "urn:atlas:ontology:atlas-common:Description": [
+        {
+          "type": "StaticStrategy",
+          "value": "RO Train 1: two-stage high pressure reverse osmosis."
+        }
+      ],
+      "urn:atlas:ontology:proxa-process-types:ROTrainState": [
+        {
+          "type": "ReferenceStrategy",
+          "instanceUri": "RO-1-ROTrainState",
+          "propertyUri": "urn:atlas:ontology:atlas-common:Data"
+        }
+      ],
+      "urn:atlas:ontology:proxa-process-types:FeedFlow": [
+        {
+          "type": "ReferenceStrategy",
+          "instanceUri": "RO-1-FeedFlow",
+          "propertyUri": "urn:atlas:ontology:atlas-common:Data"
+        }
+      ],
+      "urn:atlas:ontology:proxa-process-types:PermeateFlow": [
+        {
+          "type": "ReferenceStrategy",
+          "instanceUri": "RO-1-PermeateFlow",
+          "propertyUri": "urn:atlas:ontology:atlas-common:Data"
+        }
+      ],
+      "urn:atlas:ontology:proxa-process-types:FeedPressure": [
+        {
+          "type": "ReferenceStrategy",
+          "instanceUri": "RO-1-FeedPressure",
+          "propertyUri": "urn:atlas:ontology:atlas-common:Data"
+        }
+      ],
+      "urn:atlas:ontology:proxa-process-types:DifferentialPressure": [
+        {
+          "type": "ReferenceStrategy",
+          "instanceUri": "RO-1-DifferentialPressure",
+          "propertyUri": "urn:atlas:ontology:atlas-common:Data"
+        }
+      ],
+      "urn:atlas:ontology:proxa-process-types:PermeateTotal": [
+        {
+          "type": "ReferenceStrategy",
+          "instanceUri": "RO-1-PermeateTotal",
+          "propertyUri": "urn:atlas:ontology:atlas-common:Data"
+        }
+      ]
+    }
+  },
+  {
+    "id": "contains-PX-PU-Desalination-RO-1",
+    "name": "contains (PX-PU-Desalination -> RO-1)",
+    "type": "urn:atlas:ontology:isa95-equipment:productionUnitContains",
+    "instanceId": "contains-PX-PU-Desalination-RO-1",
+    "source": "PX-PU-Desalination",
+    "target": "RO-1",
+    "label": "Contains RO Train 1"
+  },
+  {
+    "id": "RO-2",
+    "name": "RO Train 2",
+    "type": "urn:atlas:ontology:proxa-process-types:ReverseOsmosisTrain",
+    "instanceId": "RO-2",
+    "label": "RO Train 2",
+    "properties": {
+      "urn:atlas:ontology:atlas-common:Description": [
+        {
+          "type": "StaticStrategy",
+          "value": "RO Train 2: two-stage high pressure reverse osmosis."
+        }
+      ],
+      "urn:atlas:ontology:proxa-process-types:ROTrainState": [
+        {
+          "type": "ReferenceStrategy",
+          "instanceUri": "RO-2-ROTrainState",
+          "propertyUri": "urn:atlas:ontology:atlas-common:Data"
+        }
+      ],
+      "urn:atlas:ontology:proxa-process-types:FeedFlow": [
+        {
+          "type": "ReferenceStrategy",
+          "instanceUri": "RO-2-FeedFlow",
+          "propertyUri": "urn:atlas:ontology:atlas-common:Data"
+        }
+      ],
+      "urn:atlas:ontology:proxa-process-types:PermeateFlow": [
+        {
+          "type": "ReferenceStrategy",
+          "instanceUri": "RO-2-PermeateFlow",
+          "propertyUri": "urn:atlas:ontology:atlas-common:Data"
+        }
+      ],
+      "urn:atlas:ontology:proxa-process-types:FeedPressure": [
+        {
+          "type": "ReferenceStrategy",
+          "instanceUri": "RO-2-FeedPressure",
+          "propertyUri": "urn:atlas:ontology:atlas-common:Data"
+        }
+      ],
+      "urn:atlas:ontology:proxa-process-types:DifferentialPressure": [
+        {
+          "type": "ReferenceStrategy",
+          "instanceUri": "RO-2-DifferentialPressure",
+          "propertyUri": "urn:atlas:ontology:atlas-common:Data"
+        }
+      ],
+      "urn:atlas:ontology:proxa-process-types:PermeateTotal": [
+        {
+          "type": "ReferenceStrategy",
+          "instanceUri": "RO-2-PermeateTotal",
+          "propertyUri": "urn:atlas:ontology:atlas-common:Data"
+        }
+      ]
+    }
+  },
+  {
+    "id": "contains-PX-PU-Desalination-RO-2",
+    "name": "contains (PX-PU-Desalination -> RO-2)",
+    "type": "urn:atlas:ontology:isa95-equipment:productionUnitContains",
+    "instanceId": "contains-PX-PU-Desalination-RO-2",
+    "source": "PX-PU-Desalination",
+    "target": "RO-2",
+    "label": "Contains RO Train 2"
+  },
+  {
+    "id": "RO-3",
+    "name": "RO Train 3",
+    "type": "urn:atlas:ontology:proxa-process-types:ReverseOsmosisTrain",
+    "instanceId": "RO-3",
+    "label": "RO Train 3",
+    "properties": {
+      "urn:atlas:ontology:atlas-common:Description": [
+        {
+          "type": "StaticStrategy",
+          "value": "RO Train 3: two-stage high pressure reverse osmosis."
+        }
+      ],
+      "urn:atlas:ontology:proxa-process-types:ROTrainState": [
+        {
+          "type": "ReferenceStrategy",
+          "instanceUri": "RO-3-ROTrainState",
+          "propertyUri": "urn:atlas:ontology:atlas-common:Data"
+        }
+      ],
+      "urn:atlas:ontology:proxa-process-types:FeedFlow": [
+        {
+          "type": "ReferenceStrategy",
+          "instanceUri": "RO-3-FeedFlow",
+          "propertyUri": "urn:atlas:ontology:atlas-common:Data"
+        }
+      ],
+      "urn:atlas:ontology:proxa-process-types:PermeateFlow": [
+        {
+          "type": "ReferenceStrategy",
+          "instanceUri": "RO-3-PermeateFlow",
+          "propertyUri": "urn:atlas:ontology:atlas-common:Data"
+        }
+      ],
+      "urn:atlas:ontology:proxa-process-types:FeedPressure": [
+        {
+          "type": "ReferenceStrategy",
+          "instanceUri": "RO-3-FeedPressure",
+          "propertyUri": "urn:atlas:ontology:atlas-common:Data"
+        }
+      ],
+      "urn:atlas:ontology:proxa-process-types:DifferentialPressure": [
+        {
+          "type": "ReferenceStrategy",
+          "instanceUri": "RO-3-DifferentialPressure",
+          "propertyUri": "urn:atlas:ontology:atlas-common:Data"
+        }
+      ],
+      "urn:atlas:ontology:proxa-process-types:PermeateTotal": [
+        {
+          "type": "ReferenceStrategy",
+          "instanceUri": "RO-3-PermeateTotal",
+          "propertyUri": "urn:atlas:ontology:atlas-common:Data"
+        }
+      ]
+    }
+  },
+  {
+    "id": "contains-PX-PU-Desalination-RO-3",
+    "name": "contains (PX-PU-Desalination -> RO-3)",
+    "type": "urn:atlas:ontology:isa95-equipment:productionUnitContains",
+    "instanceId": "contains-PX-PU-Desalination-RO-3",
+    "source": "PX-PU-Desalination",
+    "target": "RO-3",
+    "label": "Contains RO Train 3"
+  },
+  {
+    "id": "BC-1",
+    "name": "Brine Concentrator 1",
+    "type": "urn:atlas:ontology:proxa-process-types:BrineConcentrator",
+    "instanceId": "BC-1",
+    "label": "Brine Concentrator 1",
+    "properties": {
+      "urn:atlas:ontology:atlas-common:Description": [
+        {
+          "type": "StaticStrategy",
+          "value": "MVR brine concentrator taking combined RO concentrate."
+        }
+      ],
+      "urn:atlas:ontology:proxa-process-types:BrineConcentratorState": [
+        {
+          "type": "ReferenceStrategy",
+          "instanceUri": "BC-1-BrineConcentratorState",
+          "propertyUri": "urn:atlas:ontology:atlas-common:Data"
+        }
+      ],
+      "urn:atlas:ontology:proxa-process-types:FeedFlow": [
+        {
+          "type": "ReferenceStrategy",
+          "instanceUri": "BC-1-FeedFlow",
+          "propertyUri": "urn:atlas:ontology:atlas-common:Data"
+        }
+      ],
+      "urn:atlas:ontology:proxa-process-types:DistillateFlow": [
+        {
+          "type": "ReferenceStrategy",
+          "instanceUri": "BC-1-DistillateFlow",
+          "propertyUri": "urn:atlas:ontology:atlas-common:Data"
+        }
+      ],
+      "urn:atlas:ontology:proxa-process-types:ConcentrateTDS": [
+        {
+          "type": "ReferenceStrategy",
+          "instanceUri": "BC-1-ConcentrateTDS",
+          "propertyUri": "urn:atlas:ontology:atlas-common:Data"
+        }
+      ]
+    }
+  },
+  {
+    "id": "contains-PX-PU-Brine-BC-1",
+    "name": "contains (PX-PU-Brine -> BC-1)",
+    "type": "urn:atlas:ontology:isa95-equipment:productionUnitContains",
+    "instanceId": "contains-PX-PU-Brine-BC-1",
+    "source": "PX-PU-Brine",
+    "target": "BC-1",
+    "label": "Contains Brine Concentrator 1"
+  },
+  {
+    "id": "CR-1",
+    "name": "Crystallizer 1",
+    "type": "urn:atlas:ontology:proxa-process-types:Crystallizer",
+    "instanceId": "CR-1",
+    "label": "Crystallizer 1",
+    "properties": {
+      "urn:atlas:ontology:atlas-common:Description": [
+        {
+          "type": "StaticStrategy",
+          "value": "Forced circulation crystallizer producing dry salt."
+        }
+      ],
+      "urn:atlas:ontology:proxa-process-types:CrystallizerState": [
+        {
+          "type": "ReferenceStrategy",
+          "instanceUri": "CR-1-CrystallizerState",
+          "propertyUri": "urn:atlas:ontology:atlas-common:Data"
+        }
+      ],
+      "urn:atlas:ontology:proxa-process-types:FeedFlow": [
+        {
+          "type": "ReferenceStrategy",
+          "instanceUri": "CR-1-FeedFlow",
+          "propertyUri": "urn:atlas:ontology:atlas-common:Data"
+        }
+      ],
+      "urn:atlas:ontology:proxa-process-types:SaltProduction": [
+        {
+          "type": "ReferenceStrategy",
+          "instanceUri": "CR-1-SaltProduction",
+          "propertyUri": "urn:atlas:ontology:atlas-common:Data"
+        }
+      ],
+      "urn:atlas:ontology:proxa-process-types:Level": [
+        {
+          "type": "ReferenceStrategy",
+          "instanceUri": "CR-1-Level",
+          "propertyUri": "urn:atlas:ontology:atlas-common:Data"
+        }
+      ]
+    }
+  },
+  {
+    "id": "contains-PX-PU-Brine-CR-1",
+    "name": "contains (PX-PU-Brine -> CR-1)",
+    "type": "urn:atlas:ontology:isa95-equipment:productionUnitContains",
+    "instanceId": "contains-PX-PU-Brine-CR-1",
+    "source": "PX-PU-Brine",
+    "target": "CR-1",
+    "label": "Contains Crystallizer 1"
+  },
+  {
+    "id": "tags-UF-UFSkidState",
+    "name": "UF State tags",
+    "type": "urn:atlas:ontology:atlas-common:IntegerTag",
+    "instanceId": "UF-[Num]-UFSkidState",
+    "label": "[Descr]",
+    "sources": {
+      "catalog": {
+        "bindingPath": "historian-proxa/Proxa ZLD",
+        "transforms": {
+          "name": {
+            "regex": "^UF0(?<Num>1|2)\\.State$"
+          }
+        }
+      }
+    },
+    "map": [
+      {
+        "name": "Num",
+        "data": "[catalog.Num]"
+      },
+      {
+        "name": "Tag",
+        "data": "[catalog.name]"
+      },
+      {
+        "name": "Descr",
+        "data": "[catalog.description]"
+      },
+      {
+        "name": "Fmt",
+        "data": "[catalog.format]"
+      }
+    ],
+    "properties": {
+      "urn:atlas:ontology:atlas-common:Description": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Descr]"
+        }
+      ],
+      "urn:atlas:ontology:atlas-common:Format": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Fmt]"
+        }
+      ],
+      "urn:atlas:ontology:atlas-common:Data": [
+        {
+          "type": "BoundStrategy",
+          "bindingPath": "historian-proxa/Proxa ZLD/[Tag]"
+        }
+      ]
+    }
+  },
+  {
+    "id": "tags-UF-FiltrateFlow",
+    "name": "UF FiltrateFlow tags",
+    "type": "urn:atlas:ontology:atlas-common:AnalogTag",
+    "instanceId": "UF-[Num]-FiltrateFlow",
+    "label": "[Descr]",
+    "sources": {
+      "catalog": {
+        "bindingPath": "historian-proxa/Proxa ZLD",
+        "transforms": {
+          "name": {
+            "regex": "^120-FIT-(?<Num>1|2)1\\.PV$"
+          },
+          "uom": {
+            "regex": "\"1\"\\s*:\\s*\"(?<Unit>[^\"]*)\""
+          }
+        }
+      }
+    },
+    "map": [
+      {
+        "name": "Num",
+        "data": "[catalog.Num]"
+      },
+      {
+        "name": "Tag",
+        "data": "[catalog.name]"
+      },
+      {
+        "name": "Descr",
+        "data": "[catalog.description]"
+      },
+      {
+        "name": "Unit",
+        "data": "[catalog.Unit]"
+      },
+      {
+        "name": "Fmt",
+        "data": "[catalog.format]"
+      }
+    ],
+    "properties": {
+      "urn:atlas:ontology:atlas-common:Description": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Descr]"
+        }
+      ],
+      "urn:atlas:ontology:atlas-common:UOM": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Unit]"
+        }
+      ],
+      "urn:atlas:ontology:atlas-common:Format": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Fmt]"
+        }
+      ],
+      "urn:atlas:ontology:atlas-common:Data": [
+        {
+          "type": "BoundStrategy",
+          "bindingPath": "historian-proxa/Proxa ZLD/[Tag]"
+        }
+      ]
+    }
+  },
+  {
+    "id": "tags-UF-TransmembranePressure",
+    "name": "UF TransmembranePressure tags",
+    "type": "urn:atlas:ontology:atlas-common:AnalogTag",
+    "instanceId": "UF-[Num]-TransmembranePressure",
+    "label": "[Descr]",
+    "sources": {
+      "catalog": {
+        "bindingPath": "historian-proxa/Proxa ZLD",
+        "transforms": {
+          "name": {
+            "regex": "^120-PDIT-(?<Num>1|2)2\\.PV$"
+          },
+          "uom": {
+            "regex": "\"1\"\\s*:\\s*\"(?<Unit>[^\"]*)\""
+          }
+        }
+      }
+    },
+    "map": [
+      {
+        "name": "Num",
+        "data": "[catalog.Num]"
+      },
+      {
+        "name": "Tag",
+        "data": "[catalog.name]"
+      },
+      {
+        "name": "Descr",
+        "data": "[catalog.description]"
+      },
+      {
+        "name": "Unit",
+        "data": "[catalog.Unit]"
+      },
+      {
+        "name": "Fmt",
+        "data": "[catalog.format]"
+      }
+    ],
+    "properties": {
+      "urn:atlas:ontology:atlas-common:Description": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Descr]"
+        }
+      ],
+      "urn:atlas:ontology:atlas-common:UOM": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Unit]"
+        }
+      ],
+      "urn:atlas:ontology:atlas-common:Format": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Fmt]"
+        }
+      ],
+      "urn:atlas:ontology:atlas-common:Data": [
+        {
+          "type": "BoundStrategy",
+          "bindingPath": "historian-proxa/Proxa ZLD/[Tag]"
+        }
+      ]
+    }
+  },
+  {
+    "id": "containsTag-UF-UFSkidState",
+    "name": "UF contains State tag",
+    "type": "urn:atlas:ontology:isa95-equipment:equipmentContainsTag",
+    "instanceId": "containsTag-UF-[Num]-UFSkidState",
+    "sources": {
+      "catalog": {
+        "bindingPath": "historian-proxa/Proxa ZLD",
+        "transforms": {
+          "name": {
+            "regex": "^UF0(?<Num>1|2)\\.State$"
+          }
+        }
+      }
+    },
+    "map": [
+      {
+        "name": "Num",
+        "data": "[catalog.Num]"
+      }
+    ],
+    "source": "UF-[Num]",
+    "target": "UF-[Num]-UFSkidState"
+  },
+  {
+    "id": "containsTag-UF-FiltrateFlow",
+    "name": "UF contains FiltrateFlow tag",
+    "type": "urn:atlas:ontology:isa95-equipment:equipmentContainsTag",
+    "instanceId": "containsTag-UF-[Num]-FiltrateFlow",
+    "sources": {
+      "catalog": {
+        "bindingPath": "historian-proxa/Proxa ZLD",
+        "transforms": {
+          "name": {
+            "regex": "^120-FIT-(?<Num>1|2)1\\.PV$"
+          }
+        }
+      }
+    },
+    "map": [
+      {
+        "name": "Num",
+        "data": "[catalog.Num]"
+      }
+    ],
+    "source": "UF-[Num]",
+    "target": "UF-[Num]-FiltrateFlow"
+  },
+  {
+    "id": "containsTag-UF-TransmembranePressure",
+    "name": "UF contains TransmembranePressure tag",
+    "type": "urn:atlas:ontology:isa95-equipment:equipmentContainsTag",
+    "instanceId": "containsTag-UF-[Num]-TransmembranePressure",
+    "sources": {
+      "catalog": {
+        "bindingPath": "historian-proxa/Proxa ZLD",
+        "transforms": {
+          "name": {
+            "regex": "^120-PDIT-(?<Num>1|2)2\\.PV$"
+          }
+        }
+      }
+    },
+    "map": [
+      {
+        "name": "Num",
+        "data": "[catalog.Num]"
+      }
+    ],
+    "source": "UF-[Num]",
+    "target": "UF-[Num]-TransmembranePressure"
+  },
+  {
+    "id": "tags-RO-ROTrainState",
+    "name": "RO State tags",
+    "type": "urn:atlas:ontology:atlas-common:IntegerTag",
+    "instanceId": "RO-[Num]-ROTrainState",
+    "label": "[Descr]",
+    "sources": {
+      "catalog": {
+        "bindingPath": "historian-proxa/Proxa ZLD",
+        "transforms": {
+          "name": {
+            "regex": "^RO0(?<Num>1|2|3)\\.State$"
+          }
+        }
+      }
+    },
+    "map": [
+      {
+        "name": "Num",
+        "data": "[catalog.Num]"
+      },
+      {
+        "name": "Tag",
+        "data": "[catalog.name]"
+      },
+      {
+        "name": "Descr",
+        "data": "[catalog.description]"
+      },
+      {
+        "name": "Fmt",
+        "data": "[catalog.format]"
+      }
+    ],
+    "properties": {
+      "urn:atlas:ontology:atlas-common:Description": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Descr]"
+        }
+      ],
+      "urn:atlas:ontology:atlas-common:Format": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Fmt]"
+        }
+      ],
+      "urn:atlas:ontology:atlas-common:Data": [
+        {
+          "type": "BoundStrategy",
+          "bindingPath": "historian-proxa/Proxa ZLD/[Tag]"
+        }
+      ]
+    }
+  },
+  {
+    "id": "tags-RO-FeedFlow",
+    "name": "RO FeedFlow tags",
+    "type": "urn:atlas:ontology:atlas-common:AnalogTag",
+    "instanceId": "RO-[Num]-FeedFlow",
+    "label": "[Descr]",
+    "sources": {
+      "catalog": {
+        "bindingPath": "historian-proxa/Proxa ZLD",
+        "transforms": {
+          "name": {
+            "regex": "^210-FIT-(?<Num>1|2|3)1\\.PV$"
+          },
+          "uom": {
+            "regex": "\"1\"\\s*:\\s*\"(?<Unit>[^\"]*)\""
+          }
+        }
+      }
+    },
+    "map": [
+      {
+        "name": "Num",
+        "data": "[catalog.Num]"
+      },
+      {
+        "name": "Tag",
+        "data": "[catalog.name]"
+      },
+      {
+        "name": "Descr",
+        "data": "[catalog.description]"
+      },
+      {
+        "name": "Unit",
+        "data": "[catalog.Unit]"
+      },
+      {
+        "name": "Fmt",
+        "data": "[catalog.format]"
+      }
+    ],
+    "properties": {
+      "urn:atlas:ontology:atlas-common:Description": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Descr]"
+        }
+      ],
+      "urn:atlas:ontology:atlas-common:UOM": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Unit]"
+        }
+      ],
+      "urn:atlas:ontology:atlas-common:Format": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Fmt]"
+        }
+      ],
+      "urn:atlas:ontology:atlas-common:Data": [
+        {
+          "type": "BoundStrategy",
+          "bindingPath": "historian-proxa/Proxa ZLD/[Tag]"
+        }
+      ]
+    }
+  },
+  {
+    "id": "tags-RO-PermeateFlow",
+    "name": "RO PermeateFlow tags",
+    "type": "urn:atlas:ontology:atlas-common:AnalogTag",
+    "instanceId": "RO-[Num]-PermeateFlow",
+    "label": "[Descr]",
+    "sources": {
+      "catalog": {
+        "bindingPath": "historian-proxa/Proxa ZLD",
+        "transforms": {
+          "name": {
+            "regex": "^210-FIT-(?<Num>1|2|3)2\\.PV$"
+          },
+          "uom": {
+            "regex": "\"1\"\\s*:\\s*\"(?<Unit>[^\"]*)\""
+          }
+        }
+      }
+    },
+    "map": [
+      {
+        "name": "Num",
+        "data": "[catalog.Num]"
+      },
+      {
+        "name": "Tag",
+        "data": "[catalog.name]"
+      },
+      {
+        "name": "Descr",
+        "data": "[catalog.description]"
+      },
+      {
+        "name": "Unit",
+        "data": "[catalog.Unit]"
+      },
+      {
+        "name": "Fmt",
+        "data": "[catalog.format]"
+      }
+    ],
+    "properties": {
+      "urn:atlas:ontology:atlas-common:Description": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Descr]"
+        }
+      ],
+      "urn:atlas:ontology:atlas-common:UOM": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Unit]"
+        }
+      ],
+      "urn:atlas:ontology:atlas-common:Format": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Fmt]"
+        }
+      ],
+      "urn:atlas:ontology:atlas-common:Data": [
+        {
+          "type": "BoundStrategy",
+          "bindingPath": "historian-proxa/Proxa ZLD/[Tag]"
+        }
+      ]
+    }
+  },
+  {
+    "id": "tags-RO-FeedPressure",
+    "name": "RO FeedPressure tags",
+    "type": "urn:atlas:ontology:atlas-common:AnalogTag",
+    "instanceId": "RO-[Num]-FeedPressure",
+    "label": "[Descr]",
+    "sources": {
+      "catalog": {
+        "bindingPath": "historian-proxa/Proxa ZLD",
+        "transforms": {
+          "name": {
+            "regex": "^210-PIT-(?<Num>1|2|3)3\\.PV$"
+          },
+          "uom": {
+            "regex": "\"1\"\\s*:\\s*\"(?<Unit>[^\"]*)\""
+          }
+        }
+      }
+    },
+    "map": [
+      {
+        "name": "Num",
+        "data": "[catalog.Num]"
+      },
+      {
+        "name": "Tag",
+        "data": "[catalog.name]"
+      },
+      {
+        "name": "Descr",
+        "data": "[catalog.description]"
+      },
+      {
+        "name": "Unit",
+        "data": "[catalog.Unit]"
+      },
+      {
+        "name": "Fmt",
+        "data": "[catalog.format]"
+      }
+    ],
+    "properties": {
+      "urn:atlas:ontology:atlas-common:Description": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Descr]"
+        }
+      ],
+      "urn:atlas:ontology:atlas-common:UOM": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Unit]"
+        }
+      ],
+      "urn:atlas:ontology:atlas-common:Format": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Fmt]"
+        }
+      ],
+      "urn:atlas:ontology:atlas-common:Data": [
+        {
+          "type": "BoundStrategy",
+          "bindingPath": "historian-proxa/Proxa ZLD/[Tag]"
+        }
+      ]
+    }
+  },
+  {
+    "id": "tags-RO-DifferentialPressure",
+    "name": "RO DifferentialPressure tags",
+    "type": "urn:atlas:ontology:atlas-common:AnalogTag",
+    "instanceId": "RO-[Num]-DifferentialPressure",
+    "label": "[Descr]",
+    "sources": {
+      "catalog": {
+        "bindingPath": "historian-proxa/Proxa ZLD",
+        "transforms": {
+          "name": {
+            "regex": "^210-PDIT-(?<Num>1|2|3)4\\.PV$"
+          },
+          "uom": {
+            "regex": "\"1\"\\s*:\\s*\"(?<Unit>[^\"]*)\""
+          }
+        }
+      }
+    },
+    "map": [
+      {
+        "name": "Num",
+        "data": "[catalog.Num]"
+      },
+      {
+        "name": "Tag",
+        "data": "[catalog.name]"
+      },
+      {
+        "name": "Descr",
+        "data": "[catalog.description]"
+      },
+      {
+        "name": "Unit",
+        "data": "[catalog.Unit]"
+      },
+      {
+        "name": "Fmt",
+        "data": "[catalog.format]"
+      }
+    ],
+    "properties": {
+      "urn:atlas:ontology:atlas-common:Description": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Descr]"
+        }
+      ],
+      "urn:atlas:ontology:atlas-common:UOM": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Unit]"
+        }
+      ],
+      "urn:atlas:ontology:atlas-common:Format": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Fmt]"
+        }
+      ],
+      "urn:atlas:ontology:atlas-common:Data": [
+        {
+          "type": "BoundStrategy",
+          "bindingPath": "historian-proxa/Proxa ZLD/[Tag]"
+        }
+      ]
+    }
+  },
+  {
+    "id": "tags-RO-PermeateTotal",
+    "name": "RO PermeateTotal tags",
+    "type": "urn:atlas:ontology:atlas-common:AnalogTag",
+    "instanceId": "RO-[Num]-PermeateTotal",
+    "label": "[Descr]",
+    "sources": {
+      "catalog": {
+        "bindingPath": "historian-proxa/Proxa ZLD",
+        "transforms": {
+          "name": {
+            "regex": "^210-FQ-(?<Num>1|2|3)9\\.PV$"
+          },
+          "uom": {
+            "regex": "\"1\"\\s*:\\s*\"(?<Unit>[^\"]*)\""
+          }
+        }
+      }
+    },
+    "map": [
+      {
+        "name": "Num",
+        "data": "[catalog.Num]"
+      },
+      {
+        "name": "Tag",
+        "data": "[catalog.name]"
+      },
+      {
+        "name": "Descr",
+        "data": "[catalog.description]"
+      },
+      {
+        "name": "Unit",
+        "data": "[catalog.Unit]"
+      },
+      {
+        "name": "Fmt",
+        "data": "[catalog.format]"
+      }
+    ],
+    "properties": {
+      "urn:atlas:ontology:atlas-common:Description": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Descr]"
+        }
+      ],
+      "urn:atlas:ontology:atlas-common:UOM": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Unit]"
+        }
+      ],
+      "urn:atlas:ontology:atlas-common:Format": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Fmt]"
+        }
+      ],
+      "urn:atlas:ontology:atlas-common:Data": [
+        {
+          "type": "BoundStrategy",
+          "bindingPath": "historian-proxa/Proxa ZLD/[Tag]"
+        }
+      ]
+    }
+  },
+  {
+    "id": "containsTag-RO-ROTrainState",
+    "name": "RO contains State tag",
+    "type": "urn:atlas:ontology:isa95-equipment:equipmentContainsTag",
+    "instanceId": "containsTag-RO-[Num]-ROTrainState",
+    "sources": {
+      "catalog": {
+        "bindingPath": "historian-proxa/Proxa ZLD",
+        "transforms": {
+          "name": {
+            "regex": "^RO0(?<Num>1|2|3)\\.State$"
+          }
+        }
+      }
+    },
+    "map": [
+      {
+        "name": "Num",
+        "data": "[catalog.Num]"
+      }
+    ],
+    "source": "RO-[Num]",
+    "target": "RO-[Num]-ROTrainState"
+  },
+  {
+    "id": "containsTag-RO-FeedFlow",
+    "name": "RO contains FeedFlow tag",
+    "type": "urn:atlas:ontology:isa95-equipment:equipmentContainsTag",
+    "instanceId": "containsTag-RO-[Num]-FeedFlow",
+    "sources": {
+      "catalog": {
+        "bindingPath": "historian-proxa/Proxa ZLD",
+        "transforms": {
+          "name": {
+            "regex": "^210-FIT-(?<Num>1|2|3)1\\.PV$"
+          }
+        }
+      }
+    },
+    "map": [
+      {
+        "name": "Num",
+        "data": "[catalog.Num]"
+      }
+    ],
+    "source": "RO-[Num]",
+    "target": "RO-[Num]-FeedFlow"
+  },
+  {
+    "id": "containsTag-RO-PermeateFlow",
+    "name": "RO contains PermeateFlow tag",
+    "type": "urn:atlas:ontology:isa95-equipment:equipmentContainsTag",
+    "instanceId": "containsTag-RO-[Num]-PermeateFlow",
+    "sources": {
+      "catalog": {
+        "bindingPath": "historian-proxa/Proxa ZLD",
+        "transforms": {
+          "name": {
+            "regex": "^210-FIT-(?<Num>1|2|3)2\\.PV$"
+          }
+        }
+      }
+    },
+    "map": [
+      {
+        "name": "Num",
+        "data": "[catalog.Num]"
+      }
+    ],
+    "source": "RO-[Num]",
+    "target": "RO-[Num]-PermeateFlow"
+  },
+  {
+    "id": "containsTag-RO-FeedPressure",
+    "name": "RO contains FeedPressure tag",
+    "type": "urn:atlas:ontology:isa95-equipment:equipmentContainsTag",
+    "instanceId": "containsTag-RO-[Num]-FeedPressure",
+    "sources": {
+      "catalog": {
+        "bindingPath": "historian-proxa/Proxa ZLD",
+        "transforms": {
+          "name": {
+            "regex": "^210-PIT-(?<Num>1|2|3)3\\.PV$"
+          }
+        }
+      }
+    },
+    "map": [
+      {
+        "name": "Num",
+        "data": "[catalog.Num]"
+      }
+    ],
+    "source": "RO-[Num]",
+    "target": "RO-[Num]-FeedPressure"
+  },
+  {
+    "id": "containsTag-RO-DifferentialPressure",
+    "name": "RO contains DifferentialPressure tag",
+    "type": "urn:atlas:ontology:isa95-equipment:equipmentContainsTag",
+    "instanceId": "containsTag-RO-[Num]-DifferentialPressure",
+    "sources": {
+      "catalog": {
+        "bindingPath": "historian-proxa/Proxa ZLD",
+        "transforms": {
+          "name": {
+            "regex": "^210-PDIT-(?<Num>1|2|3)4\\.PV$"
+          }
+        }
+      }
+    },
+    "map": [
+      {
+        "name": "Num",
+        "data": "[catalog.Num]"
+      }
+    ],
+    "source": "RO-[Num]",
+    "target": "RO-[Num]-DifferentialPressure"
+  },
+  {
+    "id": "containsTag-RO-PermeateTotal",
+    "name": "RO contains PermeateTotal tag",
+    "type": "urn:atlas:ontology:isa95-equipment:equipmentContainsTag",
+    "instanceId": "containsTag-RO-[Num]-PermeateTotal",
+    "sources": {
+      "catalog": {
+        "bindingPath": "historian-proxa/Proxa ZLD",
+        "transforms": {
+          "name": {
+            "regex": "^210-FQ-(?<Num>1|2|3)9\\.PV$"
+          }
+        }
+      }
+    },
+    "map": [
+      {
+        "name": "Num",
+        "data": "[catalog.Num]"
+      }
+    ],
+    "source": "RO-[Num]",
+    "target": "RO-[Num]-PermeateTotal"
+  },
+  {
+    "id": "tags-BC-BrineConcentratorState",
+    "name": "BC State tags",
+    "type": "urn:atlas:ontology:atlas-common:IntegerTag",
+    "instanceId": "BC-[Num]-BrineConcentratorState",
+    "label": "[Descr]",
+    "sources": {
+      "catalog": {
+        "bindingPath": "historian-proxa/Proxa ZLD",
+        "transforms": {
+          "name": {
+            "regex": "^BC0(?<Num>1)\\.State$"
+          }
+        }
+      }
+    },
+    "map": [
+      {
+        "name": "Num",
+        "data": "[catalog.Num]"
+      },
+      {
+        "name": "Tag",
+        "data": "[catalog.name]"
+      },
+      {
+        "name": "Descr",
+        "data": "[catalog.description]"
+      },
+      {
+        "name": "Fmt",
+        "data": "[catalog.format]"
+      }
+    ],
+    "properties": {
+      "urn:atlas:ontology:atlas-common:Description": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Descr]"
+        }
+      ],
+      "urn:atlas:ontology:atlas-common:Format": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Fmt]"
+        }
+      ],
+      "urn:atlas:ontology:atlas-common:Data": [
+        {
+          "type": "BoundStrategy",
+          "bindingPath": "historian-proxa/Proxa ZLD/[Tag]"
+        }
+      ]
+    }
+  },
+  {
+    "id": "tags-BC-FeedFlow",
+    "name": "BC FeedFlow tags",
+    "type": "urn:atlas:ontology:atlas-common:AnalogTag",
+    "instanceId": "BC-[Num]-FeedFlow",
+    "label": "[Descr]",
+    "sources": {
+      "catalog": {
+        "bindingPath": "historian-proxa/Proxa ZLD",
+        "transforms": {
+          "name": {
+            "regex": "^310-FIT-(?<Num>1)1\\.PV$"
+          },
+          "uom": {
+            "regex": "\"1\"\\s*:\\s*\"(?<Unit>[^\"]*)\""
+          }
+        }
+      }
+    },
+    "map": [
+      {
+        "name": "Num",
+        "data": "[catalog.Num]"
+      },
+      {
+        "name": "Tag",
+        "data": "[catalog.name]"
+      },
+      {
+        "name": "Descr",
+        "data": "[catalog.description]"
+      },
+      {
+        "name": "Unit",
+        "data": "[catalog.Unit]"
+      },
+      {
+        "name": "Fmt",
+        "data": "[catalog.format]"
+      }
+    ],
+    "properties": {
+      "urn:atlas:ontology:atlas-common:Description": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Descr]"
+        }
+      ],
+      "urn:atlas:ontology:atlas-common:UOM": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Unit]"
+        }
+      ],
+      "urn:atlas:ontology:atlas-common:Format": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Fmt]"
+        }
+      ],
+      "urn:atlas:ontology:atlas-common:Data": [
+        {
+          "type": "BoundStrategy",
+          "bindingPath": "historian-proxa/Proxa ZLD/[Tag]"
+        }
+      ]
+    }
+  },
+  {
+    "id": "tags-BC-DistillateFlow",
+    "name": "BC DistillateFlow tags",
+    "type": "urn:atlas:ontology:atlas-common:AnalogTag",
+    "instanceId": "BC-[Num]-DistillateFlow",
+    "label": "[Descr]",
+    "sources": {
+      "catalog": {
+        "bindingPath": "historian-proxa/Proxa ZLD",
+        "transforms": {
+          "name": {
+            "regex": "^310-FIT-(?<Num>1)2\\.PV$"
+          },
+          "uom": {
+            "regex": "\"1\"\\s*:\\s*\"(?<Unit>[^\"]*)\""
+          }
+        }
+      }
+    },
+    "map": [
+      {
+        "name": "Num",
+        "data": "[catalog.Num]"
+      },
+      {
+        "name": "Tag",
+        "data": "[catalog.name]"
+      },
+      {
+        "name": "Descr",
+        "data": "[catalog.description]"
+      },
+      {
+        "name": "Unit",
+        "data": "[catalog.Unit]"
+      },
+      {
+        "name": "Fmt",
+        "data": "[catalog.format]"
+      }
+    ],
+    "properties": {
+      "urn:atlas:ontology:atlas-common:Description": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Descr]"
+        }
+      ],
+      "urn:atlas:ontology:atlas-common:UOM": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Unit]"
+        }
+      ],
+      "urn:atlas:ontology:atlas-common:Format": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Fmt]"
+        }
+      ],
+      "urn:atlas:ontology:atlas-common:Data": [
+        {
+          "type": "BoundStrategy",
+          "bindingPath": "historian-proxa/Proxa ZLD/[Tag]"
+        }
+      ]
+    }
+  },
+  {
+    "id": "tags-BC-ConcentrateTDS",
+    "name": "BC ConcentrateTDS tags",
+    "type": "urn:atlas:ontology:atlas-common:AnalogTag",
+    "instanceId": "BC-[Num]-ConcentrateTDS",
+    "label": "[Descr]",
+    "sources": {
+      "catalog": {
+        "bindingPath": "historian-proxa/Proxa ZLD",
+        "transforms": {
+          "name": {
+            "regex": "^310-AIT-(?<Num>1)3\\.PV$"
+          },
+          "uom": {
+            "regex": "\"1\"\\s*:\\s*\"(?<Unit>[^\"]*)\""
+          }
+        }
+      }
+    },
+    "map": [
+      {
+        "name": "Num",
+        "data": "[catalog.Num]"
+      },
+      {
+        "name": "Tag",
+        "data": "[catalog.name]"
+      },
+      {
+        "name": "Descr",
+        "data": "[catalog.description]"
+      },
+      {
+        "name": "Unit",
+        "data": "[catalog.Unit]"
+      },
+      {
+        "name": "Fmt",
+        "data": "[catalog.format]"
+      }
+    ],
+    "properties": {
+      "urn:atlas:ontology:atlas-common:Description": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Descr]"
+        }
+      ],
+      "urn:atlas:ontology:atlas-common:UOM": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Unit]"
+        }
+      ],
+      "urn:atlas:ontology:atlas-common:Format": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Fmt]"
+        }
+      ],
+      "urn:atlas:ontology:atlas-common:Data": [
+        {
+          "type": "BoundStrategy",
+          "bindingPath": "historian-proxa/Proxa ZLD/[Tag]"
+        }
+      ]
+    }
+  },
+  {
+    "id": "containsTag-BC-BrineConcentratorState",
+    "name": "BC contains State tag",
+    "type": "urn:atlas:ontology:isa95-equipment:equipmentContainsTag",
+    "instanceId": "containsTag-BC-[Num]-BrineConcentratorState",
+    "sources": {
+      "catalog": {
+        "bindingPath": "historian-proxa/Proxa ZLD",
+        "transforms": {
+          "name": {
+            "regex": "^BC0(?<Num>1)\\.State$"
+          }
+        }
+      }
+    },
+    "map": [
+      {
+        "name": "Num",
+        "data": "[catalog.Num]"
+      }
+    ],
+    "source": "BC-[Num]",
+    "target": "BC-[Num]-BrineConcentratorState"
+  },
+  {
+    "id": "containsTag-BC-FeedFlow",
+    "name": "BC contains FeedFlow tag",
+    "type": "urn:atlas:ontology:isa95-equipment:equipmentContainsTag",
+    "instanceId": "containsTag-BC-[Num]-FeedFlow",
+    "sources": {
+      "catalog": {
+        "bindingPath": "historian-proxa/Proxa ZLD",
+        "transforms": {
+          "name": {
+            "regex": "^310-FIT-(?<Num>1)1\\.PV$"
+          }
+        }
+      }
+    },
+    "map": [
+      {
+        "name": "Num",
+        "data": "[catalog.Num]"
+      }
+    ],
+    "source": "BC-[Num]",
+    "target": "BC-[Num]-FeedFlow"
+  },
+  {
+    "id": "containsTag-BC-DistillateFlow",
+    "name": "BC contains DistillateFlow tag",
+    "type": "urn:atlas:ontology:isa95-equipment:equipmentContainsTag",
+    "instanceId": "containsTag-BC-[Num]-DistillateFlow",
+    "sources": {
+      "catalog": {
+        "bindingPath": "historian-proxa/Proxa ZLD",
+        "transforms": {
+          "name": {
+            "regex": "^310-FIT-(?<Num>1)2\\.PV$"
+          }
+        }
+      }
+    },
+    "map": [
+      {
+        "name": "Num",
+        "data": "[catalog.Num]"
+      }
+    ],
+    "source": "BC-[Num]",
+    "target": "BC-[Num]-DistillateFlow"
+  },
+  {
+    "id": "containsTag-BC-ConcentrateTDS",
+    "name": "BC contains ConcentrateTDS tag",
+    "type": "urn:atlas:ontology:isa95-equipment:equipmentContainsTag",
+    "instanceId": "containsTag-BC-[Num]-ConcentrateTDS",
+    "sources": {
+      "catalog": {
+        "bindingPath": "historian-proxa/Proxa ZLD",
+        "transforms": {
+          "name": {
+            "regex": "^310-AIT-(?<Num>1)3\\.PV$"
+          }
+        }
+      }
+    },
+    "map": [
+      {
+        "name": "Num",
+        "data": "[catalog.Num]"
+      }
+    ],
+    "source": "BC-[Num]",
+    "target": "BC-[Num]-ConcentrateTDS"
+  },
+  {
+    "id": "tags-CR-CrystallizerState",
+    "name": "CR State tags",
+    "type": "urn:atlas:ontology:atlas-common:IntegerTag",
+    "instanceId": "CR-[Num]-CrystallizerState",
+    "label": "[Descr]",
+    "sources": {
+      "catalog": {
+        "bindingPath": "historian-proxa/Proxa ZLD",
+        "transforms": {
+          "name": {
+            "regex": "^CR0(?<Num>1)\\.State$"
+          }
+        }
+      }
+    },
+    "map": [
+      {
+        "name": "Num",
+        "data": "[catalog.Num]"
+      },
+      {
+        "name": "Tag",
+        "data": "[catalog.name]"
+      },
+      {
+        "name": "Descr",
+        "data": "[catalog.description]"
+      },
+      {
+        "name": "Fmt",
+        "data": "[catalog.format]"
+      }
+    ],
+    "properties": {
+      "urn:atlas:ontology:atlas-common:Description": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Descr]"
+        }
+      ],
+      "urn:atlas:ontology:atlas-common:Format": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Fmt]"
+        }
+      ],
+      "urn:atlas:ontology:atlas-common:Data": [
+        {
+          "type": "BoundStrategy",
+          "bindingPath": "historian-proxa/Proxa ZLD/[Tag]"
+        }
+      ]
+    }
+  },
+  {
+    "id": "tags-CR-FeedFlow",
+    "name": "CR FeedFlow tags",
+    "type": "urn:atlas:ontology:atlas-common:AnalogTag",
+    "instanceId": "CR-[Num]-FeedFlow",
+    "label": "[Descr]",
+    "sources": {
+      "catalog": {
+        "bindingPath": "historian-proxa/Proxa ZLD",
+        "transforms": {
+          "name": {
+            "regex": "^320-FIT-(?<Num>1)1\\.PV$"
+          },
+          "uom": {
+            "regex": "\"1\"\\s*:\\s*\"(?<Unit>[^\"]*)\""
+          }
+        }
+      }
+    },
+    "map": [
+      {
+        "name": "Num",
+        "data": "[catalog.Num]"
+      },
+      {
+        "name": "Tag",
+        "data": "[catalog.name]"
+      },
+      {
+        "name": "Descr",
+        "data": "[catalog.description]"
+      },
+      {
+        "name": "Unit",
+        "data": "[catalog.Unit]"
+      },
+      {
+        "name": "Fmt",
+        "data": "[catalog.format]"
+      }
+    ],
+    "properties": {
+      "urn:atlas:ontology:atlas-common:Description": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Descr]"
+        }
+      ],
+      "urn:atlas:ontology:atlas-common:UOM": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Unit]"
+        }
+      ],
+      "urn:atlas:ontology:atlas-common:Format": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Fmt]"
+        }
+      ],
+      "urn:atlas:ontology:atlas-common:Data": [
+        {
+          "type": "BoundStrategy",
+          "bindingPath": "historian-proxa/Proxa ZLD/[Tag]"
+        }
+      ]
+    }
+  },
+  {
+    "id": "tags-CR-SaltProduction",
+    "name": "CR SaltProduction tags",
+    "type": "urn:atlas:ontology:atlas-common:AnalogTag",
+    "instanceId": "CR-[Num]-SaltProduction",
+    "label": "[Descr]",
+    "sources": {
+      "catalog": {
+        "bindingPath": "historian-proxa/Proxa ZLD",
+        "transforms": {
+          "name": {
+            "regex": "^320-WIT-(?<Num>1)3\\.PV$"
+          },
+          "uom": {
+            "regex": "\"1\"\\s*:\\s*\"(?<Unit>[^\"]*)\""
+          }
+        }
+      }
+    },
+    "map": [
+      {
+        "name": "Num",
+        "data": "[catalog.Num]"
+      },
+      {
+        "name": "Tag",
+        "data": "[catalog.name]"
+      },
+      {
+        "name": "Descr",
+        "data": "[catalog.description]"
+      },
+      {
+        "name": "Unit",
+        "data": "[catalog.Unit]"
+      },
+      {
+        "name": "Fmt",
+        "data": "[catalog.format]"
+      }
+    ],
+    "properties": {
+      "urn:atlas:ontology:atlas-common:Description": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Descr]"
+        }
+      ],
+      "urn:atlas:ontology:atlas-common:UOM": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Unit]"
+        }
+      ],
+      "urn:atlas:ontology:atlas-common:Format": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Fmt]"
+        }
+      ],
+      "urn:atlas:ontology:atlas-common:Data": [
+        {
+          "type": "BoundStrategy",
+          "bindingPath": "historian-proxa/Proxa ZLD/[Tag]"
+        }
+      ]
+    }
+  },
+  {
+    "id": "tags-CR-Level",
+    "name": "CR Level tags",
+    "type": "urn:atlas:ontology:atlas-common:AnalogTag",
+    "instanceId": "CR-[Num]-Level",
+    "label": "[Descr]",
+    "sources": {
+      "catalog": {
+        "bindingPath": "historian-proxa/Proxa ZLD",
+        "transforms": {
+          "name": {
+            "regex": "^320-LIT-(?<Num>1)6\\.PV$"
+          },
+          "uom": {
+            "regex": "\"1\"\\s*:\\s*\"(?<Unit>[^\"]*)\""
+          }
+        }
+      }
+    },
+    "map": [
+      {
+        "name": "Num",
+        "data": "[catalog.Num]"
+      },
+      {
+        "name": "Tag",
+        "data": "[catalog.name]"
+      },
+      {
+        "name": "Descr",
+        "data": "[catalog.description]"
+      },
+      {
+        "name": "Unit",
+        "data": "[catalog.Unit]"
+      },
+      {
+        "name": "Fmt",
+        "data": "[catalog.format]"
+      }
+    ],
+    "properties": {
+      "urn:atlas:ontology:atlas-common:Description": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Descr]"
+        }
+      ],
+      "urn:atlas:ontology:atlas-common:UOM": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Unit]"
+        }
+      ],
+      "urn:atlas:ontology:atlas-common:Format": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Fmt]"
+        }
+      ],
+      "urn:atlas:ontology:atlas-common:Data": [
+        {
+          "type": "BoundStrategy",
+          "bindingPath": "historian-proxa/Proxa ZLD/[Tag]"
+        }
+      ]
+    }
+  },
+  {
+    "id": "containsTag-CR-CrystallizerState",
+    "name": "CR contains State tag",
+    "type": "urn:atlas:ontology:isa95-equipment:equipmentContainsTag",
+    "instanceId": "containsTag-CR-[Num]-CrystallizerState",
+    "sources": {
+      "catalog": {
+        "bindingPath": "historian-proxa/Proxa ZLD",
+        "transforms": {
+          "name": {
+            "regex": "^CR0(?<Num>1)\\.State$"
+          }
+        }
+      }
+    },
+    "map": [
+      {
+        "name": "Num",
+        "data": "[catalog.Num]"
+      }
+    ],
+    "source": "CR-[Num]",
+    "target": "CR-[Num]-CrystallizerState"
+  },
+  {
+    "id": "containsTag-CR-FeedFlow",
+    "name": "CR contains FeedFlow tag",
+    "type": "urn:atlas:ontology:isa95-equipment:equipmentContainsTag",
+    "instanceId": "containsTag-CR-[Num]-FeedFlow",
+    "sources": {
+      "catalog": {
+        "bindingPath": "historian-proxa/Proxa ZLD",
+        "transforms": {
+          "name": {
+            "regex": "^320-FIT-(?<Num>1)1\\.PV$"
+          }
+        }
+      }
+    },
+    "map": [
+      {
+        "name": "Num",
+        "data": "[catalog.Num]"
+      }
+    ],
+    "source": "CR-[Num]",
+    "target": "CR-[Num]-FeedFlow"
+  },
+  {
+    "id": "containsTag-CR-SaltProduction",
+    "name": "CR contains SaltProduction tag",
+    "type": "urn:atlas:ontology:isa95-equipment:equipmentContainsTag",
+    "instanceId": "containsTag-CR-[Num]-SaltProduction",
+    "sources": {
+      "catalog": {
+        "bindingPath": "historian-proxa/Proxa ZLD",
+        "transforms": {
+          "name": {
+            "regex": "^320-WIT-(?<Num>1)3\\.PV$"
+          }
+        }
+      }
+    },
+    "map": [
+      {
+        "name": "Num",
+        "data": "[catalog.Num]"
+      }
+    ],
+    "source": "CR-[Num]",
+    "target": "CR-[Num]-SaltProduction"
+  },
+  {
+    "id": "containsTag-CR-Level",
+    "name": "CR contains Level tag",
+    "type": "urn:atlas:ontology:isa95-equipment:equipmentContainsTag",
+    "instanceId": "containsTag-CR-[Num]-Level",
+    "sources": {
+      "catalog": {
+        "bindingPath": "historian-proxa/Proxa ZLD",
+        "transforms": {
+          "name": {
+            "regex": "^320-LIT-(?<Num>1)6\\.PV$"
+          }
+        }
+      }
+    },
+    "map": [
+      {
+        "name": "Num",
+        "data": "[catalog.Num]"
+      }
+    ],
+    "source": "CR-[Num]",
+    "target": "CR-[Num]-Level"
+  }
+]

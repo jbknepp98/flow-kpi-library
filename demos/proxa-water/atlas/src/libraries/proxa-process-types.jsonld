@@ -1,0 +1,883 @@
+{
+  "@context": [
+    "atlas-core.jsonld",
+    "atlas-common.jsonld",
+    "isa95-equipment.jsonld",
+    {
+      "proxa-process-types": "urn:atlas:ontology:proxa-process-types:"
+    }
+  ],
+  "@graph": [
+    {
+      "@id": "urn:atlas:ontology:proxa-process-types",
+      "@type": "owl:Ontology",
+      "rdfs:label": "Proxa Process Types",
+      "rdfs:comment": "Treatment process types for a mine water reclamation plant with a zero liquid discharge train: UF pretreatment, RO desalination, brine concentration and crystallisation, plus the water flow topology."
+    },
+    {
+      "@id": "proxa-process-types:UFSkidStateEnum",
+      "@type": "owl:Class",
+      "rdfs:label": "UF Skid State",
+      "rdfs:comment": "Operating state of a uf skid, as the integer code its State tag carries.",
+      "rdfs:subClassOf": [
+        {
+          "@id": "atlas:NodeBase"
+        },
+        {
+          "@id": "atlas:EnumerationType"
+        }
+      ],
+      "enumKeyType": "xsd:long",
+      "enumMembers": [
+        {
+          "rdfs:label": "Standby",
+          "enumKey": {
+            "@type": "xsd:long",
+            "@value": "0"
+          },
+          "enumName": "Standby"
+        },
+        {
+          "rdfs:label": "Filtration",
+          "enumKey": {
+            "@type": "xsd:long",
+            "@value": "20"
+          },
+          "enumName": "Filtration"
+        },
+        {
+          "rdfs:label": "Backwash",
+          "enumKey": {
+            "@type": "xsd:long",
+            "@value": "30"
+          },
+          "enumName": "Backwash"
+        },
+        {
+          "rdfs:label": "Chemically enhanced backwash",
+          "enumKey": {
+            "@type": "xsd:long",
+            "@value": "40"
+          },
+          "enumName": "ChemicallyEnhancedBackwash"
+        }
+      ]
+    },
+    {
+      "@id": "proxa-process-types:ROTrainStateEnum",
+      "@type": "owl:Class",
+      "rdfs:label": "RO Train State",
+      "rdfs:comment": "Operating state of a ro train, as the integer code its State tag carries.",
+      "rdfs:subClassOf": [
+        {
+          "@id": "atlas:NodeBase"
+        },
+        {
+          "@id": "atlas:EnumerationType"
+        }
+      ],
+      "enumKeyType": "xsd:long",
+      "enumMembers": [
+        {
+          "rdfs:label": "Offline",
+          "enumKey": {
+            "@type": "xsd:long",
+            "@value": "0"
+          },
+          "enumName": "Offline"
+        },
+        {
+          "rdfs:label": "Flush and startup",
+          "enumKey": {
+            "@type": "xsd:long",
+            "@value": "10"
+          },
+          "enumName": "FlushAndStartup"
+        },
+        {
+          "rdfs:label": "Production",
+          "enumKey": {
+            "@type": "xsd:long",
+            "@value": "20"
+          },
+          "enumName": "Production"
+        },
+        {
+          "rdfs:label": "High differential pressure",
+          "enumKey": {
+            "@type": "xsd:long",
+            "@value": "25"
+          },
+          "enumName": "HighDifferentialPressure"
+        },
+        {
+          "rdfs:label": "Clean-in-place",
+          "enumKey": {
+            "@type": "xsd:long",
+            "@value": "30"
+          },
+          "enumName": "CleanInPlace"
+        }
+      ]
+    },
+    {
+      "@id": "proxa-process-types:BrineConcentratorStateEnum",
+      "@type": "owl:Class",
+      "rdfs:label": "Brine Concentrator State",
+      "rdfs:comment": "Operating state of a brine concentrator, as the integer code its State tag carries.",
+      "rdfs:subClassOf": [
+        {
+          "@id": "atlas:NodeBase"
+        },
+        {
+          "@id": "atlas:EnumerationType"
+        }
+      ],
+      "enumKeyType": "xsd:long",
+      "enumMembers": [
+        {
+          "rdfs:label": "Standby",
+          "enumKey": {
+            "@type": "xsd:long",
+            "@value": "0"
+          },
+          "enumName": "Standby"
+        },
+        {
+          "rdfs:label": "Heat-up",
+          "enumKey": {
+            "@type": "xsd:long",
+            "@value": "10"
+          },
+          "enumName": "HeatUp"
+        },
+        {
+          "rdfs:label": "Concentrating",
+          "enumKey": {
+            "@type": "xsd:long",
+            "@value": "20"
+          },
+          "enumName": "Concentrating"
+        },
+        {
+          "rdfs:label": "Scaling upset",
+          "enumKey": {
+            "@type": "xsd:long",
+            "@value": "25"
+          },
+          "enumName": "ScalingUpset"
+        },
+        {
+          "rdfs:label": "Wash",
+          "enumKey": {
+            "@type": "xsd:long",
+            "@value": "30"
+          },
+          "enumName": "Wash"
+        }
+      ]
+    },
+    {
+      "@id": "proxa-process-types:CrystallizerStateEnum",
+      "@type": "owl:Class",
+      "rdfs:label": "Crystallizer State",
+      "rdfs:comment": "Operating state of a crystallizer, as the integer code its State tag carries.",
+      "rdfs:subClassOf": [
+        {
+          "@id": "atlas:NodeBase"
+        },
+        {
+          "@id": "atlas:EnumerationType"
+        }
+      ],
+      "enumKeyType": "xsd:long",
+      "enumMembers": [
+        {
+          "rdfs:label": "Standby",
+          "enumKey": {
+            "@type": "xsd:long",
+            "@value": "0"
+          },
+          "enumName": "Standby"
+        },
+        {
+          "rdfs:label": "Startup",
+          "enumKey": {
+            "@type": "xsd:long",
+            "@value": "10"
+          },
+          "enumName": "Startup"
+        },
+        {
+          "rdfs:label": "Crystallizing",
+          "enumKey": {
+            "@type": "xsd:long",
+            "@value": "20"
+          },
+          "enumName": "Crystallizing"
+        },
+        {
+          "rdfs:label": "Boil-out",
+          "enumKey": {
+            "@type": "xsd:long",
+            "@value": "30"
+          },
+          "enumName": "BoilOut"
+        }
+      ]
+    },
+    {
+      "@id": "proxa-process-types:UFSkidState",
+      "@type": "owl:ObjectProperty",
+      "rdfs:label": "UF Skid State",
+      "rdfs:comment": "Operating state of the UF skid; Value is a UFSkidStateEnum code.",
+      "rdfs:range": {
+        "@type": "owl:Class",
+        "owl:intersectionOf": {
+          "@list": [
+            {
+              "@id": "atlas-common:TVQ"
+            },
+            {
+              "@type": "owl:Restriction",
+              "owl:onProperty": {
+                "@id": "atlas-common:Value"
+              },
+              "owl:allValuesFrom": {
+                "@id": "xsd:long"
+              },
+              "enumType": "proxa-process-types:UFSkidStateEnum"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "@id": "proxa-process-types:ROTrainState",
+      "@type": "owl:ObjectProperty",
+      "rdfs:label": "RO Train State",
+      "rdfs:comment": "Operating state of the RO train; Value is a ROTrainStateEnum code.",
+      "rdfs:range": {
+        "@type": "owl:Class",
+        "owl:intersectionOf": {
+          "@list": [
+            {
+              "@id": "atlas-common:TVQ"
+            },
+            {
+              "@type": "owl:Restriction",
+              "owl:onProperty": {
+                "@id": "atlas-common:Value"
+              },
+              "owl:allValuesFrom": {
+                "@id": "xsd:long"
+              },
+              "enumType": "proxa-process-types:ROTrainStateEnum"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "@id": "proxa-process-types:BrineConcentratorState",
+      "@type": "owl:ObjectProperty",
+      "rdfs:label": "Brine Concentrator State",
+      "rdfs:comment": "Value is a BrineConcentratorStateEnum code.",
+      "rdfs:range": {
+        "@type": "owl:Class",
+        "owl:intersectionOf": {
+          "@list": [
+            {
+              "@id": "atlas-common:TVQ"
+            },
+            {
+              "@type": "owl:Restriction",
+              "owl:onProperty": {
+                "@id": "atlas-common:Value"
+              },
+              "owl:allValuesFrom": {
+                "@id": "xsd:long"
+              },
+              "enumType": "proxa-process-types:BrineConcentratorStateEnum"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "@id": "proxa-process-types:CrystallizerState",
+      "@type": "owl:ObjectProperty",
+      "rdfs:label": "Crystallizer State",
+      "rdfs:comment": "Value is a CrystallizerStateEnum code.",
+      "rdfs:range": {
+        "@type": "owl:Class",
+        "owl:intersectionOf": {
+          "@list": [
+            {
+              "@id": "atlas-common:TVQ"
+            },
+            {
+              "@type": "owl:Restriction",
+              "owl:onProperty": {
+                "@id": "atlas-common:Value"
+              },
+              "owl:allValuesFrom": {
+                "@id": "xsd:long"
+              },
+              "enumType": "proxa-process-types:CrystallizerStateEnum"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "@id": "proxa-process-types:FiltrateFlow",
+      "@type": "owl:ObjectProperty",
+      "rdfs:label": "Filtrate Flow",
+      "rdfs:comment": "UF filtrate flow (m3/h).",
+      "rdfs:range": {
+        "@type": "owl:Class",
+        "owl:intersectionOf": {
+          "@list": [
+            {
+              "@id": "atlas-common:TVQ"
+            },
+            {
+              "@type": "owl:Restriction",
+              "owl:onProperty": {
+                "@id": "atlas-common:Value"
+              },
+              "owl:allValuesFrom": {
+                "@id": "xsd:double"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "@id": "proxa-process-types:TransmembranePressure",
+      "@type": "owl:ObjectProperty",
+      "rdfs:label": "Transmembrane Pressure",
+      "rdfs:comment": "UF transmembrane pressure (kPa). Climbs through each filtration run; the floor creeping up is irreversible fouling.",
+      "rdfs:range": {
+        "@type": "owl:Class",
+        "owl:intersectionOf": {
+          "@list": [
+            {
+              "@id": "atlas-common:TVQ"
+            },
+            {
+              "@type": "owl:Restriction",
+              "owl:onProperty": {
+                "@id": "atlas-common:Value"
+              },
+              "owl:allValuesFrom": {
+                "@id": "xsd:double"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "@id": "proxa-process-types:FeedFlow",
+      "@type": "owl:ObjectProperty",
+      "rdfs:label": "Feed Flow",
+      "rdfs:comment": "Flow into the unit (m3/h).",
+      "rdfs:range": {
+        "@type": "owl:Class",
+        "owl:intersectionOf": {
+          "@list": [
+            {
+              "@id": "atlas-common:TVQ"
+            },
+            {
+              "@type": "owl:Restriction",
+              "owl:onProperty": {
+                "@id": "atlas-common:Value"
+              },
+              "owl:allValuesFrom": {
+                "@id": "xsd:double"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "@id": "proxa-process-types:PermeateFlow",
+      "@type": "owl:ObjectProperty",
+      "rdfs:label": "Permeate Flow",
+      "rdfs:comment": "RO permeate flow (m3/h). Recovery is permeate over feed.",
+      "rdfs:range": {
+        "@type": "owl:Class",
+        "owl:intersectionOf": {
+          "@list": [
+            {
+              "@id": "atlas-common:TVQ"
+            },
+            {
+              "@type": "owl:Restriction",
+              "owl:onProperty": {
+                "@id": "atlas-common:Value"
+              },
+              "owl:allValuesFrom": {
+                "@id": "xsd:double"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "@id": "proxa-process-types:FeedPressure",
+      "@type": "owl:ObjectProperty",
+      "rdfs:label": "Feed Pressure",
+      "rdfs:comment": "RO feed pressure after the high pressure pump (bar).",
+      "rdfs:range": {
+        "@type": "owl:Class",
+        "owl:intersectionOf": {
+          "@list": [
+            {
+              "@id": "atlas-common:TVQ"
+            },
+            {
+              "@type": "owl:Restriction",
+              "owl:onProperty": {
+                "@id": "atlas-common:Value"
+              },
+              "owl:allValuesFrom": {
+                "@id": "xsd:double"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "@id": "proxa-process-types:DifferentialPressure",
+      "@type": "owl:ObjectProperty",
+      "rdfs:label": "Differential Pressure",
+      "rdfs:comment": "Pressure drop across the RO membrane array (bar). Rising DP is fouling; CIP resets it.",
+      "rdfs:range": {
+        "@type": "owl:Class",
+        "owl:intersectionOf": {
+          "@list": [
+            {
+              "@id": "atlas-common:TVQ"
+            },
+            {
+              "@type": "owl:Restriction",
+              "owl:onProperty": {
+                "@id": "atlas-common:Value"
+              },
+              "owl:allValuesFrom": {
+                "@id": "xsd:double"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "@id": "proxa-process-types:PermeateTotal",
+      "@type": "owl:ObjectProperty",
+      "rdfs:label": "Permeate Total",
+      "rdfs:comment": "Lifetime permeate totaliser (m3).",
+      "rdfs:range": {
+        "@type": "owl:Class",
+        "owl:intersectionOf": {
+          "@list": [
+            {
+              "@id": "atlas-common:TVQ"
+            },
+            {
+              "@type": "owl:Restriction",
+              "owl:onProperty": {
+                "@id": "atlas-common:Value"
+              },
+              "owl:allValuesFrom": {
+                "@id": "xsd:double"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "@id": "proxa-process-types:DistillateFlow",
+      "@type": "owl:ObjectProperty",
+      "rdfs:label": "Distillate Flow",
+      "rdfs:comment": "Brine concentrator distillate returned as product water (m3/h).",
+      "rdfs:range": {
+        "@type": "owl:Class",
+        "owl:intersectionOf": {
+          "@list": [
+            {
+              "@id": "atlas-common:TVQ"
+            },
+            {
+              "@type": "owl:Restriction",
+              "owl:onProperty": {
+                "@id": "atlas-common:Value"
+              },
+              "owl:allValuesFrom": {
+                "@id": "xsd:double"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "@id": "proxa-process-types:ConcentrateTDS",
+      "@type": "owl:ObjectProperty",
+      "rdfs:label": "Concentrate TDS",
+      "rdfs:comment": "Total dissolved solids of the concentrated brine (g/L).",
+      "rdfs:range": {
+        "@type": "owl:Class",
+        "owl:intersectionOf": {
+          "@list": [
+            {
+              "@id": "atlas-common:TVQ"
+            },
+            {
+              "@type": "owl:Restriction",
+              "owl:onProperty": {
+                "@id": "atlas-common:Value"
+              },
+              "owl:allValuesFrom": {
+                "@id": "xsd:double"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "@id": "proxa-process-types:SaltProduction",
+      "@type": "owl:ObjectProperty",
+      "rdfs:label": "Salt Production",
+      "rdfs:comment": "Dry salt leaving the crystallizer (t/h). The only thing that leaves a ZLD plant that is not water.",
+      "rdfs:range": {
+        "@type": "owl:Class",
+        "owl:intersectionOf": {
+          "@list": [
+            {
+              "@id": "atlas-common:TVQ"
+            },
+            {
+              "@type": "owl:Restriction",
+              "owl:onProperty": {
+                "@id": "atlas-common:Value"
+              },
+              "owl:allValuesFrom": {
+                "@id": "xsd:double"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "@id": "proxa-process-types:Level",
+      "@type": "owl:ObjectProperty",
+      "rdfs:label": "Level",
+      "rdfs:comment": "Crystallizer body level (%).",
+      "rdfs:range": {
+        "@type": "owl:Class",
+        "owl:intersectionOf": {
+          "@list": [
+            {
+              "@id": "atlas-common:TVQ"
+            },
+            {
+              "@type": "owl:Restriction",
+              "owl:onProperty": {
+                "@id": "atlas-common:Value"
+              },
+              "owl:allValuesFrom": {
+                "@id": "xsd:double"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "@id": "proxa-process-types:UltrafiltrationSkid",
+      "@type": "owl:Class",
+      "rdfs:label": "Ultrafiltration Skid",
+      "rdfs:comment": "Pressurised UF pretreatment ahead of the RO trains. Its historian signals are Tag entities it contains via isa95-equipment:equipmentContainsTag; each signal property references the matching tag's Data.",
+      "rdfs:subClassOf": [
+        {
+          "@id": "isa95-equipment:Unit"
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {
+            "@id": "proxa-process-types:UFSkidState"
+          },
+          "owl:minCardinality": {
+            "@type": "xsd:nonNegativeInteger",
+            "@value": "0"
+          }
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {
+            "@id": "proxa-process-types:FiltrateFlow"
+          },
+          "owl:minCardinality": {
+            "@type": "xsd:nonNegativeInteger",
+            "@value": "0"
+          }
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {
+            "@id": "proxa-process-types:TransmembranePressure"
+          },
+          "owl:minCardinality": {
+            "@type": "xsd:nonNegativeInteger",
+            "@value": "0"
+          }
+        }
+      ]
+    },
+    {
+      "@id": "proxa-process-types:ReverseOsmosisTrain",
+      "@type": "owl:Class",
+      "rdfs:label": "Reverse Osmosis Train",
+      "rdfs:comment": "High pressure RO desalination train. Permeate goes to product water, concentrate goes to the brine concentrator. Its historian signals are Tag entities it contains via isa95-equipment:equipmentContainsTag; each signal property references the matching tag's Data.",
+      "rdfs:subClassOf": [
+        {
+          "@id": "isa95-equipment:Unit"
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {
+            "@id": "proxa-process-types:ROTrainState"
+          },
+          "owl:minCardinality": {
+            "@type": "xsd:nonNegativeInteger",
+            "@value": "0"
+          }
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {
+            "@id": "proxa-process-types:FeedFlow"
+          },
+          "owl:minCardinality": {
+            "@type": "xsd:nonNegativeInteger",
+            "@value": "0"
+          }
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {
+            "@id": "proxa-process-types:PermeateFlow"
+          },
+          "owl:minCardinality": {
+            "@type": "xsd:nonNegativeInteger",
+            "@value": "0"
+          }
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {
+            "@id": "proxa-process-types:FeedPressure"
+          },
+          "owl:minCardinality": {
+            "@type": "xsd:nonNegativeInteger",
+            "@value": "0"
+          }
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {
+            "@id": "proxa-process-types:DifferentialPressure"
+          },
+          "owl:minCardinality": {
+            "@type": "xsd:nonNegativeInteger",
+            "@value": "0"
+          }
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {
+            "@id": "proxa-process-types:PermeateTotal"
+          },
+          "owl:minCardinality": {
+            "@type": "xsd:nonNegativeInteger",
+            "@value": "0"
+          }
+        }
+      ]
+    },
+    {
+      "@id": "proxa-process-types:BrineConcentrator",
+      "@type": "owl:Class",
+      "rdfs:label": "Brine Concentrator",
+      "rdfs:comment": "Mechanical vapour recompression evaporator that concentrates RO brine and returns distillate. Its historian signals are Tag entities it contains via isa95-equipment:equipmentContainsTag; each signal property references the matching tag's Data.",
+      "rdfs:subClassOf": [
+        {
+          "@id": "isa95-equipment:Unit"
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {
+            "@id": "proxa-process-types:BrineConcentratorState"
+          },
+          "owl:minCardinality": {
+            "@type": "xsd:nonNegativeInteger",
+            "@value": "0"
+          }
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {
+            "@id": "proxa-process-types:FeedFlow"
+          },
+          "owl:minCardinality": {
+            "@type": "xsd:nonNegativeInteger",
+            "@value": "0"
+          }
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {
+            "@id": "proxa-process-types:DistillateFlow"
+          },
+          "owl:minCardinality": {
+            "@type": "xsd:nonNegativeInteger",
+            "@value": "0"
+          }
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {
+            "@id": "proxa-process-types:ConcentrateTDS"
+          },
+          "owl:minCardinality": {
+            "@type": "xsd:nonNegativeInteger",
+            "@value": "0"
+          }
+        }
+      ]
+    },
+    {
+      "@id": "proxa-process-types:Crystallizer",
+      "@type": "owl:Class",
+      "rdfs:label": "Crystallizer",
+      "rdfs:comment": "Forced circulation crystallizer that takes concentrated brine to dry salt, closing the zero liquid discharge loop. Its historian signals are Tag entities it contains via isa95-equipment:equipmentContainsTag; each signal property references the matching tag's Data.",
+      "rdfs:subClassOf": [
+        {
+          "@id": "isa95-equipment:Unit"
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {
+            "@id": "proxa-process-types:CrystallizerState"
+          },
+          "owl:minCardinality": {
+            "@type": "xsd:nonNegativeInteger",
+            "@value": "0"
+          }
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {
+            "@id": "proxa-process-types:FeedFlow"
+          },
+          "owl:minCardinality": {
+            "@type": "xsd:nonNegativeInteger",
+            "@value": "0"
+          }
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {
+            "@id": "proxa-process-types:SaltProduction"
+          },
+          "owl:minCardinality": {
+            "@type": "xsd:nonNegativeInteger",
+            "@value": "0"
+          }
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {
+            "@id": "proxa-process-types:Level"
+          },
+          "owl:minCardinality": {
+            "@type": "xsd:nonNegativeInteger",
+            "@value": "0"
+          }
+        }
+      ]
+    },
+    {
+      "@id": "proxa-process-types:FeedNode",
+      "@type": "owl:Class",
+      "rdfs:label": "Feed Node",
+      "rdfs:comment": "A piece of supply infrastructure outside the modeled units (dam, tank, store, bagging line). Participates in the feeds topology.",
+      "rdfs:subClassOf": {
+        "@id": "atlas:NodeBase"
+      }
+    },
+    {
+      "@id": "proxa-process-types:feeds",
+      "@type": "owl:Class",
+      "rdfs:label": "Feeds",
+      "rdfs:comment": "Directed supply edge: Source feeds Target. The medium (feed water, filtrate, permeate, concentrate, brine, distillate, salt) is named in the edge's label.",
+      "rdfs:subClassOf": [
+        {
+          "@id": "atlas-common:feeds"
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {
+            "@id": "atlas:Source"
+          },
+          "owl:allValuesFrom": {
+            "@id": "atlas:NodeBase"
+          }
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {
+            "@id": "atlas:Target"
+          },
+          "owl:allValuesFrom": {
+            "@id": "atlas:NodeBase"
+          }
+        }
+      ],
+      "inverseName": "fedBy",
+      "inverseProperty": "proxa-process-types:fedBy",
+      "traversalProperty": "proxa-process-types:feeds/traversal"
+    },
+    {
+      "@id": "proxa-process-types:fedBy",
+      "@type": "owl:ObjectProperty",
+      "rdfs:label": "fedBy",
+      "owl:inverseOf": {
+        "@id": "proxa-process-types:feeds/traversal"
+      }
+    },
+    {
+      "@id": "proxa-process-types:feeds/traversal",
+      "@type": "owl:ObjectProperty",
+      "rdfs:label": "Feeds",
+      "rdfs:domain": {
+        "@id": "atlas:NodeBase"
+      },
+      "rdfs:range": {
+        "@id": "atlas:NodeBase"
+      }
+    }
+  ]
+}

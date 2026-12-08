@@ -1,0 +1,113 @@
+[
+  {
+    "id": "PX-Site",
+    "name": "Proxa ZLD Demo Plant",
+    "type": "urn:atlas:ontology:isa95-equipment:Site",
+    "instanceId": "PX-Site",
+    "label": "Proxa ZLD Demo Plant",
+    "properties": {
+      "urn:atlas:ontology:atlas-common:Description": [
+        {
+          "type": "StaticStrategy",
+          "value": "Proxa ZLD Demo Plant"
+        }
+      ]
+    }
+  },
+  {
+    "id": "PX-Area-Desalination",
+    "name": "Desalination (210)",
+    "type": "urn:atlas:ontology:isa95-equipment:Area",
+    "instanceId": "PX-Area-Desalination",
+    "label": "Desalination (210)",
+    "properties": {
+      "urn:atlas:ontology:atlas-common:Description": [
+        {
+          "type": "StaticStrategy",
+          "value": "Desalination (210)"
+        }
+      ]
+    }
+  },
+  {
+    "id": "contains-PX-Site-PX-Area-Desalination",
+    "name": "contains (PX-Site -> PX-Area-Desalination)",
+    "type": "urn:atlas:ontology:isa95-equipment:siteContains",
+    "instanceId": "contains-PX-Site-PX-Area-Desalination",
+    "source": "PX-Site",
+    "target": "PX-Area-Desalination",
+    "label": "Contains Desalination (210)"
+  },
+  {
+    "id": "PX-PU-ROAssets",
+    "name": "RO Rotating Equipment and Membranes",
+    "type": "urn:atlas:ontology:isa95-equipment:ProductionUnit",
+    "instanceId": "PX-PU-ROAssets",
+    "label": "RO Rotating Equipment and Membranes",
+    "properties": {
+      "urn:atlas:ontology:atlas-common:Description": [
+        {
+          "type": "StaticStrategy",
+          "value": "RO Rotating Equipment and Membranes"
+        }
+      ]
+    }
+  },
+  {
+    "id": "contains-PX-Area-Desalination-PX-PU-ROAssets",
+    "name": "contains (PX-Area-Desalination -> PX-PU-ROAssets)",
+    "type": "urn:atlas:ontology:isa95-equipment:areaContains",
+    "instanceId": "contains-PX-Area-Desalination-PX-PU-ROAssets",
+    "source": "PX-Area-Desalination",
+    "target": "PX-PU-ROAssets",
+    "label": "Contains RO Rotating Equipment and Membranes"
+  },
+  {
+    "id": "PX-Area-Brine",
+    "name": "Brine Management (310-320)",
+    "type": "urn:atlas:ontology:isa95-equipment:Area",
+    "instanceId": "PX-Area-Brine",
+    "label": "Brine Management (310-320)",
+    "properties": {
+      "urn:atlas:ontology:atlas-common:Description": [
+        {
+          "type": "StaticStrategy",
+          "value": "Brine Management (310-320)"
+        }
+      ]
+    }
+  },
+  {
+    "id": "contains-PX-Site-PX-Area-Brine",
+    "name": "contains (PX-Site -> PX-Area-Brine)",
+    "type": "urn:atlas:ontology:isa95-equipment:siteContains",
+    "instanceId": "contains-PX-Site-PX-Area-Brine",
+    "source": "PX-Site",
+    "target": "PX-Area-Brine",
+    "label": "Contains Brine Management (310-320)"
+  },
+  {
+    "id": "PX-PU-ZLDAssets",
+    "name": "ZLD Rotating Equipment",
+    "type": "urn:atlas:ontology:isa95-equipment:ProductionUnit",
+    "instanceId": "PX-PU-ZLDAssets",
+    "label": "ZLD Rotating Equipment",
+    "properties": {
+      "urn:atlas:ontology:atlas-common:Description": [
+        {
+          "type": "StaticStrategy",
+          "value": "ZLD Rotating Equipment"
+        }
+      ]
+    }
+  },
+  {
+    "id": "contains-PX-Area-Brine-PX-PU-ZLDAssets",
+    "name": "contains (PX-Area-Brine -> PX-PU-ZLDAssets)",
+    "type": "urn:atlas:ontology:isa95-equipment:areaContains",
+    "instanceId": "contains-PX-Area-Brine-PX-PU-ZLDAssets",
+    "source": "PX-Area-Brine",
+    "target": "PX-PU-ZLDAssets",
+    "label": "Contains ZLD Rotating Equipment"
+  }
+]

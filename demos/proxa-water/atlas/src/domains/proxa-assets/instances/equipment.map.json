@@ -1,0 +1,1468 @@
+[
+  {
+    "id": "HPP-1",
+    "name": "HP Pump 1",
+    "type": "urn:atlas:ontology:proxa-asset-types:HighPressurePump",
+    "instanceId": "HPP-1",
+    "label": "HP Pump 1",
+    "properties": {
+      "urn:atlas:ontology:atlas-common:Description": [
+        {
+          "type": "StaticStrategy",
+          "value": "High pressure pump for RO Train 1."
+        }
+      ],
+      "urn:atlas:ontology:proxa-asset-types:ROTrainState": [
+        {
+          "type": "ReferenceStrategy",
+          "instanceUri": "HPP-1-ROTrainState",
+          "propertyUri": "urn:atlas:ontology:atlas-common:Data"
+        }
+      ],
+      "urn:atlas:ontology:proxa-asset-types:Vibration": [
+        {
+          "type": "ReferenceStrategy",
+          "instanceUri": "HPP-1-Vibration",
+          "propertyUri": "urn:atlas:ontology:atlas-common:Data"
+        }
+      ],
+      "urn:atlas:ontology:proxa-asset-types:BearingTemperature": [
+        {
+          "type": "ReferenceStrategy",
+          "instanceUri": "HPP-1-BearingTemperature",
+          "propertyUri": "urn:atlas:ontology:atlas-common:Data"
+        }
+      ],
+      "urn:atlas:ontology:proxa-asset-types:MotorPower": [
+        {
+          "type": "ReferenceStrategy",
+          "instanceUri": "HPP-1-MotorPower",
+          "propertyUri": "urn:atlas:ontology:atlas-common:Data"
+        }
+      ],
+      "urn:atlas:ontology:proxa-asset-types:DischargePressure": [
+        {
+          "type": "ReferenceStrategy",
+          "instanceUri": "HPP-1-DischargePressure",
+          "propertyUri": "urn:atlas:ontology:atlas-common:Data"
+        }
+      ]
+    }
+  },
+  {
+    "id": "contains-PX-PU-ROAssets-HPP-1",
+    "name": "contains (PX-PU-ROAssets -> HPP-1)",
+    "type": "urn:atlas:ontology:isa95-equipment:productionUnitContains",
+    "instanceId": "contains-PX-PU-ROAssets-HPP-1",
+    "source": "PX-PU-ROAssets",
+    "target": "HPP-1",
+    "label": "Contains HP Pump 1"
+  },
+  {
+    "id": "MR-1",
+    "name": "Membrane Rack 1",
+    "type": "urn:atlas:ontology:proxa-asset-types:MembraneRack",
+    "instanceId": "MR-1",
+    "label": "Membrane Rack 1",
+    "properties": {
+      "urn:atlas:ontology:atlas-common:Description": [
+        {
+          "type": "StaticStrategy",
+          "value": "Membrane rack of RO Train 1."
+        }
+      ],
+      "urn:atlas:ontology:proxa-asset-types:ROTrainState": [
+        {
+          "type": "ReferenceStrategy",
+          "instanceUri": "MR-1-ROTrainState",
+          "propertyUri": "urn:atlas:ontology:atlas-common:Data"
+        }
+      ],
+      "urn:atlas:ontology:proxa-asset-types:DifferentialPressure": [
+        {
+          "type": "ReferenceStrategy",
+          "instanceUri": "MR-1-DifferentialPressure",
+          "propertyUri": "urn:atlas:ontology:atlas-common:Data"
+        }
+      ],
+      "urn:atlas:ontology:proxa-asset-types:PermeateFlow": [
+        {
+          "type": "ReferenceStrategy",
+          "instanceUri": "MR-1-PermeateFlow",
+          "propertyUri": "urn:atlas:ontology:atlas-common:Data"
+        }
+      ]
+    }
+  },
+  {
+    "id": "contains-PX-PU-ROAssets-MR-1",
+    "name": "contains (PX-PU-ROAssets -> MR-1)",
+    "type": "urn:atlas:ontology:isa95-equipment:productionUnitContains",
+    "instanceId": "contains-PX-PU-ROAssets-MR-1",
+    "source": "PX-PU-ROAssets",
+    "target": "MR-1",
+    "label": "Contains Membrane Rack 1"
+  },
+  {
+    "id": "HPP-2",
+    "name": "HP Pump 2",
+    "type": "urn:atlas:ontology:proxa-asset-types:HighPressurePump",
+    "instanceId": "HPP-2",
+    "label": "HP Pump 2",
+    "properties": {
+      "urn:atlas:ontology:atlas-common:Description": [
+        {
+          "type": "StaticStrategy",
+          "value": "High pressure pump for RO Train 2."
+        }
+      ],
+      "urn:atlas:ontology:proxa-asset-types:ROTrainState": [
+        {
+          "type": "ReferenceStrategy",
+          "instanceUri": "HPP-2-ROTrainState",
+          "propertyUri": "urn:atlas:ontology:atlas-common:Data"
+        }
+      ],
+      "urn:atlas:ontology:proxa-asset-types:Vibration": [
+        {
+          "type": "ReferenceStrategy",
+          "instanceUri": "HPP-2-Vibration",
+          "propertyUri": "urn:atlas:ontology:atlas-common:Data"
+        }
+      ],
+      "urn:atlas:ontology:proxa-asset-types:BearingTemperature": [
+        {
+          "type": "ReferenceStrategy",
+          "instanceUri": "HPP-2-BearingTemperature",
+          "propertyUri": "urn:atlas:ontology:atlas-common:Data"
+        }
+      ],
+      "urn:atlas:ontology:proxa-asset-types:MotorPower": [
+        {
+          "type": "ReferenceStrategy",
+          "instanceUri": "HPP-2-MotorPower",
+          "propertyUri": "urn:atlas:ontology:atlas-common:Data"
+        }
+      ],
+      "urn:atlas:ontology:proxa-asset-types:DischargePressure": [
+        {
+          "type": "ReferenceStrategy",
+          "instanceUri": "HPP-2-DischargePressure",
+          "propertyUri": "urn:atlas:ontology:atlas-common:Data"
+        }
+      ]
+    }
+  },
+  {
+    "id": "contains-PX-PU-ROAssets-HPP-2",
+    "name": "contains (PX-PU-ROAssets -> HPP-2)",
+    "type": "urn:atlas:ontology:isa95-equipment:productionUnitContains",
+    "instanceId": "contains-PX-PU-ROAssets-HPP-2",
+    "source": "PX-PU-ROAssets",
+    "target": "HPP-2",
+    "label": "Contains HP Pump 2"
+  },
+  {
+    "id": "MR-2",
+    "name": "Membrane Rack 2",
+    "type": "urn:atlas:ontology:proxa-asset-types:MembraneRack",
+    "instanceId": "MR-2",
+    "label": "Membrane Rack 2",
+    "properties": {
+      "urn:atlas:ontology:atlas-common:Description": [
+        {
+          "type": "StaticStrategy",
+          "value": "Membrane rack of RO Train 2."
+        }
+      ],
+      "urn:atlas:ontology:proxa-asset-types:ROTrainState": [
+        {
+          "type": "ReferenceStrategy",
+          "instanceUri": "MR-2-ROTrainState",
+          "propertyUri": "urn:atlas:ontology:atlas-common:Data"
+        }
+      ],
+      "urn:atlas:ontology:proxa-asset-types:DifferentialPressure": [
+        {
+          "type": "ReferenceStrategy",
+          "instanceUri": "MR-2-DifferentialPressure",
+          "propertyUri": "urn:atlas:ontology:atlas-common:Data"
+        }
+      ],
+      "urn:atlas:ontology:proxa-asset-types:PermeateFlow": [
+        {
+          "type": "ReferenceStrategy",
+          "instanceUri": "MR-2-PermeateFlow",
+          "propertyUri": "urn:atlas:ontology:atlas-common:Data"
+        }
+      ]
+    }
+  },
+  {
+    "id": "contains-PX-PU-ROAssets-MR-2",
+    "name": "contains (PX-PU-ROAssets -> MR-2)",
+    "type": "urn:atlas:ontology:isa95-equipment:productionUnitContains",
+    "instanceId": "contains-PX-PU-ROAssets-MR-2",
+    "source": "PX-PU-ROAssets",
+    "target": "MR-2",
+    "label": "Contains Membrane Rack 2"
+  },
+  {
+    "id": "HPP-3",
+    "name": "HP Pump 3",
+    "type": "urn:atlas:ontology:proxa-asset-types:HighPressurePump",
+    "instanceId": "HPP-3",
+    "label": "HP Pump 3",
+    "properties": {
+      "urn:atlas:ontology:atlas-common:Description": [
+        {
+          "type": "StaticStrategy",
+          "value": "High pressure pump for RO Train 3."
+        }
+      ],
+      "urn:atlas:ontology:proxa-asset-types:ROTrainState": [
+        {
+          "type": "ReferenceStrategy",
+          "instanceUri": "HPP-3-ROTrainState",
+          "propertyUri": "urn:atlas:ontology:atlas-common:Data"
+        }
+      ],
+      "urn:atlas:ontology:proxa-asset-types:Vibration": [
+        {
+          "type": "ReferenceStrategy",
+          "instanceUri": "HPP-3-Vibration",
+          "propertyUri": "urn:atlas:ontology:atlas-common:Data"
+        }
+      ],
+      "urn:atlas:ontology:proxa-asset-types:BearingTemperature": [
+        {
+          "type": "ReferenceStrategy",
+          "instanceUri": "HPP-3-BearingTemperature",
+          "propertyUri": "urn:atlas:ontology:atlas-common:Data"
+        }
+      ],
+      "urn:atlas:ontology:proxa-asset-types:MotorPower": [
+        {
+          "type": "ReferenceStrategy",
+          "instanceUri": "HPP-3-MotorPower",
+          "propertyUri": "urn:atlas:ontology:atlas-common:Data"
+        }
+      ],
+      "urn:atlas:ontology:proxa-asset-types:DischargePressure": [
+        {
+          "type": "ReferenceStrategy",
+          "instanceUri": "HPP-3-DischargePressure",
+          "propertyUri": "urn:atlas:ontology:atlas-common:Data"
+        }
+      ]
+    }
+  },
+  {
+    "id": "contains-PX-PU-ROAssets-HPP-3",
+    "name": "contains (PX-PU-ROAssets -> HPP-3)",
+    "type": "urn:atlas:ontology:isa95-equipment:productionUnitContains",
+    "instanceId": "contains-PX-PU-ROAssets-HPP-3",
+    "source": "PX-PU-ROAssets",
+    "target": "HPP-3",
+    "label": "Contains HP Pump 3"
+  },
+  {
+    "id": "MR-3",
+    "name": "Membrane Rack 3",
+    "type": "urn:atlas:ontology:proxa-asset-types:MembraneRack",
+    "instanceId": "MR-3",
+    "label": "Membrane Rack 3",
+    "properties": {
+      "urn:atlas:ontology:atlas-common:Description": [
+        {
+          "type": "StaticStrategy",
+          "value": "Membrane rack of RO Train 3."
+        }
+      ],
+      "urn:atlas:ontology:proxa-asset-types:ROTrainState": [
+        {
+          "type": "ReferenceStrategy",
+          "instanceUri": "MR-3-ROTrainState",
+          "propertyUri": "urn:atlas:ontology:atlas-common:Data"
+        }
+      ],
+      "urn:atlas:ontology:proxa-asset-types:DifferentialPressure": [
+        {
+          "type": "ReferenceStrategy",
+          "instanceUri": "MR-3-DifferentialPressure",
+          "propertyUri": "urn:atlas:ontology:atlas-common:Data"
+        }
+      ],
+      "urn:atlas:ontology:proxa-asset-types:PermeateFlow": [
+        {
+          "type": "ReferenceStrategy",
+          "instanceUri": "MR-3-PermeateFlow",
+          "propertyUri": "urn:atlas:ontology:atlas-common:Data"
+        }
+      ]
+    }
+  },
+  {
+    "id": "contains-PX-PU-ROAssets-MR-3",
+    "name": "contains (PX-PU-ROAssets -> MR-3)",
+    "type": "urn:atlas:ontology:isa95-equipment:productionUnitContains",
+    "instanceId": "contains-PX-PU-ROAssets-MR-3",
+    "source": "PX-PU-ROAssets",
+    "target": "MR-3",
+    "label": "Contains Membrane Rack 3"
+  },
+  {
+    "id": "BCVC-1",
+    "name": "Brine Concentrator Vapour Compressor",
+    "type": "urn:atlas:ontology:proxa-asset-types:VapourCompressor",
+    "instanceId": "BCVC-1",
+    "label": "Brine Concentrator Vapour Compressor",
+    "properties": {
+      "urn:atlas:ontology:atlas-common:Description": [
+        {
+          "type": "StaticStrategy",
+          "value": "MVR fan on Brine Concentrator 1."
+        }
+      ],
+      "urn:atlas:ontology:proxa-asset-types:Vibration": [
+        {
+          "type": "ReferenceStrategy",
+          "instanceUri": "BCVC-1-Vibration",
+          "propertyUri": "urn:atlas:ontology:atlas-common:Data"
+        }
+      ],
+      "urn:atlas:ontology:proxa-asset-types:MotorPower": [
+        {
+          "type": "ReferenceStrategy",
+          "instanceUri": "BCVC-1-MotorPower",
+          "propertyUri": "urn:atlas:ontology:atlas-common:Data"
+        }
+      ]
+    }
+  },
+  {
+    "id": "contains-PX-PU-ZLDAssets-BCVC-1",
+    "name": "contains (PX-PU-ZLDAssets -> BCVC-1)",
+    "type": "urn:atlas:ontology:isa95-equipment:productionUnitContains",
+    "instanceId": "contains-PX-PU-ZLDAssets-BCVC-1",
+    "source": "PX-PU-ZLDAssets",
+    "target": "BCVC-1",
+    "label": "Contains Brine Concentrator Vapour Compressor"
+  },
+  {
+    "id": "CRVC-1",
+    "name": "Crystallizer Vapour Compressor",
+    "type": "urn:atlas:ontology:proxa-asset-types:VapourCompressor",
+    "instanceId": "CRVC-1",
+    "label": "Crystallizer Vapour Compressor",
+    "properties": {
+      "urn:atlas:ontology:atlas-common:Description": [
+        {
+          "type": "StaticStrategy",
+          "value": "MVR fan on Crystallizer 1."
+        }
+      ],
+      "urn:atlas:ontology:proxa-asset-types:Vibration": [
+        {
+          "type": "ReferenceStrategy",
+          "instanceUri": "CRVC-1-Vibration",
+          "propertyUri": "urn:atlas:ontology:atlas-common:Data"
+        }
+      ],
+      "urn:atlas:ontology:proxa-asset-types:MotorPower": [
+        {
+          "type": "ReferenceStrategy",
+          "instanceUri": "CRVC-1-MotorPower",
+          "propertyUri": "urn:atlas:ontology:atlas-common:Data"
+        }
+      ]
+    }
+  },
+  {
+    "id": "contains-PX-PU-ZLDAssets-CRVC-1",
+    "name": "contains (PX-PU-ZLDAssets -> CRVC-1)",
+    "type": "urn:atlas:ontology:isa95-equipment:productionUnitContains",
+    "instanceId": "contains-PX-PU-ZLDAssets-CRVC-1",
+    "source": "PX-PU-ZLDAssets",
+    "target": "CRVC-1",
+    "label": "Contains Crystallizer Vapour Compressor"
+  },
+  {
+    "id": "tags-HPP-ROTrainState",
+    "name": "HPP Train State tags",
+    "type": "urn:atlas:ontology:atlas-common:IntegerTag",
+    "instanceId": "HPP-[Num]-ROTrainState",
+    "label": "[Descr]",
+    "sources": {
+      "catalog": {
+        "bindingPath": "historian-proxa/Proxa ZLD",
+        "transforms": {
+          "name": {
+            "regex": "^RO0(?<Num>1|2|3)\\.State$"
+          }
+        }
+      }
+    },
+    "map": [
+      {
+        "name": "Num",
+        "data": "[catalog.Num]"
+      },
+      {
+        "name": "Tag",
+        "data": "[catalog.name]"
+      },
+      {
+        "name": "Descr",
+        "data": "[catalog.description]"
+      },
+      {
+        "name": "Fmt",
+        "data": "[catalog.format]"
+      }
+    ],
+    "properties": {
+      "urn:atlas:ontology:atlas-common:Description": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Descr]"
+        }
+      ],
+      "urn:atlas:ontology:atlas-common:Format": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Fmt]"
+        }
+      ],
+      "urn:atlas:ontology:atlas-common:Data": [
+        {
+          "type": "BoundStrategy",
+          "bindingPath": "historian-proxa/Proxa ZLD/[Tag]"
+        }
+      ]
+    }
+  },
+  {
+    "id": "tags-HPP-Vibration",
+    "name": "HPP Vibration tags",
+    "type": "urn:atlas:ontology:atlas-common:AnalogTag",
+    "instanceId": "HPP-[Num]-Vibration",
+    "label": "[Descr]",
+    "sources": {
+      "catalog": {
+        "bindingPath": "historian-proxa/Proxa ZLD",
+        "transforms": {
+          "name": {
+            "regex": "^210-VT-(?<Num>1|2|3)6\\.PV$"
+          },
+          "uom": {
+            "regex": "\"1\"\\s*:\\s*\"(?<Unit>[^\"]*)\""
+          }
+        }
+      }
+    },
+    "map": [
+      {
+        "name": "Num",
+        "data": "[catalog.Num]"
+      },
+      {
+        "name": "Tag",
+        "data": "[catalog.name]"
+      },
+      {
+        "name": "Descr",
+        "data": "[catalog.description]"
+      },
+      {
+        "name": "Unit",
+        "data": "[catalog.Unit]"
+      },
+      {
+        "name": "Fmt",
+        "data": "[catalog.format]"
+      }
+    ],
+    "properties": {
+      "urn:atlas:ontology:atlas-common:Description": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Descr]"
+        }
+      ],
+      "urn:atlas:ontology:atlas-common:UOM": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Unit]"
+        }
+      ],
+      "urn:atlas:ontology:atlas-common:Format": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Fmt]"
+        }
+      ],
+      "urn:atlas:ontology:atlas-common:Data": [
+        {
+          "type": "BoundStrategy",
+          "bindingPath": "historian-proxa/Proxa ZLD/[Tag]"
+        }
+      ]
+    }
+  },
+  {
+    "id": "tags-HPP-BearingTemperature",
+    "name": "HPP BearingTemperature tags",
+    "type": "urn:atlas:ontology:atlas-common:AnalogTag",
+    "instanceId": "HPP-[Num]-BearingTemperature",
+    "label": "[Descr]",
+    "sources": {
+      "catalog": {
+        "bindingPath": "historian-proxa/Proxa ZLD",
+        "transforms": {
+          "name": {
+            "regex": "^210-TT-(?<Num>1|2|3)7\\.PV$"
+          },
+          "uom": {
+            "regex": "\"1\"\\s*:\\s*\"(?<Unit>[^\"]*)\""
+          }
+        }
+      }
+    },
+    "map": [
+      {
+        "name": "Num",
+        "data": "[catalog.Num]"
+      },
+      {
+        "name": "Tag",
+        "data": "[catalog.name]"
+      },
+      {
+        "name": "Descr",
+        "data": "[catalog.description]"
+      },
+      {
+        "name": "Unit",
+        "data": "[catalog.Unit]"
+      },
+      {
+        "name": "Fmt",
+        "data": "[catalog.format]"
+      }
+    ],
+    "properties": {
+      "urn:atlas:ontology:atlas-common:Description": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Descr]"
+        }
+      ],
+      "urn:atlas:ontology:atlas-common:UOM": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Unit]"
+        }
+      ],
+      "urn:atlas:ontology:atlas-common:Format": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Fmt]"
+        }
+      ],
+      "urn:atlas:ontology:atlas-common:Data": [
+        {
+          "type": "BoundStrategy",
+          "bindingPath": "historian-proxa/Proxa ZLD/[Tag]"
+        }
+      ]
+    }
+  },
+  {
+    "id": "tags-HPP-MotorPower",
+    "name": "HPP MotorPower tags",
+    "type": "urn:atlas:ontology:atlas-common:AnalogTag",
+    "instanceId": "HPP-[Num]-MotorPower",
+    "label": "[Descr]",
+    "sources": {
+      "catalog": {
+        "bindingPath": "historian-proxa/Proxa ZLD",
+        "transforms": {
+          "name": {
+            "regex": "^210-JT-(?<Num>1|2|3)8\\.PV$"
+          },
+          "uom": {
+            "regex": "\"1\"\\s*:\\s*\"(?<Unit>[^\"]*)\""
+          }
+        }
+      }
+    },
+    "map": [
+      {
+        "name": "Num",
+        "data": "[catalog.Num]"
+      },
+      {
+        "name": "Tag",
+        "data": "[catalog.name]"
+      },
+      {
+        "name": "Descr",
+        "data": "[catalog.description]"
+      },
+      {
+        "name": "Unit",
+        "data": "[catalog.Unit]"
+      },
+      {
+        "name": "Fmt",
+        "data": "[catalog.format]"
+      }
+    ],
+    "properties": {
+      "urn:atlas:ontology:atlas-common:Description": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Descr]"
+        }
+      ],
+      "urn:atlas:ontology:atlas-common:UOM": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Unit]"
+        }
+      ],
+      "urn:atlas:ontology:atlas-common:Format": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Fmt]"
+        }
+      ],
+      "urn:atlas:ontology:atlas-common:Data": [
+        {
+          "type": "BoundStrategy",
+          "bindingPath": "historian-proxa/Proxa ZLD/[Tag]"
+        }
+      ]
+    }
+  },
+  {
+    "id": "tags-HPP-DischargePressure",
+    "name": "HPP DischargePressure tags",
+    "type": "urn:atlas:ontology:atlas-common:AnalogTag",
+    "instanceId": "HPP-[Num]-DischargePressure",
+    "label": "[Descr]",
+    "sources": {
+      "catalog": {
+        "bindingPath": "historian-proxa/Proxa ZLD",
+        "transforms": {
+          "name": {
+            "regex": "^210-PIT-(?<Num>1|2|3)3\\.PV$"
+          },
+          "uom": {
+            "regex": "\"1\"\\s*:\\s*\"(?<Unit>[^\"]*)\""
+          }
+        }
+      }
+    },
+    "map": [
+      {
+        "name": "Num",
+        "data": "[catalog.Num]"
+      },
+      {
+        "name": "Tag",
+        "data": "[catalog.name]"
+      },
+      {
+        "name": "Descr",
+        "data": "[catalog.description]"
+      },
+      {
+        "name": "Unit",
+        "data": "[catalog.Unit]"
+      },
+      {
+        "name": "Fmt",
+        "data": "[catalog.format]"
+      }
+    ],
+    "properties": {
+      "urn:atlas:ontology:atlas-common:Description": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Descr]"
+        }
+      ],
+      "urn:atlas:ontology:atlas-common:UOM": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Unit]"
+        }
+      ],
+      "urn:atlas:ontology:atlas-common:Format": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Fmt]"
+        }
+      ],
+      "urn:atlas:ontology:atlas-common:Data": [
+        {
+          "type": "BoundStrategy",
+          "bindingPath": "historian-proxa/Proxa ZLD/[Tag]"
+        }
+      ]
+    }
+  },
+  {
+    "id": "containsTag-HPP-ROTrainState",
+    "name": "HPP contains Train State tag",
+    "type": "urn:atlas:ontology:isa95-equipment:equipmentContainsTag",
+    "instanceId": "containsTag-HPP-[Num]-ROTrainState",
+    "sources": {
+      "catalog": {
+        "bindingPath": "historian-proxa/Proxa ZLD",
+        "transforms": {
+          "name": {
+            "regex": "^RO0(?<Num>1|2|3)\\.State$"
+          }
+        }
+      }
+    },
+    "map": [
+      {
+        "name": "Num",
+        "data": "[catalog.Num]"
+      }
+    ],
+    "source": "HPP-[Num]",
+    "target": "HPP-[Num]-ROTrainState"
+  },
+  {
+    "id": "containsTag-HPP-Vibration",
+    "name": "HPP contains Vibration tag",
+    "type": "urn:atlas:ontology:isa95-equipment:equipmentContainsTag",
+    "instanceId": "containsTag-HPP-[Num]-Vibration",
+    "sources": {
+      "catalog": {
+        "bindingPath": "historian-proxa/Proxa ZLD",
+        "transforms": {
+          "name": {
+            "regex": "^210-VT-(?<Num>1|2|3)6\\.PV$"
+          }
+        }
+      }
+    },
+    "map": [
+      {
+        "name": "Num",
+        "data": "[catalog.Num]"
+      }
+    ],
+    "source": "HPP-[Num]",
+    "target": "HPP-[Num]-Vibration"
+  },
+  {
+    "id": "containsTag-HPP-BearingTemperature",
+    "name": "HPP contains BearingTemperature tag",
+    "type": "urn:atlas:ontology:isa95-equipment:equipmentContainsTag",
+    "instanceId": "containsTag-HPP-[Num]-BearingTemperature",
+    "sources": {
+      "catalog": {
+        "bindingPath": "historian-proxa/Proxa ZLD",
+        "transforms": {
+          "name": {
+            "regex": "^210-TT-(?<Num>1|2|3)7\\.PV$"
+          }
+        }
+      }
+    },
+    "map": [
+      {
+        "name": "Num",
+        "data": "[catalog.Num]"
+      }
+    ],
+    "source": "HPP-[Num]",
+    "target": "HPP-[Num]-BearingTemperature"
+  },
+  {
+    "id": "containsTag-HPP-MotorPower",
+    "name": "HPP contains MotorPower tag",
+    "type": "urn:atlas:ontology:isa95-equipment:equipmentContainsTag",
+    "instanceId": "containsTag-HPP-[Num]-MotorPower",
+    "sources": {
+      "catalog": {
+        "bindingPath": "historian-proxa/Proxa ZLD",
+        "transforms": {
+          "name": {
+            "regex": "^210-JT-(?<Num>1|2|3)8\\.PV$"
+          }
+        }
+      }
+    },
+    "map": [
+      {
+        "name": "Num",
+        "data": "[catalog.Num]"
+      }
+    ],
+    "source": "HPP-[Num]",
+    "target": "HPP-[Num]-MotorPower"
+  },
+  {
+    "id": "containsTag-HPP-DischargePressure",
+    "name": "HPP contains DischargePressure tag",
+    "type": "urn:atlas:ontology:isa95-equipment:equipmentContainsTag",
+    "instanceId": "containsTag-HPP-[Num]-DischargePressure",
+    "sources": {
+      "catalog": {
+        "bindingPath": "historian-proxa/Proxa ZLD",
+        "transforms": {
+          "name": {
+            "regex": "^210-PIT-(?<Num>1|2|3)3\\.PV$"
+          }
+        }
+      }
+    },
+    "map": [
+      {
+        "name": "Num",
+        "data": "[catalog.Num]"
+      }
+    ],
+    "source": "HPP-[Num]",
+    "target": "HPP-[Num]-DischargePressure"
+  },
+  {
+    "id": "tags-MR-ROTrainState",
+    "name": "MR Train State tags",
+    "type": "urn:atlas:ontology:atlas-common:IntegerTag",
+    "instanceId": "MR-[Num]-ROTrainState",
+    "label": "[Descr]",
+    "sources": {
+      "catalog": {
+        "bindingPath": "historian-proxa/Proxa ZLD",
+        "transforms": {
+          "name": {
+            "regex": "^RO0(?<Num>1|2|3)\\.State$"
+          }
+        }
+      }
+    },
+    "map": [
+      {
+        "name": "Num",
+        "data": "[catalog.Num]"
+      },
+      {
+        "name": "Tag",
+        "data": "[catalog.name]"
+      },
+      {
+        "name": "Descr",
+        "data": "[catalog.description]"
+      },
+      {
+        "name": "Fmt",
+        "data": "[catalog.format]"
+      }
+    ],
+    "properties": {
+      "urn:atlas:ontology:atlas-common:Description": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Descr]"
+        }
+      ],
+      "urn:atlas:ontology:atlas-common:Format": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Fmt]"
+        }
+      ],
+      "urn:atlas:ontology:atlas-common:Data": [
+        {
+          "type": "BoundStrategy",
+          "bindingPath": "historian-proxa/Proxa ZLD/[Tag]"
+        }
+      ]
+    }
+  },
+  {
+    "id": "tags-MR-DifferentialPressure",
+    "name": "MR DifferentialPressure tags",
+    "type": "urn:atlas:ontology:atlas-common:AnalogTag",
+    "instanceId": "MR-[Num]-DifferentialPressure",
+    "label": "[Descr]",
+    "sources": {
+      "catalog": {
+        "bindingPath": "historian-proxa/Proxa ZLD",
+        "transforms": {
+          "name": {
+            "regex": "^210-PDIT-(?<Num>1|2|3)4\\.PV$"
+          },
+          "uom": {
+            "regex": "\"1\"\\s*:\\s*\"(?<Unit>[^\"]*)\""
+          }
+        }
+      }
+    },
+    "map": [
+      {
+        "name": "Num",
+        "data": "[catalog.Num]"
+      },
+      {
+        "name": "Tag",
+        "data": "[catalog.name]"
+      },
+      {
+        "name": "Descr",
+        "data": "[catalog.description]"
+      },
+      {
+        "name": "Unit",
+        "data": "[catalog.Unit]"
+      },
+      {
+        "name": "Fmt",
+        "data": "[catalog.format]"
+      }
+    ],
+    "properties": {
+      "urn:atlas:ontology:atlas-common:Description": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Descr]"
+        }
+      ],
+      "urn:atlas:ontology:atlas-common:UOM": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Unit]"
+        }
+      ],
+      "urn:atlas:ontology:atlas-common:Format": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Fmt]"
+        }
+      ],
+      "urn:atlas:ontology:atlas-common:Data": [
+        {
+          "type": "BoundStrategy",
+          "bindingPath": "historian-proxa/Proxa ZLD/[Tag]"
+        }
+      ]
+    }
+  },
+  {
+    "id": "tags-MR-PermeateFlow",
+    "name": "MR PermeateFlow tags",
+    "type": "urn:atlas:ontology:atlas-common:AnalogTag",
+    "instanceId": "MR-[Num]-PermeateFlow",
+    "label": "[Descr]",
+    "sources": {
+      "catalog": {
+        "bindingPath": "historian-proxa/Proxa ZLD",
+        "transforms": {
+          "name": {
+            "regex": "^210-FIT-(?<Num>1|2|3)2\\.PV$"
+          },
+          "uom": {
+            "regex": "\"1\"\\s*:\\s*\"(?<Unit>[^\"]*)\""
+          }
+        }
+      }
+    },
+    "map": [
+      {
+        "name": "Num",
+        "data": "[catalog.Num]"
+      },
+      {
+        "name": "Tag",
+        "data": "[catalog.name]"
+      },
+      {
+        "name": "Descr",
+        "data": "[catalog.description]"
+      },
+      {
+        "name": "Unit",
+        "data": "[catalog.Unit]"
+      },
+      {
+        "name": "Fmt",
+        "data": "[catalog.format]"
+      }
+    ],
+    "properties": {
+      "urn:atlas:ontology:atlas-common:Description": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Descr]"
+        }
+      ],
+      "urn:atlas:ontology:atlas-common:UOM": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Unit]"
+        }
+      ],
+      "urn:atlas:ontology:atlas-common:Format": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Fmt]"
+        }
+      ],
+      "urn:atlas:ontology:atlas-common:Data": [
+        {
+          "type": "BoundStrategy",
+          "bindingPath": "historian-proxa/Proxa ZLD/[Tag]"
+        }
+      ]
+    }
+  },
+  {
+    "id": "containsTag-MR-ROTrainState",
+    "name": "MR contains Train State tag",
+    "type": "urn:atlas:ontology:isa95-equipment:equipmentContainsTag",
+    "instanceId": "containsTag-MR-[Num]-ROTrainState",
+    "sources": {
+      "catalog": {
+        "bindingPath": "historian-proxa/Proxa ZLD",
+        "transforms": {
+          "name": {
+            "regex": "^RO0(?<Num>1|2|3)\\.State$"
+          }
+        }
+      }
+    },
+    "map": [
+      {
+        "name": "Num",
+        "data": "[catalog.Num]"
+      }
+    ],
+    "source": "MR-[Num]",
+    "target": "MR-[Num]-ROTrainState"
+  },
+  {
+    "id": "containsTag-MR-DifferentialPressure",
+    "name": "MR contains DifferentialPressure tag",
+    "type": "urn:atlas:ontology:isa95-equipment:equipmentContainsTag",
+    "instanceId": "containsTag-MR-[Num]-DifferentialPressure",
+    "sources": {
+      "catalog": {
+        "bindingPath": "historian-proxa/Proxa ZLD",
+        "transforms": {
+          "name": {
+            "regex": "^210-PDIT-(?<Num>1|2|3)4\\.PV$"
+          }
+        }
+      }
+    },
+    "map": [
+      {
+        "name": "Num",
+        "data": "[catalog.Num]"
+      }
+    ],
+    "source": "MR-[Num]",
+    "target": "MR-[Num]-DifferentialPressure"
+  },
+  {
+    "id": "containsTag-MR-PermeateFlow",
+    "name": "MR contains PermeateFlow tag",
+    "type": "urn:atlas:ontology:isa95-equipment:equipmentContainsTag",
+    "instanceId": "containsTag-MR-[Num]-PermeateFlow",
+    "sources": {
+      "catalog": {
+        "bindingPath": "historian-proxa/Proxa ZLD",
+        "transforms": {
+          "name": {
+            "regex": "^210-FIT-(?<Num>1|2|3)2\\.PV$"
+          }
+        }
+      }
+    },
+    "map": [
+      {
+        "name": "Num",
+        "data": "[catalog.Num]"
+      }
+    ],
+    "source": "MR-[Num]",
+    "target": "MR-[Num]-PermeateFlow"
+  },
+  {
+    "id": "tags-BCVC-Vibration",
+    "name": "BCVC Vibration tags",
+    "type": "urn:atlas:ontology:atlas-common:AnalogTag",
+    "instanceId": "BCVC-[Num]-Vibration",
+    "label": "[Descr]",
+    "sources": {
+      "catalog": {
+        "bindingPath": "historian-proxa/Proxa ZLD",
+        "transforms": {
+          "name": {
+            "regex": "^310-VT-(?<Num>1)5\\.PV$"
+          },
+          "uom": {
+            "regex": "\"1\"\\s*:\\s*\"(?<Unit>[^\"]*)\""
+          }
+        }
+      }
+    },
+    "map": [
+      {
+        "name": "Num",
+        "data": "[catalog.Num]"
+      },
+      {
+        "name": "Tag",
+        "data": "[catalog.name]"
+      },
+      {
+        "name": "Descr",
+        "data": "[catalog.description]"
+      },
+      {
+        "name": "Unit",
+        "data": "[catalog.Unit]"
+      },
+      {
+        "name": "Fmt",
+        "data": "[catalog.format]"
+      }
+    ],
+    "properties": {
+      "urn:atlas:ontology:atlas-common:Description": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Descr]"
+        }
+      ],
+      "urn:atlas:ontology:atlas-common:UOM": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Unit]"
+        }
+      ],
+      "urn:atlas:ontology:atlas-common:Format": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Fmt]"
+        }
+      ],
+      "urn:atlas:ontology:atlas-common:Data": [
+        {
+          "type": "BoundStrategy",
+          "bindingPath": "historian-proxa/Proxa ZLD/[Tag]"
+        }
+      ]
+    }
+  },
+  {
+    "id": "tags-BCVC-MotorPower",
+    "name": "BCVC MotorPower tags",
+    "type": "urn:atlas:ontology:atlas-common:AnalogTag",
+    "instanceId": "BCVC-[Num]-MotorPower",
+    "label": "[Descr]",
+    "sources": {
+      "catalog": {
+        "bindingPath": "historian-proxa/Proxa ZLD",
+        "transforms": {
+          "name": {
+            "regex": "^310-JT-(?<Num>1)4\\.PV$"
+          },
+          "uom": {
+            "regex": "\"1\"\\s*:\\s*\"(?<Unit>[^\"]*)\""
+          }
+        }
+      }
+    },
+    "map": [
+      {
+        "name": "Num",
+        "data": "[catalog.Num]"
+      },
+      {
+        "name": "Tag",
+        "data": "[catalog.name]"
+      },
+      {
+        "name": "Descr",
+        "data": "[catalog.description]"
+      },
+      {
+        "name": "Unit",
+        "data": "[catalog.Unit]"
+      },
+      {
+        "name": "Fmt",
+        "data": "[catalog.format]"
+      }
+    ],
+    "properties": {
+      "urn:atlas:ontology:atlas-common:Description": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Descr]"
+        }
+      ],
+      "urn:atlas:ontology:atlas-common:UOM": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Unit]"
+        }
+      ],
+      "urn:atlas:ontology:atlas-common:Format": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Fmt]"
+        }
+      ],
+      "urn:atlas:ontology:atlas-common:Data": [
+        {
+          "type": "BoundStrategy",
+          "bindingPath": "historian-proxa/Proxa ZLD/[Tag]"
+        }
+      ]
+    }
+  },
+  {
+    "id": "containsTag-BCVC-Vibration",
+    "name": "BCVC contains Vibration tag",
+    "type": "urn:atlas:ontology:isa95-equipment:equipmentContainsTag",
+    "instanceId": "containsTag-BCVC-[Num]-Vibration",
+    "sources": {
+      "catalog": {
+        "bindingPath": "historian-proxa/Proxa ZLD",
+        "transforms": {
+          "name": {
+            "regex": "^310-VT-(?<Num>1)5\\.PV$"
+          }
+        }
+      }
+    },
+    "map": [
+      {
+        "name": "Num",
+        "data": "[catalog.Num]"
+      }
+    ],
+    "source": "BCVC-[Num]",
+    "target": "BCVC-[Num]-Vibration"
+  },
+  {
+    "id": "containsTag-BCVC-MotorPower",
+    "name": "BCVC contains MotorPower tag",
+    "type": "urn:atlas:ontology:isa95-equipment:equipmentContainsTag",
+    "instanceId": "containsTag-BCVC-[Num]-MotorPower",
+    "sources": {
+      "catalog": {
+        "bindingPath": "historian-proxa/Proxa ZLD",
+        "transforms": {
+          "name": {
+            "regex": "^310-JT-(?<Num>1)4\\.PV$"
+          }
+        }
+      }
+    },
+    "map": [
+      {
+        "name": "Num",
+        "data": "[catalog.Num]"
+      }
+    ],
+    "source": "BCVC-[Num]",
+    "target": "BCVC-[Num]-MotorPower"
+  },
+  {
+    "id": "tags-CRVC-Vibration",
+    "name": "CRVC Vibration tags",
+    "type": "urn:atlas:ontology:atlas-common:AnalogTag",
+    "instanceId": "CRVC-[Num]-Vibration",
+    "label": "[Descr]",
+    "sources": {
+      "catalog": {
+        "bindingPath": "historian-proxa/Proxa ZLD",
+        "transforms": {
+          "name": {
+            "regex": "^320-VT-(?<Num>1)5\\.PV$"
+          },
+          "uom": {
+            "regex": "\"1\"\\s*:\\s*\"(?<Unit>[^\"]*)\""
+          }
+        }
+      }
+    },
+    "map": [
+      {
+        "name": "Num",
+        "data": "[catalog.Num]"
+      },
+      {
+        "name": "Tag",
+        "data": "[catalog.name]"
+      },
+      {
+        "name": "Descr",
+        "data": "[catalog.description]"
+      },
+      {
+        "name": "Unit",
+        "data": "[catalog.Unit]"
+      },
+      {
+        "name": "Fmt",
+        "data": "[catalog.format]"
+      }
+    ],
+    "properties": {
+      "urn:atlas:ontology:atlas-common:Description": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Descr]"
+        }
+      ],
+      "urn:atlas:ontology:atlas-common:UOM": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Unit]"
+        }
+      ],
+      "urn:atlas:ontology:atlas-common:Format": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Fmt]"
+        }
+      ],
+      "urn:atlas:ontology:atlas-common:Data": [
+        {
+          "type": "BoundStrategy",
+          "bindingPath": "historian-proxa/Proxa ZLD/[Tag]"
+        }
+      ]
+    }
+  },
+  {
+    "id": "tags-CRVC-MotorPower",
+    "name": "CRVC MotorPower tags",
+    "type": "urn:atlas:ontology:atlas-common:AnalogTag",
+    "instanceId": "CRVC-[Num]-MotorPower",
+    "label": "[Descr]",
+    "sources": {
+      "catalog": {
+        "bindingPath": "historian-proxa/Proxa ZLD",
+        "transforms": {
+          "name": {
+            "regex": "^320-JT-(?<Num>1)4\\.PV$"
+          },
+          "uom": {
+            "regex": "\"1\"\\s*:\\s*\"(?<Unit>[^\"]*)\""
+          }
+        }
+      }
+    },
+    "map": [
+      {
+        "name": "Num",
+        "data": "[catalog.Num]"
+      },
+      {
+        "name": "Tag",
+        "data": "[catalog.name]"
+      },
+      {
+        "name": "Descr",
+        "data": "[catalog.description]"
+      },
+      {
+        "name": "Unit",
+        "data": "[catalog.Unit]"
+      },
+      {
+        "name": "Fmt",
+        "data": "[catalog.format]"
+      }
+    ],
+    "properties": {
+      "urn:atlas:ontology:atlas-common:Description": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Descr]"
+        }
+      ],
+      "urn:atlas:ontology:atlas-common:UOM": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Unit]"
+        }
+      ],
+      "urn:atlas:ontology:atlas-common:Format": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Fmt]"
+        }
+      ],
+      "urn:atlas:ontology:atlas-common:Data": [
+        {
+          "type": "BoundStrategy",
+          "bindingPath": "historian-proxa/Proxa ZLD/[Tag]"
+        }
+      ]
+    }
+  },
+  {
+    "id": "containsTag-CRVC-Vibration",
+    "name": "CRVC contains Vibration tag",
+    "type": "urn:atlas:ontology:isa95-equipment:equipmentContainsTag",
+    "instanceId": "containsTag-CRVC-[Num]-Vibration",
+    "sources": {
+      "catalog": {
+        "bindingPath": "historian-proxa/Proxa ZLD",
+        "transforms": {
+          "name": {
+            "regex": "^320-VT-(?<Num>1)5\\.PV$"
+          }
+        }
+      }
+    },
+    "map": [
+      {
+        "name": "Num",
+        "data": "[catalog.Num]"
+      }
+    ],
+    "source": "CRVC-[Num]",
+    "target": "CRVC-[Num]-Vibration"
+  },
+  {
+    "id": "containsTag-CRVC-MotorPower",
+    "name": "CRVC contains MotorPower tag",
+    "type": "urn:atlas:ontology:isa95-equipment:equipmentContainsTag",
+    "instanceId": "containsTag-CRVC-[Num]-MotorPower",
+    "sources": {
+      "catalog": {
+        "bindingPath": "historian-proxa/Proxa ZLD",
+        "transforms": {
+          "name": {
+            "regex": "^320-JT-(?<Num>1)4\\.PV$"
+          }
+        }
+      }
+    },
+    "map": [
+      {
+        "name": "Num",
+        "data": "[catalog.Num]"
+      }
+    ],
+    "source": "CRVC-[Num]",
+    "target": "CRVC-[Num]-MotorPower"
+  }
+]

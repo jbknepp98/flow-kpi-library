@@ -1,0 +1,19 @@
+{
+  "@context": [
+    "../../libraries/atlas-core.jsonld",
+    "../../libraries/atlas-common.jsonld",
+    "../../libraries/isa95-equipment.jsonld",
+    "../../libraries/proxa-quality-types.jsonld",
+    {
+      "proxa-quality": "urn:atlas:ontology:proxa-quality:"
+    }
+  ],
+  "@graph": [
+    {
+      "@id": "urn:atlas:ontology:proxa-quality",
+      "@type": "owl:Ontology",
+      "rdfs:label": "Proxa ZLD Plant: Water Quality and Compliance",
+      "rdfs:comment": "The environmental and QA slice of the Proxa ZLD demo plant: what comes in, what goes out, and whether the water returned for reuse is in specification."
+    }
+  ]
+}
